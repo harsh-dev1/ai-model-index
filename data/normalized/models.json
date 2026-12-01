@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-30T08:29:54.168Z",
+  "generatedAt": "2026-12-01T02:14:42.532Z",
   "snapshotDates": {
-    "epoch": "2026-11-30",
+    "epoch": "2026-12-01",
     "arena": "2026-10-15",
-    "openrouter": "2026-11-30"
+    "openrouter": "2026-12-01"
   },
   "snapshotFetchedAt": {
-    "epoch": "2026-11-30T08:29:54.168Z",
+    "epoch": "2026-12-01T02:14:42.532Z",
     "arena": "2026-10-15T04:44:23.512Z",
-    "openrouter": "2026-11-30T08:29:53.965Z"
+    "openrouter": "2026-12-01T02:14:42.401Z"
   },
   "models": [
     {
@@ -1049,8 +1049,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 1000000,
-      "inputPerM": 1.5,
-      "outputPerM": 7.5,
+      "inputPerM": 3,
+      "outputPerM": 15,
       "modalities": [
         "text",
         "image",
@@ -1593,8 +1593,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 1048576,
-      "inputPerM": 0.035,
-      "outputPerM": 0.149,
+      "inputPerM": 0.02,
+      "outputPerM": 0.19999999999999998,
       "modalities": [
         "text",
         "image"
@@ -1706,7 +1706,7 @@
       "eci": null,
       "contextLength": 1048576,
       "inputPerM": 0.888188,
-      "outputPerM": 1.5069,
+      "outputPerM": 1.5082,
       "modalities": [
         "text"
       ],
@@ -1763,8 +1763,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 1048576,
-      "inputPerM": 0.0999,
-      "outputPerM": 5,
+      "inputPerM": 0.111,
+      "outputPerM": 4.300000000000001,
       "modalities": [
         "text"
       ],
@@ -2866,7 +2866,7 @@
       "eci": null,
       "contextLength": 131072,
       "inputPerM": 0.08,
-      "outputPerM": 0.16,
+      "outputPerM": 0.44999999999999996,
       "modalities": [
         "text",
         "image"
@@ -3202,7 +3202,7 @@
       "eci": null,
       "contextLength": 1048576,
       "inputPerM": 0.007,
-      "outputPerM": 6.8,
+      "outputPerM": 5.800000000000001,
       "modalities": [
         "text"
       ],
@@ -5018,6 +5018,56 @@
       ]
     },
     {
+      "slug": "gpt-6-2-sol",
+      "name": "GPT-6.2 Sol",
+      "vendor": "OpenAI",
+      "country": "United States of America",
+      "releaseDate": "2026-11-17",
+      "accessibility": null,
+      "eci": null,
+      "contextLength": 1050000,
+      "inputPerM": 1,
+      "outputPerM": 5,
+      "modalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "supportsReasoning": true,
+      "benchmarks": [
+        {
+          "id": "gpqa_diamond",
+          "raw": 0.9621212121212122,
+          "stderr": 0.013273360634005173
+        },
+        {
+          "id": "otis_mock_aime",
+          "raw": 1,
+          "stderr": 0
+        },
+        {
+          "id": "arc_agi_2",
+          "raw": 0.8583333333333333,
+          "stderr": null
+        },
+        {
+          "id": "simpleqa_verified",
+          "raw": 0.708,
+          "stderr": 0.014385511563477433
+        },
+        {
+          "id": "ale_bench",
+          "raw": 3036.03,
+          "stderr": null
+        }
+      ],
+      "arena": [],
+      "sources": [
+        "epoch",
+        "openrouter"
+      ]
+    },
+    {
       "slug": "gpt-6-astra",
       "name": "GPT-6 Astra",
       "vendor": "OpenAI",
@@ -5962,8 +6012,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 262144,
-      "inputPerM": 0.6,
-      "outputPerM": 3,
+      "inputPerM": 0.63,
+      "outputPerM": 3.5,
       "modalities": [
         "text",
         "image"
@@ -6974,8 +7024,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 262144,
-      "inputPerM": 0.074,
-      "outputPerM": 0.108,
+      "inputPerM": 0.08499999999999999,
+      "outputPerM": 0.125,
       "modalities": [
         "text",
         "image",
@@ -8475,12 +8525,6 @@
       "reason": "too few results to rank (2 benchmarks, no Arena votes)"
     },
     {
-      "source": "epoch+openrouter",
-      "raw": "gpt-6-2-sol",
-      "slug": "gpt-6-2-sol",
-      "reason": "too few results to rank (2 benchmarks, no Arena votes)"
-    },
-    {
       "source": "arena",
       "raw": "gpt-image-1",
       "slug": "gpt-image-1",
@@ -9908,7 +9952,7 @@
     "arenaModels": 65,
     "openrouterModels": 358,
     "joined": 507,
-    "eligible": 117,
+    "eligible": 118,
     "arenaMatchRate": 0.9384615384615385,
     "arenaTopMatchRate": 1
   }
