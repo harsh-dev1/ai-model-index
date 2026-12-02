@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-01T02:14:42.532Z",
+  "generatedAt": "2026-12-02T02:41:46.599Z",
   "snapshotDates": {
-    "epoch": "2026-12-01",
+    "epoch": "2026-12-02",
     "arena": "2026-10-15",
-    "openrouter": "2026-12-01"
+    "openrouter": "2026-12-02"
   },
   "snapshotFetchedAt": {
-    "epoch": "2026-12-01T02:14:42.532Z",
+    "epoch": "2026-12-02T02:41:46.599Z",
     "arena": "2026-10-15T04:44:23.512Z",
-    "openrouter": "2026-12-01T02:14:42.401Z"
+    "openrouter": "2026-12-02T02:41:46.459Z"
   },
   "models": [
     {
@@ -1813,50 +1813,8 @@
       ]
     },
     {
-      "slug": "gemini-2-5-flash",
-      "name": "Gemini 2.5 Flash",
-      "vendor": "Google",
-      "country": "United States of America",
-      "releaseDate": "2025-06-17",
-      "accessibility": null,
-      "eci": null,
-      "contextLength": 1048576,
-      "inputPerM": 0.3,
-      "outputPerM": 2.5,
-      "modalities": [
-        "file",
-        "image",
-        "text",
-        "audio",
-        "video"
-      ],
-      "supportsReasoning": true,
-      "benchmarks": [
-        {
-          "id": "frontiermath",
-          "raw": 0.04844290657439446,
-          "stderr": 0.012651332738454618
-        },
-        {
-          "id": "ale_bench",
-          "raw": 661.88,
-          "stderr": null
-        },
-        {
-          "id": "terminalbench",
-          "raw": 0.170786516854,
-          "stderr": 0.024915582762000003
-        }
-      ],
-      "arena": [],
-      "sources": [
-        "epoch",
-        "openrouter"
-      ]
-    },
-    {
       "slug": "gemini-2-5-pro",
-      "name": "Gemini 2.5 Pro",
+      "name": "Gemini 2.5 Pro Preview 06-05",
       "vendor": "Google",
       "country": "United States of America",
       "releaseDate": "2025-06-17",
@@ -1866,11 +1824,10 @@
       "inputPerM": 1.25,
       "outputPerM": 10,
       "modalities": [
-        "text",
-        "image",
         "file",
-        "audio",
-        "video"
+        "image",
+        "text",
+        "audio"
       ],
       "supportsReasoning": true,
       "benchmarks": [
@@ -2583,8 +2540,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 1048576,
-      "inputPerM": 1,
-      "outputPerM": 5,
+      "inputPerM": 2,
+      "outputPerM": 10,
       "modalities": [
         "audio",
         "file",
@@ -2665,8 +2622,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 1048576,
-      "inputPerM": 1,
-      "outputPerM": 5,
+      "inputPerM": 2,
+      "outputPerM": 10,
       "modalities": [
         "audio",
         "file",
@@ -4552,8 +4509,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 1050000,
-      "inputPerM": 2,
-      "outputPerM": 10,
+      "inputPerM": 2.5,
+      "outputPerM": 15,
       "modalities": [
         "file",
         "image",
@@ -7024,8 +6981,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 262144,
-      "inputPerM": 0.08499999999999999,
-      "outputPerM": 0.125,
+      "inputPerM": 0.083,
+      "outputPerM": 0.12200000000000001,
       "modalities": [
         "text",
         "image",
@@ -7124,8 +7081,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 262144,
-      "inputPerM": 0.32,
-      "outputPerM": 3.1999999999999997,
+      "inputPerM": 0.25,
+      "outputPerM": 2,
       "modalities": [
         "text",
         "image",
@@ -8222,6 +8179,12 @@
       "source": "epoch",
       "raw": "gemini-2-5-deep-think-2025-08-01-webapp",
       "slug": "gemini-2-5-deep-think-2025-08-01-webapp",
+      "reason": "no public API pricing found on OpenRouter"
+    },
+    {
+      "source": "epoch",
+      "raw": "gemini-2-5-flash",
+      "slug": "gemini-2-5-flash",
       "reason": "no public API pricing found on OpenRouter"
     },
     {
@@ -9648,6 +9611,12 @@
     },
     {
       "source": "epoch",
+      "raw": "seed-1-8",
+      "slug": "seed-1-8",
+      "reason": "no public API pricing found on OpenRouter"
+    },
+    {
+      "source": "epoch",
       "raw": "seed-oss-36b-instruct",
       "slug": "seed-oss-36b-instruct",
       "reason": "no public API pricing found on OpenRouter"
@@ -9948,11 +9917,11 @@
     }
   ],
   "stats": {
-    "epochModels": 377,
+    "epochModels": 378,
     "arenaModels": 65,
-    "openrouterModels": 358,
-    "joined": 507,
-    "eligible": 118,
+    "openrouterModels": 356,
+    "joined": 508,
+    "eligible": 117,
     "arenaMatchRate": 0.9384615384615385,
     "arenaTopMatchRate": 1
   }
