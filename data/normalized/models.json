@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-02T02:41:46.599Z",
+  "generatedAt": "2026-12-03T07:31:00.336Z",
   "snapshotDates": {
-    "epoch": "2026-12-02",
+    "epoch": "2026-12-03",
     "arena": "2026-10-15",
-    "openrouter": "2026-12-02"
+    "openrouter": "2026-12-03"
   },
   "snapshotFetchedAt": {
-    "epoch": "2026-12-02T02:41:46.599Z",
+    "epoch": "2026-12-03T07:31:00.336Z",
     "arena": "2026-10-15T04:44:23.512Z",
-    "openrouter": "2026-12-02T02:41:46.459Z"
+    "openrouter": "2026-12-03T07:31:00.152Z"
   },
   "models": [
     {
@@ -1429,7 +1429,7 @@
       "eci": null,
       "contextLength": 163840,
       "inputPerM": 0.5,
-      "outputPerM": 2.1799999999999997,
+      "outputPerM": 2.1500000000000004,
       "modalities": [
         "text"
       ],
@@ -1647,8 +1647,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 1048576,
-      "inputPerM": 0.045599999999999995,
-      "outputPerM": 0.27,
+      "inputPerM": 0.048,
+      "outputPerM": 0.144,
       "modalities": [
         "text"
       ],
@@ -1763,8 +1763,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 1048576,
-      "inputPerM": 0.111,
-      "outputPerM": 4.300000000000001,
+      "inputPerM": 0.24750000000000003,
+      "outputPerM": 4.4,
       "modalities": [
         "text"
       ],
@@ -2968,7 +2968,7 @@
       "releaseDate": "2025-12-22",
       "accessibility": null,
       "eci": null,
-      "contextLength": 204800,
+      "contextLength": 202752,
       "inputPerM": 0.39999999999999997,
       "outputPerM": 1.75,
       "modalities": [
@@ -3221,7 +3221,7 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 1048576,
-      "inputPerM": 0.0699,
+      "inputPerM": 0.0697,
       "outputPerM": 1.4,
       "modalities": [
         "text"
@@ -3459,8 +3459,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 1047576,
-      "inputPerM": 0.049999999999999996,
-      "outputPerM": 0.19999999999999998,
+      "inputPerM": 0.09999999999999999,
+      "outputPerM": 0.39999999999999997,
       "modalities": [
         "image",
         "text",
@@ -3501,45 +3501,6 @@
         {
           "id": "scicode",
           "raw": 0.259259259259259,
-          "stderr": null
-        }
-      ],
-      "arena": [],
-      "sources": [
-        "epoch",
-        "openrouter"
-      ]
-    },
-    {
-      "slug": "gpt-4-turbo",
-      "name": "GPT-4 Turbo",
-      "vendor": "OpenAI",
-      "country": "United States of America",
-      "releaseDate": "2024-04-09",
-      "accessibility": null,
-      "eci": null,
-      "contextLength": 128000,
-      "inputPerM": 5,
-      "outputPerM": 15,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "supportsReasoning": false,
-      "benchmarks": [
-        {
-          "id": "gpqa_diamond",
-          "raw": 0.4659090909090909,
-          "stderr": 0.026576883332580552
-        },
-        {
-          "id": "otis_mock_aime",
-          "raw": 0.06666666666666667,
-          "stderr": 0.024034381938205007
-        },
-        {
-          "id": "metr_time_horizon",
-          "raw": 6.567339,
           "stderr": null
         }
       ],
@@ -5818,8 +5779,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 262144,
-      "inputPerM": 0.6,
-      "outputPerM": 3,
+      "inputPerM": 0.5,
+      "outputPerM": 2.5,
       "modalities": [
         "text",
         "image"
@@ -6678,135 +6639,6 @@
       ]
     },
     {
-      "slug": "o3-mini",
-      "name": "o3 Mini",
-      "vendor": "OpenAI",
-      "country": "United States of America",
-      "releaseDate": "2025-01-31",
-      "accessibility": null,
-      "eci": null,
-      "contextLength": 200000,
-      "inputPerM": 0.55,
-      "outputPerM": 2.2,
-      "modalities": [
-        "text",
-        "file"
-      ],
-      "supportsReasoning": true,
-      "benchmarks": [
-        {
-          "id": "gpqa_diamond",
-          "raw": 0.7702020202020202,
-          "stderr": 0.025855332698878485
-        },
-        {
-          "id": "frontiermath",
-          "raw": 0.12413793103448276,
-          "stderr": 0.019396402576684655
-        },
-        {
-          "id": "otis_mock_aime",
-          "raw": 0.7694444444444445,
-          "stderr": 0.05239762076828802
-        },
-        {
-          "id": "arc_agi_2",
-          "raw": 0.0299,
-          "stderr": null
-        },
-        {
-          "id": "simpleqa_verified",
-          "raw": 0.153,
-          "stderr": 0.011389500459665504
-        },
-        {
-          "id": "aider_polyglot",
-          "raw": 60.4,
-          "stderr": null
-        },
-        {
-          "id": "scicode",
-          "raw": 0.428240740740741,
-          "stderr": null
-        }
-      ],
-      "arena": [],
-      "sources": [
-        "epoch",
-        "openrouter"
-      ]
-    },
-    {
-      "slug": "o4-mini",
-      "name": "o4 Mini",
-      "vendor": "OpenAI",
-      "country": "United States of America",
-      "releaseDate": "2025-04-16",
-      "accessibility": null,
-      "eci": null,
-      "contextLength": 200000,
-      "inputPerM": 0.55,
-      "outputPerM": 2.2,
-      "modalities": [
-        "image",
-        "text",
-        "file"
-      ],
-      "supportsReasoning": true,
-      "benchmarks": [
-        {
-          "id": "gpqa_diamond",
-          "raw": 0.7960858585858586,
-          "stderr": 0.024034764096121958
-        },
-        {
-          "id": "frontiermath",
-          "raw": 0.2482758620689655,
-          "stderr": 0.02541251077219606
-        },
-        {
-          "id": "otis_mock_aime",
-          "raw": 0.8166666666666667,
-          "stderr": 0.046939139620180814
-        },
-        {
-          "id": "hle",
-          "raw": 0.1808,
-          "stderr": 0.0151
-        },
-        {
-          "id": "arc_agi_2",
-          "raw": 0.0611,
-          "stderr": null
-        },
-        {
-          "id": "simpleqa_verified",
-          "raw": 0.196,
-          "stderr": 0.012559527926707347
-        },
-        {
-          "id": "aider_polyglot",
-          "raw": 72,
-          "stderr": null
-        },
-        {
-          "id": "ale_bench",
-          "raw": 826.17,
-          "stderr": null
-        },
-        {
-          "id": "metr_time_horizon",
-          "raw": 76.509015,
-          "stderr": null
-        }
-      ],
-      "arena": [],
-      "sources": [
-        "epoch",
-        "openrouter"
-      ]
-    },
-    {
       "slug": "qwen3-14b",
       "name": "Qwen3 14B",
       "vendor": "Alibaba",
@@ -6981,8 +6813,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 262144,
-      "inputPerM": 0.083,
-      "outputPerM": 0.12200000000000001,
+      "inputPerM": 0.08499999999999999,
+      "outputPerM": 0.125,
       "modalities": [
         "text",
         "image",
@@ -7121,8 +6953,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 262144,
-      "inputPerM": 0.09999999999999999,
-      "outputPerM": 0.8899999999999999,
+      "inputPerM": 0.10700000000000001,
+      "outputPerM": 0.804,
       "modalities": [
         "text",
         "image",
@@ -8452,6 +8284,12 @@
       "reason": "no public API pricing found on OpenRouter"
     },
     {
+      "source": "epoch",
+      "raw": "gpt-4-turbo",
+      "slug": "gpt-4-turbo",
+      "reason": "no public API pricing found on OpenRouter"
+    },
+    {
       "source": "epoch+openrouter",
       "raw": "gpt-5-1-codex-mini",
       "slug": "gpt-5-1-codex-mini",
@@ -8764,10 +8602,10 @@
       "reason": "no public API pricing found on OpenRouter"
     },
     {
-      "source": "epoch+openrouter",
+      "source": "epoch",
       "raw": "kimi-k2-0905",
       "slug": "kimi-k2-0905",
-      "reason": "too few results to rank (2 benchmarks, no Arena votes)"
+      "reason": "no public API pricing found on OpenRouter"
     },
     {
       "source": "epoch",
@@ -9226,10 +9064,22 @@
       "reason": "no public API pricing found on OpenRouter"
     },
     {
+      "source": "epoch",
+      "raw": "o3-mini",
+      "slug": "o3-mini",
+      "reason": "no public API pricing found on OpenRouter"
+    },
+    {
       "source": "epoch+openrouter",
       "raw": "o3-pro",
       "slug": "o3-pro",
       "reason": "too few results to rank (2 benchmarks, no Arena votes)"
+    },
+    {
+      "source": "epoch",
+      "raw": "o4-mini",
+      "slug": "o4-mini",
+      "reason": "no public API pricing found on OpenRouter"
     },
     {
       "source": "epoch",
@@ -9919,9 +9769,9 @@
   "stats": {
     "epochModels": 378,
     "arenaModels": 65,
-    "openrouterModels": 356,
+    "openrouterModels": 353,
     "joined": 508,
-    "eligible": 117,
+    "eligible": 114,
     "arenaMatchRate": 0.9384615384615385,
     "arenaTopMatchRate": 1
   }
