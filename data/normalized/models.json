@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-03T07:31:00.336Z",
+  "generatedAt": "2026-12-04T07:57:57.377Z",
   "snapshotDates": {
-    "epoch": "2026-12-03",
+    "epoch": "2026-12-04",
     "arena": "2026-10-15",
-    "openrouter": "2026-12-03"
+    "openrouter": "2026-12-04"
   },
   "snapshotFetchedAt": {
-    "epoch": "2026-12-03T07:31:00.336Z",
+    "epoch": "2026-12-04T07:57:57.377Z",
     "arena": "2026-10-15T04:44:23.512Z",
-    "openrouter": "2026-12-03T07:31:00.152Z"
+    "openrouter": "2026-12-04T07:57:57.172Z"
   },
   "models": [
     {
@@ -1647,8 +1647,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 1048576,
-      "inputPerM": 0.048,
-      "outputPerM": 0.144,
+      "inputPerM": 0.0458,
+      "outputPerM": 0.27,
       "modalities": [
         "text"
       ],
@@ -1705,8 +1705,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 1048576,
-      "inputPerM": 0.888188,
-      "outputPerM": 1.5082,
+      "inputPerM": 0.8899999999999999,
+      "outputPerM": 1.5069,
       "modalities": [
         "text"
       ],
@@ -1763,7 +1763,7 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 1048576,
-      "inputPerM": 0.24750000000000003,
+      "inputPerM": 0.2892,
       "outputPerM": 4.4,
       "modalities": [
         "text"
@@ -6953,8 +6953,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 262144,
-      "inputPerM": 0.10700000000000001,
-      "outputPerM": 0.804,
+      "inputPerM": 0.116,
+      "outputPerM": 0.867,
       "modalities": [
         "text",
         "image",
@@ -7274,9 +7274,24 @@
       "supportsReasoning": true,
       "benchmarks": [
         {
+          "id": "gpqa_diamond",
+          "raw": 0.8920454545454546,
+          "stderr": 0.01960314004956419
+        },
+        {
+          "id": "otis_mock_aime",
+          "raw": 0.8833333333333333,
+          "stderr": 0.040786150848175176
+        },
+        {
           "id": "arc_agi_2",
           "raw": 0.4236111111111111,
           "stderr": null
+        },
+        {
+          "id": "simpleqa_verified",
+          "raw": 0.097,
+          "stderr": 0.009363689373248062
         },
         {
           "id": "scicode",
@@ -7861,6 +7876,12 @@
       "source": "arena",
       "raw": "dreamina-seedance-2.5-720p",
       "slug": "dreamina-seedance-2-5-720p",
+      "reason": "no public API pricing found on OpenRouter"
+    },
+    {
+      "source": "epoch",
+      "raw": "ergo",
+      "slug": "ergo",
       "reason": "no public API pricing found on OpenRouter"
     },
     {
@@ -9767,10 +9788,10 @@
     }
   ],
   "stats": {
-    "epochModels": 378,
+    "epochModels": 379,
     "arenaModels": 65,
     "openrouterModels": 353,
-    "joined": 508,
+    "joined": 509,
     "eligible": 114,
     "arenaMatchRate": 0.9384615384615385,
     "arenaTopMatchRate": 1
