@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-10T22:52:41.451Z",
+  "generatedAt": "2026-12-11T15:12:34.822Z",
   "snapshotDates": {
-    "epoch": "2026-12-10",
+    "epoch": "2026-12-11",
     "arena": "2026-10-15",
-    "openrouter": "2026-12-10"
+    "openrouter": "2026-12-11"
   },
   "snapshotFetchedAt": {
-    "epoch": "2026-12-10T22:52:41.451Z",
+    "epoch": "2026-12-11T15:12:34.822Z",
     "arena": "2026-10-15T04:44:23.512Z",
-    "openrouter": "2026-12-10T22:52:41.337Z"
+    "openrouter": "2026-12-11T15:12:34.530Z"
   },
   "models": [
     {
@@ -294,8 +294,8 @@
         },
         {
           "id": "simpleqa_verified",
-          "raw": 0.132,
-          "stderr": 0.010709373963527967
+          "raw": 0.126,
+          "stderr": 0.010499249222407964
         },
         {
           "id": "scicode",
@@ -1705,8 +1705,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 1048576,
-      "inputPerM": 0.6034700000000001,
-      "outputPerM": 1.5157,
+      "inputPerM": 0.70487,
+      "outputPerM": 1.5310000000000001,
       "modalities": [
         "text"
       ],
@@ -3653,8 +3653,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 400000,
-      "inputPerM": 0.625,
-      "outputPerM": 5,
+      "inputPerM": 1.25,
+      "outputPerM": 10,
       "modalities": [
         "text",
         "image",
@@ -4629,8 +4629,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 400000,
-      "inputPerM": 0.125,
-      "outputPerM": 1,
+      "inputPerM": 0.25,
+      "outputPerM": 2,
       "modalities": [
         "text",
         "image",
@@ -4704,8 +4704,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 400000,
-      "inputPerM": 0.024999999999999998,
-      "outputPerM": 0.19999999999999998,
+      "inputPerM": 0.049999999999999996,
+      "outputPerM": 0.39999999999999997,
       "modalities": [
         "text",
         "image",
@@ -6550,95 +6550,6 @@
       ]
     },
     {
-      "slug": "o3",
-      "name": "o3",
-      "vendor": "OpenAI",
-      "country": "United States of America",
-      "releaseDate": "2025-04-16",
-      "accessibility": null,
-      "eci": null,
-      "contextLength": 200000,
-      "inputPerM": 1,
-      "outputPerM": 4,
-      "modalities": [
-        "image",
-        "text",
-        "file"
-      ],
-      "supportsReasoning": true,
-      "benchmarks": [
-        {
-          "id": "gpqa_diamond",
-          "raw": 0.8181818181818182,
-          "stderr": 0.021267123846387202
-        },
-        {
-          "id": "frontiermath",
-          "raw": 0.18685121107266436,
-          "stderr": 0.022968716344899227
-        },
-        {
-          "id": "otis_mock_aime",
-          "raw": 0.8444444444444444,
-          "stderr": 0.05463890236888291
-        },
-        {
-          "id": "hle",
-          "raw": 0.20320000000000002,
-          "stderr": 0.0158
-        },
-        {
-          "id": "arc_agi_2",
-          "raw": 0.0653,
-          "stderr": null
-        },
-        {
-          "id": "simpleqa_verified",
-          "raw": 0.494,
-          "stderr": 0.015818160898606833
-        },
-        {
-          "id": "swe_bench_verified",
-          "raw": 0.6231884057971014,
-          "stderr": 0.022072335658124498
-        },
-        {
-          "id": "aider_polyglot",
-          "raw": 81.3,
-          "stderr": null
-        },
-        {
-          "id": "ale_bench",
-          "raw": 933.55,
-          "stderr": null
-        },
-        {
-          "id": "os_world",
-          "raw": 23,
-          "stderr": null
-        },
-        {
-          "id": "metr_time_horizon",
-          "raw": 119.732634,
-          "stderr": null
-        }
-      ],
-      "arena": [
-        {
-          "board": "search",
-          "elo": 1144,
-          "ci": 5,
-          "votes": 20644,
-          "rank": 26
-        }
-      ],
-      "sources": [
-        "epoch",
-        "arena",
-        "openrouter"
-      ]
-    },
-    {
       "slug": "qwen3-14b",
       "name": "Qwen3 14B",
       "vendor": "Alibaba",
@@ -6813,8 +6724,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 262144,
-      "inputPerM": 0.083,
-      "outputPerM": 0.12200000000000001,
+      "inputPerM": 0.08499999999999999,
+      "outputPerM": 0.125,
       "modalities": [
         "text",
         "image",
@@ -7264,8 +7175,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 1024000,
-      "inputPerM": 0.034,
-      "outputPerM": 1.25,
+      "inputPerM": 0.06,
+      "outputPerM": 1.96,
       "modalities": [
         "text",
         "image",
@@ -8359,10 +8270,10 @@
       "reason": "no public API pricing found on OpenRouter"
     },
     {
-      "source": "epoch+openrouter",
+      "source": "epoch",
       "raw": "gpt-5-pro",
       "slug": "gpt-5-pro",
-      "reason": "too few results to rank (2 benchmarks, no Arena votes)"
+      "reason": "no public API pricing found on OpenRouter"
     },
     {
       "source": "arena",
@@ -9103,16 +9014,22 @@
       "reason": "no public API pricing found on OpenRouter"
     },
     {
+      "source": "epoch+arena",
+      "raw": "o3-search",
+      "slug": "o3",
+      "reason": "no public API pricing found on OpenRouter"
+    },
+    {
       "source": "epoch",
       "raw": "o3-mini",
       "slug": "o3-mini",
       "reason": "no public API pricing found on OpenRouter"
     },
     {
-      "source": "epoch+openrouter",
+      "source": "epoch",
       "raw": "o3-pro",
       "slug": "o3-pro",
-      "reason": "too few results to rank (2 benchmarks, no Arena votes)"
+      "reason": "no public API pricing found on OpenRouter"
     },
     {
       "source": "epoch",
@@ -9808,9 +9725,9 @@
   "stats": {
     "epochModels": 382,
     "arenaModels": 65,
-    "openrouterModels": 350,
+    "openrouterModels": 345,
     "joined": 512,
-    "eligible": 114,
+    "eligible": 113,
     "arenaMatchRate": 0.9384615384615385,
     "arenaTopMatchRate": 1
   }
