@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generatedAt": "2026-12-14T14:14:42.613Z",
+    "generatedAt": "2026-12-15T13:58:54.853Z",
     "sources": [
       {
         "id": "epoch",
         "label": "Epoch AI — AI Benchmarking Hub",
         "url": "https://epoch.ai/benchmarks",
         "licence": "CC-BY 4.0",
-        "fetchedAt": "2026-12-14T14:14:42.613Z",
-        "records": 386,
+        "fetchedAt": "2026-12-15T13:58:54.853Z",
+        "records": 387,
         "stale": false
       },
       {
@@ -25,13 +25,13 @@
         "label": "OpenRouter model catalogue",
         "url": "https://openrouter.ai/api/v1/models",
         "licence": "Public API",
-        "fetchedAt": "2026-12-14T14:14:42.382Z",
-        "records": 347,
+        "fetchedAt": "2026-12-15T13:58:54.695Z",
+        "records": 346,
         "stale": false
       }
     ],
     "eligibleModels": 113,
-    "totalModelsSeen": 516,
+    "totalModelsSeen": 517,
     "unmatched": [
       {
         "source": "epoch",
@@ -986,6 +986,12 @@
         "raw": "gpt-5-pro",
         "slug": "gpt-5-pro",
         "reason": "no public API pricing found on OpenRouter"
+      },
+      {
+        "source": "epoch+openrouter",
+        "raw": "gpt-6-3-astra",
+        "slug": "gpt-6-3-astra",
+        "reason": "too few results to rank (3 benchmarks, no Arena votes)"
       },
       {
         "source": "arena",
@@ -2702,7 +2708,7 @@
         "reasoning": 69.8,
         "coding": 82.7,
         "preference": 83.9,
-        "cost": 31.8
+        "cost": 31.9
       },
       "pillarCoverage": {
         "reasoning": 4,
@@ -2710,7 +2716,7 @@
         "preference": 3,
         "cost": 1
       },
-      "score": 70.21,
+      "score": 70.22,
       "rank": 2,
       "scoreUncertainty": 2.82,
       "coverage": 0.85,
@@ -2796,16 +2802,118 @@
       "pillarScores": {
         "reasoning": 74.3,
         "coding": 90.6,
-        "cost": 22.9
+        "cost": 23
       },
       "pillarCoverage": {
         "reasoning": 4,
         "coding": 1,
         "cost": 1
       },
-      "score": 68.71,
+      "score": 68.73,
       "rank": 3,
       "scoreUncertainty": 6.37,
+      "coverage": 0.65,
+      "tieGroup": 1
+    },
+    {
+      "slug": "deepseek-v4-1-flash-1017",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "vendor": "DeepSeek",
+      "country": "China",
+      "releaseDate": "2026-10-17",
+      "accessibility": null,
+      "contextLength": 1048576,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "supportsReasoning": true,
+      "pricing": {
+        "inputPerM": 0.035,
+        "outputPerM": 0.149,
+        "blendedPerM": 0.0635
+      },
+      "benchmarks": [
+        {
+          "id": "otis_mock_aime",
+          "label": "AIME (mock)",
+          "pillar": "reasoning",
+          "raw": 0.9944444444444445,
+          "display": "99.4%",
+          "normalised": 98.6,
+          "stderr": 0.003883473863441843,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "ale_bench",
+          "label": "ALE-Bench",
+          "pillar": "coding",
+          "raw": 1622,
+          "display": "162200.0%",
+          "normalised": 51.3,
+          "stderr": null,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "arc_agi_2",
+          "label": "ARC-AGI-2",
+          "pillar": "reasoning",
+          "raw": 0.7805555555555556,
+          "display": "78.1%",
+          "normalised": 81.4,
+          "stderr": null,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "gpqa_diamond",
+          "label": "GPQA Diamond",
+          "pillar": "reasoning",
+          "raw": 0.9318181818181818,
+          "display": "93.2%",
+          "normalised": 88.2,
+          "stderr": 0.015671362011907143,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "scicode",
+          "label": "SciCode",
+          "pillar": "coding",
+          "raw": 0.559027777777778,
+          "display": "55.9%",
+          "normalised": 71.7,
+          "stderr": null,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "simpleqa_verified",
+          "label": "SimpleQA Verified",
+          "pillar": "reasoning",
+          "raw": 0.425,
+          "display": "42.5%",
+          "normalised": 41.5,
+          "stderr": 0.01564032031704017,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        }
+      ],
+      "arena": [],
+      "eci": null,
+      "sources": [
+        "epoch",
+        "openrouter"
+      ],
+      "pillarScores": {
+        "reasoning": 63.4,
+        "coding": 61.9,
+        "cost": 85.3
+      },
+      "pillarCoverage": {
+        "reasoning": 4,
+        "coding": 2,
+        "cost": 1
+      },
+      "score": 67.88,
+      "rank": 4,
+      "scoreUncertainty": 6.35,
       "coverage": 0.65,
       "tieGroup": 1
     },
@@ -2891,118 +2999,16 @@
       "pillarScores": {
         "reasoning": 73.2,
         "coding": 80.2,
-        "cost": 35.6
+        "cost": 35.7
       },
       "pillarCoverage": {
         "reasoning": 4,
         "coding": 1,
         "cost": 1
       },
-      "score": 67.22,
-      "rank": 4,
-      "scoreUncertainty": 6.37,
-      "coverage": 0.65,
-      "tieGroup": 1
-    },
-    {
-      "slug": "deepseek-v4-1-flash-1017",
-      "name": "DeepSeek V4.1 Flash 1017",
-      "vendor": "DeepSeek",
-      "country": "China",
-      "releaseDate": "2026-10-17",
-      "accessibility": null,
-      "contextLength": 1048576,
-      "modalities": [
-        "image",
-        "text"
-      ],
-      "supportsReasoning": true,
-      "pricing": {
-        "inputPerM": 0.026,
-        "outputPerM": 0.26,
-        "blendedPerM": 0.0845
-      },
-      "benchmarks": [
-        {
-          "id": "otis_mock_aime",
-          "label": "AIME (mock)",
-          "pillar": "reasoning",
-          "raw": 0.9944444444444445,
-          "display": "99.4%",
-          "normalised": 98.6,
-          "stderr": 0.003883473863441843,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "ale_bench",
-          "label": "ALE-Bench",
-          "pillar": "coding",
-          "raw": 1622,
-          "display": "162200.0%",
-          "normalised": 51.3,
-          "stderr": null,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "arc_agi_2",
-          "label": "ARC-AGI-2",
-          "pillar": "reasoning",
-          "raw": 0.7805555555555556,
-          "display": "78.1%",
-          "normalised": 81.4,
-          "stderr": null,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "gpqa_diamond",
-          "label": "GPQA Diamond",
-          "pillar": "reasoning",
-          "raw": 0.9318181818181818,
-          "display": "93.2%",
-          "normalised": 88.2,
-          "stderr": 0.015671362011907143,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "scicode",
-          "label": "SciCode",
-          "pillar": "coding",
-          "raw": 0.559027777777778,
-          "display": "55.9%",
-          "normalised": 71.7,
-          "stderr": null,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "simpleqa_verified",
-          "label": "SimpleQA Verified",
-          "pillar": "reasoning",
-          "raw": 0.425,
-          "display": "42.5%",
-          "normalised": 41.5,
-          "stderr": 0.01564032031704017,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        }
-      ],
-      "arena": [],
-      "eci": null,
-      "sources": [
-        "epoch",
-        "openrouter"
-      ],
-      "pillarScores": {
-        "reasoning": 63.4,
-        "coding": 61.9,
-        "cost": 81.8
-      },
-      "pillarCoverage": {
-        "reasoning": 4,
-        "coding": 2,
-        "cost": 1
-      },
-      "score": 67.07,
+      "score": 67.24,
       "rank": 5,
-      "scoreUncertainty": 6.35,
+      "scoreUncertainty": 6.37,
       "coverage": 0.65,
       "tieGroup": 1
     },
@@ -3096,14 +3102,14 @@
       "pillarScores": {
         "reasoning": 75.1,
         "coding": 84.5,
-        "cost": 22.9
+        "cost": 23
       },
       "pillarCoverage": {
         "reasoning": 4,
         "coding": 2,
         "cost": 1
       },
-      "score": 66.67,
+      "score": 66.69,
       "rank": 6,
       "scoreUncertainty": 6.35,
       "coverage": 0.65,
@@ -3201,14 +3207,14 @@
       "pillarScores": {
         "reasoning": 73.8,
         "coding": 79.6,
-        "cost": 31.8
+        "cost": 31.9
       },
       "pillarCoverage": {
         "reasoning": 4,
         "coding": 2,
         "cost": 1
       },
-      "score": 66.34,
+      "score": 66.36,
       "rank": 7,
       "scoreUncertainty": 6.35,
       "coverage": 0.65,
@@ -3479,7 +3485,7 @@
         "coding": 65.6,
         "agentic": 76.3,
         "preference": 87.3,
-        "cost": 29
+        "cost": 29.1
       },
       "pillarCoverage": {
         "reasoning": 6,
@@ -3488,7 +3494,7 @@
         "preference": 4,
         "cost": 1
       },
-      "score": 65.18,
+      "score": 65.19,
       "rank": 9,
       "scoreUncertainty": 0.85,
       "coverage": 1,
@@ -3656,7 +3662,7 @@
         "coding": 55.5,
         "agentic": 77.9,
         "preference": 100,
-        "cost": 29
+        "cost": 29.1
       },
       "pillarCoverage": {
         "reasoning": 5,
@@ -3665,7 +3671,7 @@
         "preference": 4,
         "cost": 1
       },
-      "score": 64.66,
+      "score": 64.68,
       "rank": 10,
       "scoreUncertainty": 0.83,
       "coverage": 1,
@@ -3896,129 +3902,16 @@
       "pillarScores": {
         "reasoning": 63.2,
         "coding": 48,
-        "cost": 93.5
+        "cost": 93.3
       },
       "pillarCoverage": {
         "reasoning": 3,
         "coding": 3,
         "cost": 1
       },
-      "score": 64.35,
+      "score": 64.3,
       "rank": 12,
       "scoreUncertainty": 6.35,
-      "coverage": 0.65,
-      "tieGroup": 1
-    },
-    {
-      "slug": "gpt-6-luna",
-      "name": "GPT-6 Luna",
-      "vendor": "OpenAI",
-      "country": "United States of America",
-      "releaseDate": "2026-09-22",
-      "accessibility": null,
-      "contextLength": 1050000,
-      "modalities": [
-        "file",
-        "image",
-        "text"
-      ],
-      "supportsReasoning": true,
-      "pricing": {
-        "inputPerM": 0.05,
-        "outputPerM": 0.25,
-        "blendedPerM": 0.1
-      },
-      "benchmarks": [
-        {
-          "id": "otis_mock_aime",
-          "label": "AIME (mock)",
-          "pillar": "reasoning",
-          "raw": 0.9888888888888889,
-          "display": "98.9%",
-          "normalised": 97.1,
-          "stderr": 0.006674027922425511,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "ale_bench",
-          "label": "ALE-Bench",
-          "pillar": "coding",
-          "raw": 1576.92,
-          "display": "157692.0%",
-          "normalised": 49.6,
-          "stderr": null,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "arc_agi_2",
-          "label": "ARC-AGI-2",
-          "pillar": "reasoning",
-          "raw": 0.5930555555555556,
-          "display": "59.3%",
-          "normalised": 61.9,
-          "stderr": null,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "gpqa_diamond",
-          "label": "GPQA Diamond",
-          "pillar": "reasoning",
-          "raw": 0.9046717171717171,
-          "display": "90.5%",
-          "normalised": 79.4,
-          "stderr": 0.018537378631915503,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "scicode",
-          "label": "SciCode",
-          "pillar": "coding",
-          "raw": 0.546296296296296,
-          "display": "54.6%",
-          "normalised": 68.7,
-          "stderr": null,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "simpleqa_verified",
-          "label": "SimpleQA Verified",
-          "pillar": "reasoning",
-          "raw": 0.414,
-          "display": "41.4%",
-          "normalised": 40.2,
-          "stderr": 0.015583544104177553,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "webdev_arena",
-          "label": "WebDev Arena",
-          "pillar": "coding",
-          "raw": 1581.95,
-          "display": "1582",
-          "normalised": 59.9,
-          "stderr": null,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        }
-      ],
-      "arena": [],
-      "eci": null,
-      "sources": [
-        "epoch",
-        "openrouter"
-      ],
-      "pillarScores": {
-        "reasoning": 58.7,
-        "coding": 60.3,
-        "cost": 79.6
-      },
-      "pillarCoverage": {
-        "reasoning": 4,
-        "coding": 3,
-        "cost": 1
-      },
-      "score": 64.14,
-      "rank": 13,
-      "scoreUncertainty": 6.34,
       "coverage": 0.65,
       "tieGroup": 1
     },
@@ -4145,7 +4038,7 @@
         "reasoning": 72.9,
         "coding": 73.4,
         "preference": 65.7,
-        "cost": 31.8
+        "cost": 31.9
       },
       "pillarCoverage": {
         "reasoning": 4,
@@ -4153,10 +4046,123 @@
         "preference": 3,
         "cost": 1
       },
-      "score": 64.1,
-      "rank": 14,
+      "score": 64.12,
+      "rank": 13,
       "scoreUncertainty": 2.82,
       "coverage": 0.85,
+      "tieGroup": 1
+    },
+    {
+      "slug": "gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "vendor": "OpenAI",
+      "country": "United States of America",
+      "releaseDate": "2026-09-22",
+      "accessibility": null,
+      "contextLength": 1050000,
+      "modalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "supportsReasoning": true,
+      "pricing": {
+        "inputPerM": 0.05,
+        "outputPerM": 0.25,
+        "blendedPerM": 0.1
+      },
+      "benchmarks": [
+        {
+          "id": "otis_mock_aime",
+          "label": "AIME (mock)",
+          "pillar": "reasoning",
+          "raw": 0.9888888888888889,
+          "display": "98.9%",
+          "normalised": 97.1,
+          "stderr": 0.006674027922425511,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "ale_bench",
+          "label": "ALE-Bench",
+          "pillar": "coding",
+          "raw": 1576.92,
+          "display": "157692.0%",
+          "normalised": 49.6,
+          "stderr": null,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "arc_agi_2",
+          "label": "ARC-AGI-2",
+          "pillar": "reasoning",
+          "raw": 0.5930555555555556,
+          "display": "59.3%",
+          "normalised": 61.9,
+          "stderr": null,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "gpqa_diamond",
+          "label": "GPQA Diamond",
+          "pillar": "reasoning",
+          "raw": 0.9046717171717171,
+          "display": "90.5%",
+          "normalised": 79.4,
+          "stderr": 0.018537378631915503,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "scicode",
+          "label": "SciCode",
+          "pillar": "coding",
+          "raw": 0.546296296296296,
+          "display": "54.6%",
+          "normalised": 68.7,
+          "stderr": null,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "simpleqa_verified",
+          "label": "SimpleQA Verified",
+          "pillar": "reasoning",
+          "raw": 0.414,
+          "display": "41.4%",
+          "normalised": 40.2,
+          "stderr": 0.015583544104177553,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "webdev_arena",
+          "label": "WebDev Arena",
+          "pillar": "coding",
+          "raw": 1581.95,
+          "display": "1582",
+          "normalised": 59.9,
+          "stderr": null,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        }
+      ],
+      "arena": [],
+      "eci": null,
+      "sources": [
+        "epoch",
+        "openrouter"
+      ],
+      "pillarScores": {
+        "reasoning": 58.7,
+        "coding": 60.3,
+        "cost": 79.5
+      },
+      "pillarCoverage": {
+        "reasoning": 4,
+        "coding": 3,
+        "cost": 1
+      },
+      "score": 64.12,
+      "rank": 14,
+      "scoreUncertainty": 6.34,
+      "coverage": 0.65,
       "tieGroup": 1
     },
     {
@@ -4294,7 +4300,7 @@
         "reasoning": 66.6,
         "coding": 70.3,
         "preference": 80.4,
-        "cost": 20
+        "cost": 20.2
       },
       "pillarCoverage": {
         "reasoning": 4,
@@ -4302,7 +4308,7 @@
         "preference": 5,
         "cost": 1
       },
-      "score": 62.71,
+      "score": 62.75,
       "rank": 15,
       "scoreUncertainty": 2.81,
       "coverage": 0.85,
@@ -4446,7 +4452,7 @@
         "reasoning": 73.9,
         "coding": 83,
         "preference": 54.8,
-        "cost": 20
+        "cost": 20.2
       },
       "pillarCoverage": {
         "reasoning": 5,
@@ -4454,7 +4460,7 @@
         "preference": 4,
         "cost": 1
       },
-      "score": 62.57,
+      "score": 62.61,
       "rank": 16,
       "scoreUncertainty": 2.81,
       "coverage": 0.85,
@@ -4595,7 +4601,7 @@
         "reasoning": 69.7,
         "coding": 77.8,
         "preference": 66.4,
-        "cost": 20
+        "cost": 20.2
       },
       "pillarCoverage": {
         "reasoning": 4,
@@ -4603,7 +4609,7 @@
         "preference": 5,
         "cost": 1
       },
-      "score": 62.54,
+      "score": 62.57,
       "rank": 17,
       "scoreUncertainty": 2.81,
       "coverage": 0.85,
@@ -4709,14 +4715,14 @@
       "pillarScores": {
         "reasoning": 54.1,
         "coding": 60.6,
-        "cost": 79.6
+        "cost": 79.5
       },
       "pillarCoverage": {
         "reasoning": 5,
         "coding": 2,
         "cost": 1
       },
-      "score": 62.48,
+      "score": 62.46,
       "rank": 18,
       "scoreUncertainty": 6.35,
       "coverage": 0.65,
@@ -5015,7 +5021,7 @@
         "coding": 66,
         "agentic": 79.7,
         "preference": 60,
-        "cost": 27.4
+        "cost": 27.5
       },
       "pillarCoverage": {
         "reasoning": 5,
@@ -5024,7 +5030,7 @@
         "preference": 3,
         "cost": 1
       },
-      "score": 62.14,
+      "score": 62.16,
       "rank": 20,
       "scoreUncertainty": 0.88,
       "coverage": 1,
@@ -5128,14 +5134,14 @@
       "pillarScores": {
         "reasoning": 56.3,
         "coding": 54.9,
-        "cost": 83.9
+        "cost": 83.7
       },
       "pillarCoverage": {
         "reasoning": 4,
         "coding": 3,
         "cost": 1
       },
-      "score": 62.13,
+      "score": 62.08,
       "rank": 21,
       "scoreUncertainty": 6.34,
       "coverage": 0.65,
@@ -5240,14 +5246,14 @@
       "pillarScores": {
         "reasoning": 60.6,
         "coding": 55.6,
-        "cost": 73.7
+        "cost": 73.6
       },
       "pillarCoverage": {
         "reasoning": 4,
         "coding": 3,
         "cost": 1
       },
-      "score": 61.7,
+      "score": 61.68,
       "rank": 22,
       "scoreUncertainty": 6.34,
       "coverage": 0.65,
@@ -5477,7 +5483,7 @@
         "reasoning": 69.5,
         "coding": 58.1,
         "preference": 59.7,
-        "cost": 53.6
+        "cost": 53.5
       },
       "pillarCoverage": {
         "reasoning": 5,
@@ -5485,7 +5491,7 @@
         "preference": 2,
         "cost": 1
       },
-      "score": 61.04,
+      "score": 61.02,
       "rank": 24,
       "scoreUncertainty": 2.82,
       "coverage": 0.85,
@@ -5841,7 +5847,7 @@
         "reasoning": 64.4,
         "coding": 61.4,
         "preference": 69,
-        "cost": 39.3
+        "cost": 39.4
       },
       "pillarCoverage": {
         "reasoning": 4,
@@ -5849,7 +5855,7 @@
         "preference": 1,
         "cost": 1
       },
-      "score": 60.17,
+      "score": 60.19,
       "rank": 27,
       "scoreUncertainty": 2.86,
       "coverage": 0.85,
@@ -6023,7 +6029,7 @@
         "coding": 58.7,
         "agentic": 73.4,
         "preference": 64.7,
-        "cost": 36.4
+        "cost": 36.5
       },
       "pillarCoverage": {
         "reasoning": 6,
@@ -6032,7 +6038,7 @@
         "preference": 2,
         "cost": 1
       },
-      "score": 59.84,
+      "score": 59.85,
       "rank": 28,
       "scoreUncertainty": 0.85,
       "coverage": 1,
@@ -6207,14 +6213,14 @@
       "pillarScores": {
         "reasoning": 66,
         "coding": 60,
-        "cost": 39.9
+        "cost": 40
       },
       "pillarCoverage": {
         "reasoning": 3,
         "coding": 1,
         "cost": 1
       },
-      "score": 57.67,
+      "score": 57.69,
       "rank": 30,
       "scoreUncertainty": 6.38,
       "coverage": 0.65,
@@ -6578,7 +6584,7 @@
         "reasoning": 68.9,
         "coding": 57.6,
         "preference": 44.1,
-        "cost": 53.6
+        "cost": 53.5
       },
       "pillarCoverage": {
         "reasoning": 4,
@@ -6586,7 +6592,7 @@
         "preference": 2,
         "cost": 1
       },
-      "score": 57.04,
+      "score": 57.02,
       "rank": 33,
       "scoreUncertainty": 2.83,
       "coverage": 0.85,
@@ -6740,7 +6746,7 @@
         "coding": 52.6,
         "agentic": 67.8,
         "preference": 76.8,
-        "cost": 35.6
+        "cost": 35.7
       },
       "pillarCoverage": {
         "reasoning": 4,
@@ -6749,7 +6755,7 @@
         "preference": 2,
         "cost": 1
       },
-      "score": 56.82,
+      "score": 56.84,
       "rank": 34,
       "scoreUncertainty": 0.87,
       "coverage": 1,
@@ -6991,7 +6997,7 @@
         "reasoning": 63.1,
         "coding": 49.9,
         "preference": 57.2,
-        "cost": 53.6
+        "cost": 53.5
       },
       "pillarCoverage": {
         "reasoning": 4,
@@ -6999,92 +7005,9 @@
         "preference": 1,
         "cost": 1
       },
-      "score": 56.15,
+      "score": 56.14,
       "rank": 36,
       "scoreUncertainty": 2.86,
-      "coverage": 0.85,
-      "tieGroup": 3
-    },
-    {
-      "slug": "qwen3-7-plus",
-      "name": "Qwen3.7 Plus",
-      "vendor": "Alibaba",
-      "country": "China",
-      "releaseDate": "2026-06-02",
-      "accessibility": null,
-      "contextLength": 1000000,
-      "modalities": [
-        "image",
-        "text"
-      ],
-      "supportsReasoning": true,
-      "pricing": {
-        "inputPerM": 0.23,
-        "outputPerM": 0.92,
-        "blendedPerM": 0.4025
-      },
-      "benchmarks": [
-        {
-          "id": "otis_mock_aime",
-          "label": "AIME (mock)",
-          "pillar": "reasoning",
-          "raw": 0.9333333333333333,
-          "display": "93.3%",
-          "normalised": 82.6,
-          "stderr": 0.03760507165451775,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "gpqa_diamond",
-          "label": "GPQA Diamond",
-          "pillar": "reasoning",
-          "raw": 0.8787878787878788,
-          "display": "87.9%",
-          "normalised": 71.1,
-          "stderr": 0.02325315795194205,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "scicode",
-          "label": "SciCode",
-          "pillar": "coding",
-          "raw": 0.460648148148148,
-          "display": "46.1%",
-          "normalised": 48.2,
-          "stderr": null,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        }
-      ],
-      "arena": [
-        {
-          "board": "document",
-          "elo": 1444,
-          "ci": 9,
-          "votes": 4591,
-          "rank": 30
-        }
-      ],
-      "eci": null,
-      "sources": [
-        "arena",
-        "epoch",
-        "openrouter"
-      ],
-      "pillarScores": {
-        "reasoning": 63.1,
-        "coding": 52,
-        "preference": 48.4,
-        "cost": 61.6
-      },
-      "pillarCoverage": {
-        "reasoning": 2,
-        "coding": 1,
-        "preference": 1,
-        "cost": 1
-      },
-      "score": 56.11,
-      "rank": 37,
-      "scoreUncertainty": 2.95,
       "coverage": 0.85,
       "tieGroup": 3
     },
@@ -7223,7 +7146,7 @@
         "reasoning": 68.4,
         "coding": 71.1,
         "preference": 42.2,
-        "cost": 29
+        "cost": 29.1
       },
       "pillarCoverage": {
         "reasoning": 4,
@@ -7231,9 +7154,92 @@
         "preference": 5,
         "cost": 1
       },
-      "score": 56.08,
-      "rank": 38,
+      "score": 56.09,
+      "rank": 37,
       "scoreUncertainty": 2.81,
+      "coverage": 0.85,
+      "tieGroup": 3
+    },
+    {
+      "slug": "qwen3-7-plus",
+      "name": "Qwen3.7 Plus",
+      "vendor": "Alibaba",
+      "country": "China",
+      "releaseDate": "2026-06-02",
+      "accessibility": null,
+      "contextLength": 1000000,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "supportsReasoning": true,
+      "pricing": {
+        "inputPerM": 0.23,
+        "outputPerM": 0.92,
+        "blendedPerM": 0.4025
+      },
+      "benchmarks": [
+        {
+          "id": "otis_mock_aime",
+          "label": "AIME (mock)",
+          "pillar": "reasoning",
+          "raw": 0.9333333333333333,
+          "display": "93.3%",
+          "normalised": 82.6,
+          "stderr": 0.03760507165451775,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "gpqa_diamond",
+          "label": "GPQA Diamond",
+          "pillar": "reasoning",
+          "raw": 0.8787878787878788,
+          "display": "87.9%",
+          "normalised": 71.1,
+          "stderr": 0.02325315795194205,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "scicode",
+          "label": "SciCode",
+          "pillar": "coding",
+          "raw": 0.460648148148148,
+          "display": "46.1%",
+          "normalised": 48.2,
+          "stderr": null,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        }
+      ],
+      "arena": [
+        {
+          "board": "document",
+          "elo": 1444,
+          "ci": 9,
+          "votes": 4591,
+          "rank": 30
+        }
+      ],
+      "eci": null,
+      "sources": [
+        "arena",
+        "epoch",
+        "openrouter"
+      ],
+      "pillarScores": {
+        "reasoning": 63.1,
+        "coding": 52,
+        "preference": 48.4,
+        "cost": 61.5
+      },
+      "pillarCoverage": {
+        "reasoning": 2,
+        "coding": 1,
+        "preference": 1,
+        "cost": 1
+      },
+      "score": 56.09,
+      "rank": 38,
+      "scoreUncertainty": 2.95,
       "coverage": 0.85,
       "tieGroup": 3
     },
@@ -7446,7 +7452,7 @@
         "reasoning": 59.9,
         "coding": 57,
         "preference": 63,
-        "cost": 35.6
+        "cost": 35.7
       },
       "pillarCoverage": {
         "reasoning": 4,
@@ -7454,7 +7460,7 @@
         "preference": 2,
         "cost": 1
       },
-      "score": 55.49,
+      "score": 55.51,
       "rank": 40,
       "scoreUncertainty": 2.83,
       "coverage": 0.85,
@@ -7594,9 +7600,9 @@
       ],
       "supportsReasoning": true,
       "pricing": {
-        "inputPerM": 0.7792,
-        "outputPerM": 1.5687,
-        "blendedPerM": 0.9766
+        "inputPerM": 0.8882,
+        "outputPerM": 1.5075,
+        "blendedPerM": 1.043
       },
       "benchmarks": [
         {
@@ -7679,14 +7685,14 @@
       "pillarScores": {
         "reasoning": 60.6,
         "coding": 52.4,
-        "cost": 50.1
+        "cost": 49.2
       },
       "pillarCoverage": {
         "reasoning": 3,
         "coding": 4,
         "cost": 1
       },
-      "score": 55.02,
+      "score": 54.82,
       "rank": 42,
       "scoreUncertainty": 6.34,
       "coverage": 0.65,
@@ -7869,7 +7875,7 @@
         "coding": 54.9,
         "agentic": 73.6,
         "preference": 35.9,
-        "cost": 39.3
+        "cost": 39.4
       },
       "pillarCoverage": {
         "reasoning": 6,
@@ -7878,113 +7884,10 @@
         "preference": 3,
         "cost": 1
       },
-      "score": 54.39,
+      "score": 54.41,
       "rank": 43,
       "scoreUncertainty": 0.81,
       "coverage": 1,
-      "tieGroup": 4
-    },
-    {
-      "slug": "qwen3-8-27b",
-      "name": "Qwen3.8 27B",
-      "vendor": "Alibaba",
-      "country": "China",
-      "releaseDate": "2026-08-14",
-      "accessibility": null,
-      "contextLength": 1024000,
-      "modalities": [
-        "image",
-        "text",
-        "video"
-      ],
-      "supportsReasoning": true,
-      "pricing": {
-        "inputPerM": 0.06,
-        "outputPerM": 1.25,
-        "blendedPerM": 0.3575
-      },
-      "benchmarks": [
-        {
-          "id": "otis_mock_aime",
-          "label": "AIME (mock)",
-          "pillar": "reasoning",
-          "raw": 0.8833333333333333,
-          "display": "88.3%",
-          "normalised": 69.6,
-          "stderr": 0.040786150848175176,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "arc_agi_2",
-          "label": "ARC-AGI-2",
-          "pillar": "reasoning",
-          "raw": 0.4236111111111111,
-          "display": "42.4%",
-          "normalised": 44.2,
-          "stderr": null,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "gpqa_diamond",
-          "label": "GPQA Diamond",
-          "pillar": "reasoning",
-          "raw": 0.8920454545454546,
-          "display": "89.2%",
-          "normalised": 75.4,
-          "stderr": 0.01960314004956419,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "scicode",
-          "label": "SciCode",
-          "pillar": "coding",
-          "raw": 0.466435185185185,
-          "display": "46.6%",
-          "normalised": 49.6,
-          "stderr": null,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "simpleqa_verified",
-          "label": "SimpleQA Verified",
-          "pillar": "reasoning",
-          "raw": 0.097,
-          "display": "9.7%",
-          "normalised": 4.2,
-          "stderr": 0.009363689373248062,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "webdev_arena",
-          "label": "WebDev Arena",
-          "pillar": "coding",
-          "raw": 1593.29,
-          "display": "1593",
-          "normalised": 61.8,
-          "stderr": null,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        }
-      ],
-      "arena": [],
-      "eci": null,
-      "sources": [
-        "epoch",
-        "openrouter"
-      ],
-      "pillarScores": {
-        "reasoning": 45.8,
-        "coding": 57.6,
-        "cost": 63.1
-      },
-      "pillarCoverage": {
-        "reasoning": 4,
-        "coding": 2,
-        "cost": 1
-      },
-      "score": 54.33,
-      "rank": 44,
-      "scoreUncertainty": 6.35,
-      "coverage": 0.65,
       "tieGroup": 4
     },
     {
@@ -8115,7 +8018,7 @@
         "cost": 1
       },
       "score": 54.15,
-      "rank": 45,
+      "rank": 44,
       "scoreUncertainty": 2.85,
       "coverage": 0.85,
       "tieGroup": 4
@@ -8226,8 +8129,111 @@
         "cost": 1
       },
       "score": 54.1,
-      "rank": 46,
+      "rank": 45,
       "scoreUncertainty": 6.34,
+      "coverage": 0.65,
+      "tieGroup": 4
+    },
+    {
+      "slug": "qwen3-8-27b",
+      "name": "Qwen3.8 27B",
+      "vendor": "Alibaba",
+      "country": "China",
+      "releaseDate": "2026-08-14",
+      "accessibility": null,
+      "contextLength": 1024000,
+      "modalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "supportsReasoning": true,
+      "pricing": {
+        "inputPerM": 0.035,
+        "outputPerM": 1.5,
+        "blendedPerM": 0.4013
+      },
+      "benchmarks": [
+        {
+          "id": "otis_mock_aime",
+          "label": "AIME (mock)",
+          "pillar": "reasoning",
+          "raw": 0.8833333333333333,
+          "display": "88.3%",
+          "normalised": 69.6,
+          "stderr": 0.040786150848175176,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "arc_agi_2",
+          "label": "ARC-AGI-2",
+          "pillar": "reasoning",
+          "raw": 0.4236111111111111,
+          "display": "42.4%",
+          "normalised": 44.2,
+          "stderr": null,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "gpqa_diamond",
+          "label": "GPQA Diamond",
+          "pillar": "reasoning",
+          "raw": 0.8920454545454546,
+          "display": "89.2%",
+          "normalised": 75.4,
+          "stderr": 0.01960314004956419,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "scicode",
+          "label": "SciCode",
+          "pillar": "coding",
+          "raw": 0.466435185185185,
+          "display": "46.6%",
+          "normalised": 49.6,
+          "stderr": null,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "simpleqa_verified",
+          "label": "SimpleQA Verified",
+          "pillar": "reasoning",
+          "raw": 0.097,
+          "display": "9.7%",
+          "normalised": 4.2,
+          "stderr": 0.009363689373248062,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "webdev_arena",
+          "label": "WebDev Arena",
+          "pillar": "coding",
+          "raw": 1593.29,
+          "display": "1593",
+          "normalised": 61.8,
+          "stderr": null,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        }
+      ],
+      "arena": [],
+      "eci": null,
+      "sources": [
+        "epoch",
+        "openrouter"
+      ],
+      "pillarScores": {
+        "reasoning": 45.8,
+        "coding": 57.6,
+        "cost": 61.5
+      },
+      "pillarCoverage": {
+        "reasoning": 4,
+        "coding": 2,
+        "cost": 1
+      },
+      "score": 53.96,
+      "rank": 46,
+      "scoreUncertainty": 6.35,
       "coverage": 0.65,
       "tieGroup": 4
     },
@@ -8362,7 +8368,7 @@
         "reasoning": 70.6,
         "coding": 69.1,
         "preference": 30.9,
-        "cost": 27.4
+        "cost": 27.5
       },
       "pillarCoverage": {
         "reasoning": 4,
@@ -8370,7 +8376,7 @@
         "preference": 4,
         "cost": 1
       },
-      "score": 53.19,
+      "score": 53.21,
       "rank": 47,
       "scoreUncertainty": 2.81,
       "coverage": 0.85,
@@ -8516,7 +8522,7 @@
         "coding": 47.3,
         "agentic": 64.2,
         "preference": 43.6,
-        "cost": 57.3
+        "cost": 57.2
       },
       "pillarCoverage": {
         "reasoning": 5,
@@ -8525,7 +8531,7 @@
         "preference": 2,
         "cost": 1
       },
-      "score": 53.12,
+      "score": 53.11,
       "rank": 48,
       "scoreUncertainty": 0.94,
       "coverage": 1,
@@ -8849,7 +8855,7 @@
         "reasoning": 64.6,
         "coding": 58.5,
         "preference": 48.9,
-        "cost": 29
+        "cost": 29.1
       },
       "pillarCoverage": {
         "reasoning": 5,
@@ -8857,7 +8863,7 @@
         "preference": 3,
         "cost": 1
       },
-      "score": 52.83,
+      "score": 52.85,
       "rank": 51,
       "scoreUncertainty": 2.81,
       "coverage": 0.85,
@@ -9089,137 +9095,6 @@
       "tieGroup": 4
     },
     {
-      "slug": "kimi-k3",
-      "name": "Kimi K3",
-      "vendor": "Moonshot",
-      "country": "China",
-      "releaseDate": "2026-07-16",
-      "accessibility": null,
-      "contextLength": 1048576,
-      "modalities": [
-        "image",
-        "text",
-        "video"
-      ],
-      "supportsReasoning": true,
-      "pricing": {
-        "inputPerM": 1.5,
-        "outputPerM": 7.5,
-        "blendedPerM": 3
-      },
-      "benchmarks": [
-        {
-          "id": "otis_mock_aime",
-          "label": "AIME (mock)",
-          "pillar": "reasoning",
-          "raw": 0.9722222222222222,
-          "display": "97.2%",
-          "normalised": 92.8,
-          "stderr": 0.011158359139033182,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "ale_bench",
-          "label": "ALE-Bench",
-          "pillar": "coding",
-          "raw": 1524.47,
-          "display": "152447.0%",
-          "normalised": 47.7,
-          "stderr": null,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "arc_agi_2",
-          "label": "ARC-AGI-2",
-          "pillar": "reasoning",
-          "raw": 0.6041666666666666,
-          "display": "60.4%",
-          "normalised": 63,
-          "stderr": null,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "gpqa_diamond",
-          "label": "GPQA Diamond",
-          "pillar": "reasoning",
-          "raw": 0.9311868686868687,
-          "display": "93.1%",
-          "normalised": 88,
-          "stderr": 0.014937225364194858,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "scicode",
-          "label": "SciCode",
-          "pillar": "coding",
-          "raw": 0.594907407407407,
-          "display": "59.5%",
-          "normalised": 80.3,
-          "stderr": null,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "simpleqa_verified",
-          "label": "SimpleQA Verified",
-          "pillar": "reasoning",
-          "raw": 0.506,
-          "display": "50.6%",
-          "normalised": 50.7,
-          "stderr": 0.015818160898606836,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "webdev_arena",
-          "label": "WebDev Arena",
-          "pillar": "coding",
-          "raw": 1674.26,
-          "display": "1674",
-          "normalised": 75.4,
-          "stderr": null,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        }
-      ],
-      "arena": [
-        {
-          "board": "code",
-          "elo": 1655,
-          "ci": 6,
-          "votes": 17061,
-          "rank": 14
-        },
-        {
-          "board": "text",
-          "elo": 1488,
-          "ci": 5,
-          "votes": 28280,
-          "rank": 16
-        }
-      ],
-      "eci": null,
-      "sources": [
-        "arena",
-        "epoch",
-        "openrouter"
-      ],
-      "pillarScores": {
-        "reasoning": 61.1,
-        "coding": 66.6,
-        "preference": 30.9,
-        "cost": 35.6
-      },
-      "pillarCoverage": {
-        "reasoning": 4,
-        "coding": 3,
-        "preference": 2,
-        "cost": 1
-      },
-      "score": 51.11,
-      "rank": 54,
-      "scoreUncertainty": 2.83,
-      "coverage": 0.85,
-      "tieGroup": 4
-    },
-    {
       "slug": "deepseek-chat",
       "name": "DeepSeek V3",
       "vendor": "DeepSeek",
@@ -9277,15 +9152,15 @@
       "pillarScores": {
         "reasoning": 22,
         "coding": 74.8,
-        "cost": 59.8
+        "cost": 59.7
       },
       "pillarCoverage": {
         "reasoning": 2,
         "coding": 1,
         "cost": 1
       },
-      "score": 51.03,
-      "rank": 55,
+      "score": 51.01,
+      "rank": 54,
       "scoreUncertainty": 6.38,
       "coverage": 0.65,
       "tieGroup": 4
@@ -9438,7 +9313,7 @@
         "cost": 1
       },
       "score": 50.86,
-      "rank": 56,
+      "rank": 55,
       "scoreUncertainty": 2.82,
       "coverage": 0.85,
       "tieGroup": 4
@@ -9611,7 +9486,7 @@
         "cost": 1
       },
       "score": 50.67,
-      "rank": 57,
+      "rank": 56,
       "scoreUncertainty": 0.87,
       "coverage": 1,
       "tieGroup": 5
@@ -9714,9 +9589,140 @@
         "cost": 1
       },
       "score": 50.42,
-      "rank": 58,
+      "rank": 57,
       "scoreUncertainty": 6.35,
       "coverage": 0.65,
+      "tieGroup": 5
+    },
+    {
+      "slug": "kimi-k3",
+      "name": "Kimi K3",
+      "vendor": "Moonshot",
+      "country": "China",
+      "releaseDate": "2026-07-16",
+      "accessibility": null,
+      "contextLength": 1048576,
+      "modalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "supportsReasoning": true,
+      "pricing": {
+        "inputPerM": 0.192,
+        "outputPerM": 15.9,
+        "blendedPerM": 4.119
+      },
+      "benchmarks": [
+        {
+          "id": "otis_mock_aime",
+          "label": "AIME (mock)",
+          "pillar": "reasoning",
+          "raw": 0.9722222222222222,
+          "display": "97.2%",
+          "normalised": 92.8,
+          "stderr": 0.011158359139033182,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "ale_bench",
+          "label": "ALE-Bench",
+          "pillar": "coding",
+          "raw": 1524.47,
+          "display": "152447.0%",
+          "normalised": 47.7,
+          "stderr": null,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "arc_agi_2",
+          "label": "ARC-AGI-2",
+          "pillar": "reasoning",
+          "raw": 0.6041666666666666,
+          "display": "60.4%",
+          "normalised": 63,
+          "stderr": null,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "gpqa_diamond",
+          "label": "GPQA Diamond",
+          "pillar": "reasoning",
+          "raw": 0.9311868686868687,
+          "display": "93.1%",
+          "normalised": 88,
+          "stderr": 0.014937225364194858,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "scicode",
+          "label": "SciCode",
+          "pillar": "coding",
+          "raw": 0.594907407407407,
+          "display": "59.5%",
+          "normalised": 80.3,
+          "stderr": null,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "simpleqa_verified",
+          "label": "SimpleQA Verified",
+          "pillar": "reasoning",
+          "raw": 0.506,
+          "display": "50.6%",
+          "normalised": 50.7,
+          "stderr": 0.015818160898606836,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "webdev_arena",
+          "label": "WebDev Arena",
+          "pillar": "coding",
+          "raw": 1674.26,
+          "display": "1674",
+          "normalised": 75.4,
+          "stderr": null,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        }
+      ],
+      "arena": [
+        {
+          "board": "code",
+          "elo": 1655,
+          "ci": 6,
+          "votes": 17061,
+          "rank": 14
+        },
+        {
+          "board": "text",
+          "elo": 1488,
+          "ci": 5,
+          "votes": 28280,
+          "rank": 16
+        }
+      ],
+      "eci": null,
+      "sources": [
+        "arena",
+        "epoch",
+        "openrouter"
+      ],
+      "pillarScores": {
+        "reasoning": 61.1,
+        "coding": 66.6,
+        "preference": 30.9,
+        "cost": 31.5
+      },
+      "pillarCoverage": {
+        "reasoning": 4,
+        "coding": 3,
+        "preference": 2,
+        "cost": 1
+      },
+      "score": 50.39,
+      "rank": 58,
+      "scoreUncertainty": 2.83,
+      "coverage": 0.85,
       "tieGroup": 5
     },
     {
@@ -9998,7 +10004,7 @@
         "coding": 56.7,
         "agentic": 57,
         "preference": 55.7,
-        "cost": 29
+        "cost": 29.1
       },
       "pillarCoverage": {
         "reasoning": 6,
@@ -10007,7 +10013,7 @@
         "preference": 2,
         "cost": 1
       },
-      "score": 49.84,
+      "score": 49.86,
       "rank": 60,
       "scoreUncertainty": 0.91,
       "coverage": 1,
@@ -10093,14 +10099,14 @@
       "pillarScores": {
         "coding": 48.5,
         "agentic": 72.2,
-        "cost": 29.5
+        "cost": 29.6
       },
       "pillarCoverage": {
         "coding": 3,
         "agentic": 2,
         "cost": 1
       },
-      "score": 49.78,
+      "score": 49.81,
       "rank": 61,
       "scoreUncertainty": 8.13,
       "coverage": 0.55,
@@ -10307,7 +10313,7 @@
         "reasoning": 47.8,
         "coding": 36.5,
         "agentic": 34.5,
-        "cost": 87.1
+        "cost": 86.9
       },
       "pillarCoverage": {
         "reasoning": 2,
@@ -10315,7 +10321,7 @@
         "agentic": 2,
         "cost": 1
       },
-      "score": 49.14,
+      "score": 49.11,
       "rank": 63,
       "scoreUncertainty": 3.71,
       "coverage": 0.8,
@@ -10482,7 +10488,7 @@
         "coding": 38,
         "agentic": 58.9,
         "preference": 46.8,
-        "cost": 44
+        "cost": 44.1
       },
       "pillarCoverage": {
         "reasoning": 1,
@@ -10491,7 +10497,7 @@
         "preference": 2,
         "cost": 1
       },
-      "score": 48.72,
+      "score": 48.74,
       "rank": 65,
       "scoreUncertainty": 1.2,
       "coverage": 1,
@@ -10557,14 +10563,14 @@
       "pillarScores": {
         "reasoning": 52.4,
         "coding": 21.5,
-        "cost": 87.3
+        "cost": 87.2
       },
       "pillarCoverage": {
         "reasoning": 2,
         "coding": 1,
         "cost": 1
       },
-      "score": 48.57,
+      "score": 48.55,
       "rank": 66,
       "scoreUncertainty": 6.38,
       "coverage": 0.65,
@@ -11020,7 +11026,7 @@
         "reasoning": 48.6,
         "coding": 43.3,
         "preference": 41.7,
-        "cost": 62.1
+        "cost": 62
       },
       "pillarCoverage": {
         "reasoning": 2,
@@ -11028,7 +11034,7 @@
         "preference": 1,
         "cost": 1
       },
-      "score": 47.8,
+      "score": 47.78,
       "rank": 70,
       "scoreUncertainty": 2.88,
       "coverage": 0.85,
@@ -12091,14 +12097,14 @@
       "pillarScores": {
         "coding": 37.9,
         "agentic": 65.9,
-        "cost": 29.5
+        "cost": 29.6
       },
       "pillarCoverage": {
         "coding": 2,
         "agentic": 1,
         "cost": 1
       },
-      "score": 43.25,
+      "score": 43.27,
       "rank": 80,
       "scoreUncertainty": 8.14,
       "coverage": 0.55,
@@ -12173,14 +12179,14 @@
       "pillarScores": {
         "coding": 37,
         "agentic": 62.2,
-        "cost": 33.8
+        "cost": 33.9
       },
       "pillarCoverage": {
         "coding": 2,
         "agentic": 2,
         "cost": 1
       },
-      "score": 43,
+      "score": 43.03,
       "rank": 81,
       "scoreUncertainty": 8.14,
       "coverage": 0.55,
@@ -12287,111 +12293,6 @@
       },
       "score": 42.93,
       "rank": 82,
-      "scoreUncertainty": 6.35,
-      "coverage": 0.65,
-      "tieGroup": 6
-    },
-    {
-      "slug": "gemini-3-5-flash-lite",
-      "name": "Gemini 3.5 Flash Lite",
-      "vendor": "Google",
-      "country": "United States of America",
-      "releaseDate": "2026-07-21",
-      "accessibility": null,
-      "contextLength": 1048576,
-      "modalities": [
-        "audio",
-        "file",
-        "image",
-        "text",
-        "video"
-      ],
-      "supportsReasoning": true,
-      "pricing": {
-        "inputPerM": 0.15,
-        "outputPerM": 1.25,
-        "blendedPerM": 0.425
-      },
-      "benchmarks": [
-        {
-          "id": "otis_mock_aime",
-          "label": "AIME (mock)",
-          "pillar": "reasoning",
-          "raw": 0.7111111111111111,
-          "display": "71.1%",
-          "normalised": 24.6,
-          "stderr": 0.0683294324254051,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "ale_bench",
-          "label": "ALE-Bench",
-          "pillar": "coding",
-          "raw": 765.27,
-          "display": "76527.0%",
-          "normalised": 19.9,
-          "stderr": null,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "arc_agi_2",
-          "label": "ARC-AGI-2",
-          "pillar": "reasoning",
-          "raw": 0.10277777777777779,
-          "display": "10.3%",
-          "normalised": 10.7,
-          "stderr": null,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "gpqa_diamond",
-          "label": "GPQA Diamond",
-          "pillar": "reasoning",
-          "raw": 0.8333333333333334,
-          "display": "83.3%",
-          "normalised": 56.4,
-          "stderr": 0.026552207828215258,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "scicode",
-          "label": "SciCode",
-          "pillar": "coding",
-          "raw": 0.41319444444444403,
-          "display": "41.3%",
-          "normalised": 36.8,
-          "stderr": null,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "webdev_arena",
-          "label": "WebDev Arena",
-          "pillar": "coding",
-          "raw": 1446.62,
-          "display": "1447",
-          "normalised": 37.2,
-          "stderr": null,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        }
-      ],
-      "arena": [],
-      "eci": null,
-      "sources": [
-        "epoch",
-        "openrouter"
-      ],
-      "pillarScores": {
-        "reasoning": 35.2,
-        "coding": 39.4,
-        "cost": 60.9
-      },
-      "pillarCoverage": {
-        "reasoning": 3,
-        "coding": 3,
-        "cost": 1
-      },
-      "score": 42.75,
-      "rank": 83,
       "scoreUncertainty": 6.35,
       "coverage": 0.65,
       "tieGroup": 6
@@ -12567,7 +12468,7 @@
         "coding": 54,
         "agentic": 57.4,
         "preference": 18.1,
-        "cost": 33.8
+        "cost": 33.9
       },
       "pillarCoverage": {
         "reasoning": 6,
@@ -12576,10 +12477,115 @@
         "preference": 1,
         "cost": 1
       },
-      "score": 42.75,
-      "rank": 84,
+      "score": 42.77,
+      "rank": 83,
       "scoreUncertainty": 0.93,
       "coverage": 1,
+      "tieGroup": 6
+    },
+    {
+      "slug": "gemini-3-5-flash-lite",
+      "name": "Gemini 3.5 Flash Lite",
+      "vendor": "Google",
+      "country": "United States of America",
+      "releaseDate": "2026-07-21",
+      "accessibility": null,
+      "contextLength": 1048576,
+      "modalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "supportsReasoning": true,
+      "pricing": {
+        "inputPerM": 0.15,
+        "outputPerM": 1.25,
+        "blendedPerM": 0.425
+      },
+      "benchmarks": [
+        {
+          "id": "otis_mock_aime",
+          "label": "AIME (mock)",
+          "pillar": "reasoning",
+          "raw": 0.7111111111111111,
+          "display": "71.1%",
+          "normalised": 24.6,
+          "stderr": 0.0683294324254051,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "ale_bench",
+          "label": "ALE-Bench",
+          "pillar": "coding",
+          "raw": 765.27,
+          "display": "76527.0%",
+          "normalised": 19.9,
+          "stderr": null,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "arc_agi_2",
+          "label": "ARC-AGI-2",
+          "pillar": "reasoning",
+          "raw": 0.10277777777777779,
+          "display": "10.3%",
+          "normalised": 10.7,
+          "stderr": null,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "gpqa_diamond",
+          "label": "GPQA Diamond",
+          "pillar": "reasoning",
+          "raw": 0.8333333333333334,
+          "display": "83.3%",
+          "normalised": 56.4,
+          "stderr": 0.026552207828215258,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "scicode",
+          "label": "SciCode",
+          "pillar": "coding",
+          "raw": 0.41319444444444403,
+          "display": "41.3%",
+          "normalised": 36.8,
+          "stderr": null,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "webdev_arena",
+          "label": "WebDev Arena",
+          "pillar": "coding",
+          "raw": 1446.62,
+          "display": "1447",
+          "normalised": 37.2,
+          "stderr": null,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        }
+      ],
+      "arena": [],
+      "eci": null,
+      "sources": [
+        "epoch",
+        "openrouter"
+      ],
+      "pillarScores": {
+        "reasoning": 35.2,
+        "coding": 39.4,
+        "cost": 60.8
+      },
+      "pillarCoverage": {
+        "reasoning": 3,
+        "coding": 3,
+        "cost": 1
+      },
+      "score": 42.72,
+      "rank": 84,
+      "scoreUncertainty": 6.35,
+      "coverage": 0.65,
       "tieGroup": 6
     },
     {
@@ -12686,60 +12692,100 @@
       "tieGroup": 6
     },
     {
-      "slug": "qwen3-32b",
-      "name": "Qwen3 32B",
-      "vendor": "Alibaba",
+      "slug": "glm-4-7",
+      "name": "GLM 4.7",
+      "vendor": "Z.ai",
       "country": "China",
-      "releaseDate": "2025-04-29",
+      "releaseDate": "2025-12-22",
       "accessibility": null,
-      "contextLength": 131072,
+      "contextLength": 202752,
       "modalities": [
         "text"
       ],
       "supportsReasoning": true,
       "pricing": {
-        "inputPerM": 0.08,
-        "outputPerM": 0.28,
-        "blendedPerM": 0.13
+        "inputPerM": 0.4,
+        "outputPerM": 1.75,
+        "blendedPerM": 0.7375
       },
       "benchmarks": [
-        {
-          "id": "aider_polyglot",
-          "label": "Aider Polyglot",
-          "pillar": "coding",
-          "raw": 40,
-          "display": "4000.0%",
-          "normalised": 43.1,
-          "stderr": null,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
         {
           "id": "otis_mock_aime",
           "label": "AIME (mock)",
           "pillar": "reasoning",
-          "raw": 0.6694444444444444,
-          "display": "66.9%",
-          "normalised": 13.8,
-          "stderr": 0.06040106323530329,
+          "raw": 0.8333333333333334,
+          "display": "83.3%",
+          "normalised": 56.5,
+          "stderr": 0.04767312946227961,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "ale_bench",
+          "label": "ALE-Bench",
+          "pillar": "coding",
+          "raw": 399.48,
+          "display": "39948.0%",
+          "normalised": 6.5,
+          "stderr": null,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "frontiermath",
+          "label": "FrontierMath",
+          "pillar": "reasoning",
+          "raw": 0.024390243902439025,
+          "display": "2.4%",
+          "normalised": 4.1,
+          "stderr": 0.009121434048862995,
           "sourceUrl": "https://epoch.ai/benchmarks"
         },
         {
           "id": "gpqa_diamond",
           "label": "GPQA Diamond",
           "pillar": "reasoning",
-          "raw": 0.6571969696969697,
-          "display": "65.7%",
-          "normalised": 0,
-          "stderr": 0.027890331058144285,
+          "raw": 0.8333333333333334,
+          "display": "83.3%",
+          "normalised": 56.4,
+          "stderr": 0.02374901666263655,
           "sourceUrl": "https://epoch.ai/benchmarks"
         },
         {
           "id": "scicode",
           "label": "SciCode",
           "pillar": "coding",
-          "raw": 0.354166666666667,
-          "display": "35.4%",
-          "normalised": 22.7,
+          "raw": 0.451388888888889,
+          "display": "45.1%",
+          "normalised": 46,
+          "stderr": null,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "simpleqa_verified",
+          "label": "SimpleQA Verified",
+          "pillar": "reasoning",
+          "raw": 0.322,
+          "display": "32.2%",
+          "normalised": 29.8,
+          "stderr": 0.014782913600996744,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "terminalbench",
+          "label": "Terminal-Bench",
+          "pillar": "agentic",
+          "raw": 0.333895131086,
+          "display": "33.4%",
+          "normalised": 36.9,
+          "stderr": 0.028414299458,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "webdev_arena",
+          "label": "WebDev Arena",
+          "pillar": "coding",
+          "raw": 1434.7,
+          "display": "1435",
+          "normalised": 35.1,
           "stderr": null,
           "sourceUrl": "https://epoch.ai/benchmarks"
         }
@@ -12751,19 +12797,21 @@
         "openrouter"
       ],
       "pillarScores": {
-        "reasoning": 20.9,
-        "coding": 40.6,
-        "cost": 76.2
+        "reasoning": 38.9,
+        "coding": 37.8,
+        "agentic": 40.7,
+        "cost": 53.7
       },
       "pillarCoverage": {
-        "reasoning": 2,
-        "coding": 2,
+        "reasoning": 4,
+        "coding": 3,
+        "agentic": 1,
         "cost": 1
       },
-      "score": 41.24,
+      "score": 41.67,
       "rank": 86,
-      "scoreUncertainty": 6.36,
-      "coverage": 0.65,
+      "scoreUncertainty": 3.7,
+      "coverage": 0.8,
       "tieGroup": 6
     },
     {
@@ -12870,100 +12918,60 @@
       "tieGroup": 6
     },
     {
-      "slug": "glm-4-7",
-      "name": "GLM 4.7",
-      "vendor": "Z.ai",
+      "slug": "qwen3-32b",
+      "name": "Qwen3 32B",
+      "vendor": "Alibaba",
       "country": "China",
-      "releaseDate": "2025-12-22",
+      "releaseDate": "2025-04-29",
       "accessibility": null,
-      "contextLength": 202752,
+      "contextLength": 131072,
       "modalities": [
         "text"
       ],
       "supportsReasoning": true,
       "pricing": {
-        "inputPerM": 0.6,
-        "outputPerM": 2.2,
-        "blendedPerM": 1
+        "inputPerM": 0.08,
+        "outputPerM": 0.28,
+        "blendedPerM": 0.13
       },
       "benchmarks": [
         {
-          "id": "otis_mock_aime",
-          "label": "AIME (mock)",
-          "pillar": "reasoning",
-          "raw": 0.8333333333333334,
-          "display": "83.3%",
-          "normalised": 56.5,
-          "stderr": 0.04767312946227961,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "ale_bench",
-          "label": "ALE-Bench",
+          "id": "aider_polyglot",
+          "label": "Aider Polyglot",
           "pillar": "coding",
-          "raw": 399.48,
-          "display": "39948.0%",
-          "normalised": 6.5,
+          "raw": 40,
+          "display": "4000.0%",
+          "normalised": 43.1,
           "stderr": null,
           "sourceUrl": "https://epoch.ai/benchmarks"
         },
         {
-          "id": "frontiermath",
-          "label": "FrontierMath",
+          "id": "otis_mock_aime",
+          "label": "AIME (mock)",
           "pillar": "reasoning",
-          "raw": 0.024390243902439025,
-          "display": "2.4%",
-          "normalised": 4.1,
-          "stderr": 0.009121434048862995,
+          "raw": 0.6694444444444444,
+          "display": "66.9%",
+          "normalised": 13.8,
+          "stderr": 0.06040106323530329,
           "sourceUrl": "https://epoch.ai/benchmarks"
         },
         {
           "id": "gpqa_diamond",
           "label": "GPQA Diamond",
           "pillar": "reasoning",
-          "raw": 0.8333333333333334,
-          "display": "83.3%",
-          "normalised": 56.4,
-          "stderr": 0.02374901666263655,
+          "raw": 0.6571969696969697,
+          "display": "65.7%",
+          "normalised": 0,
+          "stderr": 0.027890331058144285,
           "sourceUrl": "https://epoch.ai/benchmarks"
         },
         {
           "id": "scicode",
           "label": "SciCode",
           "pillar": "coding",
-          "raw": 0.451388888888889,
-          "display": "45.1%",
-          "normalised": 46,
-          "stderr": null,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "simpleqa_verified",
-          "label": "SimpleQA Verified",
-          "pillar": "reasoning",
-          "raw": 0.322,
-          "display": "32.2%",
-          "normalised": 29.8,
-          "stderr": 0.014782913600996744,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "terminalbench",
-          "label": "Terminal-Bench",
-          "pillar": "agentic",
-          "raw": 0.333895131086,
-          "display": "33.4%",
-          "normalised": 36.9,
-          "stderr": 0.028414299458,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "webdev_arena",
-          "label": "WebDev Arena",
-          "pillar": "coding",
-          "raw": 1434.7,
-          "display": "1435",
-          "normalised": 35.1,
+          "raw": 0.354166666666667,
+          "display": "35.4%",
+          "normalised": 22.7,
           "stderr": null,
           "sourceUrl": "https://epoch.ai/benchmarks"
         }
@@ -12975,21 +12983,19 @@
         "openrouter"
       ],
       "pillarScores": {
-        "reasoning": 38.9,
-        "coding": 37.8,
-        "agentic": 40.7,
-        "cost": 49.8
+        "reasoning": 20.9,
+        "coding": 40.6,
+        "cost": 76.1
       },
       "pillarCoverage": {
-        "reasoning": 4,
-        "coding": 3,
-        "agentic": 1,
+        "reasoning": 2,
+        "coding": 2,
         "cost": 1
       },
-      "score": 40.94,
+      "score": 41.22,
       "rank": 88,
-      "scoreUncertainty": 3.7,
-      "coverage": 0.8,
+      "scoreUncertainty": 6.36,
+      "coverage": 0.65,
       "tieGroup": 6
     },
     {
@@ -13268,7 +13274,7 @@
         "reasoning": 37,
         "coding": 29.2,
         "agentic": 41.8,
-        "cost": 54.7
+        "cost": 54.6
       },
       "pillarCoverage": {
         "reasoning": 6,
@@ -13276,7 +13282,7 @@
         "agentic": 1,
         "cost": 1
       },
-      "score": 38.78,
+      "score": 38.76,
       "rank": 90,
       "scoreUncertainty": 3.69,
       "coverage": 0.8,
@@ -13383,7 +13389,7 @@
         "reasoning": 27.3,
         "coding": 29.6,
         "agentic": 31.8,
-        "cost": 75.4
+        "cost": 75.3
       },
       "pillarCoverage": {
         "reasoning": 5,
@@ -13391,7 +13397,7 @@
         "agentic": 1,
         "cost": 1
       },
-      "score": 37.88,
+      "score": 37.86,
       "rank": 91,
       "scoreUncertainty": 3.75,
       "coverage": 0.8,
@@ -13497,14 +13503,14 @@
       "pillarScores": {
         "reasoning": 18.6,
         "coding": 41.7,
-        "cost": 63.4
+        "cost": 63.3
       },
       "pillarCoverage": {
         "reasoning": 5,
         "coding": 2,
         "cost": 1
       },
-      "score": 37.82,
+      "score": 37.8,
       "rank": 92,
       "scoreUncertainty": 6.35,
       "coverage": 0.65,
@@ -13761,7 +13767,7 @@
         "coding": 40.6,
         "agentic": 34.3,
         "preference": 43.9,
-        "cost": 26.6
+        "cost": 26.7
       },
       "pillarCoverage": {
         "reasoning": 6,
@@ -13770,7 +13776,7 @@
         "preference": 2,
         "cost": 1
       },
-      "score": 36.72,
+      "score": 36.73,
       "rank": 94,
       "scoreUncertainty": 0.85,
       "coverage": 1,
@@ -13855,7 +13861,7 @@
         "reasoning": 19.6,
         "coding": 32.3,
         "agentic": 17.9,
-        "cost": 89.7
+        "cost": 89.5
       },
       "pillarCoverage": {
         "reasoning": 2,
@@ -13863,7 +13869,7 @@
         "agentic": 1,
         "cost": 1
       },
-      "score": 36.39,
+      "score": 36.36,
       "rank": 95,
       "scoreUncertainty": 3.73,
       "coverage": 0.8,
@@ -13949,14 +13955,14 @@
       "pillarScores": {
         "reasoning": 38.9,
         "coding": 18.9,
-        "cost": 61
+        "cost": 60.9
       },
       "pillarCoverage": {
         "reasoning": 4,
         "coding": 1,
         "cost": 1
       },
-      "score": 36.31,
+      "score": 36.28,
       "rank": 96,
       "scoreUncertainty": 6.37,
       "coverage": 0.65,
@@ -14060,9 +14066,9 @@
       ],
       "supportsReasoning": true,
       "pricing": {
-        "inputPerM": 0.079,
-        "outputPerM": 0.116,
-        "blendedPerM": 0.0883
+        "inputPerM": 0.085,
+        "outputPerM": 0.125,
+        "blendedPerM": 0.095
       },
       "benchmarks": [
         {
@@ -14116,7 +14122,7 @@
         "reasoning": 29.5,
         "coding": 22.4,
         "agentic": 22.2,
-        "cost": 81.2
+        "cost": 80.1
       },
       "pillarCoverage": {
         "reasoning": 2,
@@ -14124,81 +14130,10 @@
         "agentic": 1,
         "cost": 1
       },
-      "score": 35.61,
+      "score": 35.4,
       "rank": 98,
       "scoreUncertainty": 3.77,
       "coverage": 0.8,
-      "tieGroup": 8
-    },
-    {
-      "slug": "qwen3-14b",
-      "name": "Qwen3 14B",
-      "vendor": "Alibaba",
-      "country": "China",
-      "releaseDate": "2025-04-29",
-      "accessibility": null,
-      "contextLength": 40960,
-      "modalities": [
-        "text"
-      ],
-      "supportsReasoning": true,
-      "pricing": {
-        "inputPerM": 0.12,
-        "outputPerM": 0.24,
-        "blendedPerM": 0.15
-      },
-      "benchmarks": [
-        {
-          "id": "otis_mock_aime",
-          "label": "AIME (mock)",
-          "pillar": "reasoning",
-          "raw": 0.6638888888888889,
-          "display": "66.4%",
-          "normalised": 12.3,
-          "stderr": 0.06190655406811223,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "gpqa_diamond",
-          "label": "GPQA Diamond",
-          "pillar": "reasoning",
-          "raw": 0.6376262626262627,
-          "display": "63.8%",
-          "normalised": 0,
-          "stderr": 0.02931953778086544,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        },
-        {
-          "id": "scicode",
-          "label": "SciCode",
-          "pillar": "coding",
-          "raw": 0.315972222222222,
-          "display": "31.6%",
-          "normalised": 13.6,
-          "stderr": null,
-          "sourceUrl": "https://epoch.ai/benchmarks"
-        }
-      ],
-      "arena": [],
-      "eci": null,
-      "sources": [
-        "epoch",
-        "openrouter"
-      ],
-      "pillarScores": {
-        "reasoning": 20.5,
-        "coding": 26.2,
-        "cost": 74.3
-      },
-      "pillarCoverage": {
-        "reasoning": 2,
-        "coding": 1,
-        "cost": 1
-      },
-      "score": 35.11,
-      "rank": 99,
-      "scoreUncertainty": 6.38,
-      "coverage": 0.65,
       "tieGroup": 8
     },
     {
@@ -14297,9 +14232,80 @@
         "coding": 3
       },
       "score": 35.1,
-      "rank": 100,
+      "rank": 99,
       "scoreUncertainty": 9.02,
       "coverage": 0.5,
+      "tieGroup": 8
+    },
+    {
+      "slug": "qwen3-14b",
+      "name": "Qwen3 14B",
+      "vendor": "Alibaba",
+      "country": "China",
+      "releaseDate": "2025-04-29",
+      "accessibility": null,
+      "contextLength": 40960,
+      "modalities": [
+        "text"
+      ],
+      "supportsReasoning": true,
+      "pricing": {
+        "inputPerM": 0.12,
+        "outputPerM": 0.24,
+        "blendedPerM": 0.15
+      },
+      "benchmarks": [
+        {
+          "id": "otis_mock_aime",
+          "label": "AIME (mock)",
+          "pillar": "reasoning",
+          "raw": 0.6638888888888889,
+          "display": "66.4%",
+          "normalised": 12.3,
+          "stderr": 0.06190655406811223,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "gpqa_diamond",
+          "label": "GPQA Diamond",
+          "pillar": "reasoning",
+          "raw": 0.6376262626262627,
+          "display": "63.8%",
+          "normalised": 0,
+          "stderr": 0.02931953778086544,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        },
+        {
+          "id": "scicode",
+          "label": "SciCode",
+          "pillar": "coding",
+          "raw": 0.315972222222222,
+          "display": "31.6%",
+          "normalised": 13.6,
+          "stderr": null,
+          "sourceUrl": "https://epoch.ai/benchmarks"
+        }
+      ],
+      "arena": [],
+      "eci": null,
+      "sources": [
+        "epoch",
+        "openrouter"
+      ],
+      "pillarScores": {
+        "reasoning": 20.5,
+        "coding": 26.2,
+        "cost": 74.2
+      },
+      "pillarCoverage": {
+        "reasoning": 2,
+        "coding": 1,
+        "cost": 1
+      },
+      "score": 35.08,
+      "rank": 100,
+      "scoreUncertainty": 6.38,
+      "coverage": 0.65,
       "tieGroup": 8
     },
     {
@@ -14587,7 +14593,7 @@
         "coding": 29,
         "agentic": 40.1,
         "preference": 27.8,
-        "cost": 33.8
+        "cost": 33.9
       },
       "pillarCoverage": {
         "reasoning": 4,
@@ -14596,7 +14602,7 @@
         "preference": 2,
         "cost": 1
       },
-      "score": 33.87,
+      "score": 33.89,
       "rank": 102,
       "scoreUncertainty": 0.93,
       "coverage": 1,
@@ -14660,14 +14666,14 @@
       "pillarScores": {
         "reasoning": 16.8,
         "coding": 16,
-        "cost": 86.8
+        "cost": 86.6
       },
       "pillarCoverage": {
         "reasoning": 2,
         "coding": 1,
         "cost": 1
       },
-      "score": 32.65,
+      "score": 32.6,
       "rank": 103,
       "scoreUncertainty": 6.38,
       "coverage": 0.65,
@@ -14794,7 +14800,7 @@
         "coding": 43.5,
         "agentic": 48,
         "preference": 28.2,
-        "cost": 14.8
+        "cost": 14.9
       },
       "pillarCoverage": {
         "reasoning": 4,
@@ -14803,7 +14809,7 @@
         "preference": 1,
         "cost": 1
       },
-      "score": 32.06,
+      "score": 32.08,
       "rank": 104,
       "scoreUncertainty": 1.04,
       "coverage": 1,
@@ -14868,14 +14874,14 @@
       "pillarScores": {
         "reasoning": 16.8,
         "coding": 16,
-        "cost": 83.3
+        "cost": 83.2
       },
       "pillarCoverage": {
         "reasoning": 2,
         "coding": 1,
         "cost": 1
       },
-      "score": 31.84,
+      "score": 31.82,
       "rank": 105,
       "scoreUncertainty": 6.38,
       "coverage": 0.65,
@@ -15043,14 +15049,14 @@
       "pillarScores": {
         "reasoning": 16.8,
         "coding": 16.6,
-        "cost": 79.6
+        "cost": 79.5
       },
       "pillarCoverage": {
         "reasoning": 2,
         "coding": 2,
         "cost": 1
       },
-      "score": 31.22,
+      "score": 31.19,
       "rank": 107,
       "scoreUncertainty": 6.36,
       "coverage": 0.65,
@@ -15176,14 +15182,14 @@
       "pillarScores": {
         "reasoning": 21.5,
         "coding": 33.5,
-        "cost": 42.5
+        "cost": 42.6
       },
       "pillarCoverage": {
         "reasoning": 6,
         "coding": 3,
         "cost": 1
       },
-      "score": 30.96,
+      "score": 30.98,
       "rank": 108,
       "scoreUncertainty": 6.34,
       "coverage": 0.65,
@@ -15269,14 +15275,14 @@
       "pillarScores": {
         "reasoning": 17.2,
         "coding": 16,
-        "cost": 76.1
+        "cost": 76
       },
       "pillarCoverage": {
         "reasoning": 4,
         "coding": 1,
         "cost": 1
       },
-      "score": 30.33,
+      "score": 30.31,
       "rank": 109,
       "scoreUncertainty": 6.37,
       "coverage": 0.65,
@@ -15382,14 +15388,14 @@
       "pillarScores": {
         "reasoning": 17,
         "coding": 18.4,
-        "cost": 72.4
+        "cost": 72.3
       },
       "pillarCoverage": {
         "reasoning": 5,
         "coding": 2,
         "cost": 1
       },
-      "score": 30.32,
+      "score": 30.3,
       "rank": 110,
       "scoreUncertainty": 6.35,
       "coverage": 0.65,
@@ -15678,7 +15684,7 @@
         "coding": 24.7,
         "agentic": 20.9,
         "preference": 18.1,
-        "cost": 39.7
+        "cost": 39.8
       },
       "pillarCoverage": {
         "reasoning": 6,
@@ -15687,7 +15693,7 @@
         "preference": 1,
         "cost": 1
       },
-      "score": 23.66,
+      "score": 23.68,
       "rank": 113,
       "scoreUncertainty": 1.02,
       "coverage": 1,
