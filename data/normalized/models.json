@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-17T13:12:09.008Z",
+  "generatedAt": "2026-12-17T22:08:24.536Z",
   "snapshotDates": {
     "epoch": "2026-12-17",
     "arena": "2026-10-15",
     "openrouter": "2026-12-17"
   },
   "snapshotFetchedAt": {
-    "epoch": "2026-12-17T13:12:09.008Z",
+    "epoch": "2026-12-17T22:08:24.536Z",
     "arena": "2026-10-15T04:44:23.512Z",
-    "openrouter": "2026-12-17T13:12:08.815Z"
+    "openrouter": "2026-12-17T22:08:24.309Z"
   },
   "models": [
     {
@@ -1481,8 +1481,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 163840,
-      "inputPerM": 0.26,
-      "outputPerM": 0.38,
+      "inputPerM": 0.27,
+      "outputPerM": 0.41,
       "modalities": [
         "text"
       ],
@@ -1705,8 +1705,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 1048576,
-      "inputPerM": 0.888188,
-      "outputPerM": 1.5082,
+      "inputPerM": 0.8434699999999999,
+      "outputPerM": 1.5381,
       "modalities": [
         "text"
       ],
@@ -1998,7 +1998,7 @@
         },
         {
           "id": "arc_agi_2",
-          "raw": 0.771,
+          "raw": 0.7708,
           "stderr": null
         },
         {
@@ -4670,7 +4670,7 @@
         },
         {
           "id": "scicode",
-          "raw": 0.392361111111111,
+          "raw": 0.390046296296296,
           "stderr": null
         },
         {
@@ -4971,6 +4971,57 @@
         {
           "id": "ale_bench",
           "raw": 3036.03,
+          "stderr": null
+        }
+      ],
+      "arena": [],
+      "sources": [
+        "epoch",
+        "openrouter"
+      ]
+    },
+    {
+      "slug": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "vendor": "OpenAI",
+      "country": "United States of America",
+      "releaseDate": "2026-12-11",
+      "accessibility": null,
+      "eci": null,
+      "contextLength": 1050000,
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "modalities": [
+        "file",
+        "image",
+        "text",
+        "audio"
+      ],
+      "supportsReasoning": true,
+      "benchmarks": [
+        {
+          "id": "gpqa_diamond",
+          "raw": 0.9652777777777778,
+          "stderr": 0.012462485080633932
+        },
+        {
+          "id": "otis_mock_aime",
+          "raw": 1,
+          "stderr": 0
+        },
+        {
+          "id": "arc_agi_2",
+          "raw": 0.9583333333333335,
+          "stderr": null
+        },
+        {
+          "id": "simpleqa_verified",
+          "raw": 0.764,
+          "stderr": 0.013434451402438602
+        },
+        {
+          "id": "ale_bench",
+          "raw": 3372.47,
           "stderr": null
         }
       ],
@@ -6719,8 +6770,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 262144,
-      "inputPerM": 0.08499999999999999,
-      "outputPerM": 0.125,
+      "inputPerM": 0.07,
+      "outputPerM": 0.103,
       "modalities": [
         "text",
         "image",
@@ -8283,12 +8334,6 @@
       "reason": "no public API pricing found on OpenRouter"
     },
     {
-      "source": "epoch+openrouter",
-      "raw": "gpt-6-3-astra",
-      "slug": "gpt-6-3-astra",
-      "reason": "too few results to rank (3 benchmarks, no Arena votes)"
-    },
-    {
       "source": "arena",
       "raw": "gpt-image-1",
       "slug": "gpt-image-1",
@@ -9756,9 +9801,9 @@
   "stats": {
     "epochModels": 388,
     "arenaModels": 65,
-    "openrouterModels": 348,
+    "openrouterModels": 350,
     "joined": 518,
-    "eligible": 113,
+    "eligible": 114,
     "arenaMatchRate": 0.9384615384615385,
     "arenaTopMatchRate": 1
   }
