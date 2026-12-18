@@ -1,7 +1,64 @@
 {
-  "fetchedAt": "2026-12-18T12:52:09.199Z",
+  "fetchedAt": "2026-12-18T22:02:36.183Z",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
+    {
+      "id": "~google/gemini-helium-latest",
+      "name": "Google: Gemini Helium Latest",
+      "created": 1797612338,
+      "contextLength": 1048576,
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "inputModalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "google/gemini-helium",
+      "name": "Google: Gemini Helium",
+      "created": 1797612338,
+      "contextLength": 1048576,
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "inputModalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "google/gemini-helium:batch",
+      "name": "Google: Gemini Helium (batch)",
+      "created": 1797612338,
+      "contextLength": 1048576,
+      "inputPerM": 0.75,
+      "outputPerM": 3.75,
+      "inputModalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
     {
       "id": "mistralai/mistral-5-flash",
       "name": "Mistral: Mistral 5 Flash",
@@ -25,6 +82,22 @@
       "contextLength": 1048576,
       "inputPerM": 0.041999999999999996,
       "outputPerM": 0.12,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "nex-agi/nex-ic",
+      "name": "Nex AGI: Nex-IC",
+      "created": 1797504610,
+      "contextLength": 262144,
+      "inputPerM": 0.6,
+      "outputPerM": 2.4,
       "inputModalities": [
         "text",
         "image"
@@ -88,7 +161,7 @@
       "created": 1797250980,
       "contextLength": 1048576,
       "inputPerM": 0.034,
-      "outputPerM": 0.55,
+      "outputPerM": 0.6,
       "inputModalities": [
         "text",
         "image"
@@ -119,8 +192,8 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
       "created": 1797250980,
       "contextLength": 1048576,
-      "inputPerM": 0.6,
-      "outputPerM": 1.4500000000000002,
+      "inputPerM": 0.55,
+      "outputPerM": 1.4,
       "inputModalities": [
         "text",
         "image"
@@ -344,25 +417,6 @@
         "text"
       ],
       "supportsReasoning": false
-    },
-    {
-      "id": "~google/gemini-hydrogen-latest",
-      "name": "Google: Gemini Hydrogen Latest",
-      "created": 1796076157,
-      "contextLength": 1048576,
-      "inputPerM": 1.5,
-      "outputPerM": 7.5,
-      "inputModalities": [
-        "audio",
-        "file",
-        "image",
-        "text",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
     },
     {
       "id": "~google/gemini-carbon-latest",
@@ -1312,8 +1366,8 @@
       "name": "MiniMax: MiniMax M3.1 Flash",
       "created": 1792379569,
       "contextLength": 1048576,
-      "inputPerM": 0.15,
-      "outputPerM": 0.6,
+      "inputPerM": 0.075,
+      "outputPerM": 0.3,
       "inputModalities": [
         "text",
         "image",
@@ -2238,7 +2292,7 @@
       "created": 1789399150,
       "contextLength": 1048576,
       "inputPerM": 0.034,
-      "outputPerM": 0.55,
+      "outputPerM": 0.6,
       "inputModalities": [
         "text",
         "image"
@@ -2253,8 +2307,8 @@
       "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
       "created": 1789399150,
       "contextLength": 1048576,
-      "inputPerM": 0.6,
-      "outputPerM": 1.4500000000000002,
+      "inputPerM": 0.55,
+      "outputPerM": 1.4,
       "inputModalities": [
         "text",
         "image"
@@ -3050,9 +3104,9 @@
       "id": "nvidia/nemotron-3.5-lightning",
       "name": "NVIDIA: Nemotron 3.5 Lightning",
       "created": 1786452751,
-      "contextLength": 1048576,
-      "inputPerM": 0.03,
-      "outputPerM": 0.15,
+      "contextLength": 262144,
+      "inputPerM": 0.02,
+      "outputPerM": 0.096,
       "inputModalities": [
         "text"
       ],
@@ -3113,8 +3167,8 @@
       "name": "Meta: Muse Glimmer 30B",
       "created": 1786302394,
       "contextLength": 131072,
-      "inputPerM": 0.13,
-      "outputPerM": 0.8999999999999999,
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
       "inputModalities": [
         "text",
         "image"
@@ -3420,6 +3474,23 @@
       "contextLength": 1048576,
       "inputPerM": 2.2800000000000002,
       "outputPerM": 11.399999999999999,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "moonshotai/kimi-k3:tee",
+      "name": "MoonshotAI: Kimi K3 (TEE)",
+      "created": 1784215858,
+      "contextLength": 1048576,
+      "inputPerM": 1.85,
+      "outputPerM": 9.5,
       "inputModalities": [
         "text",
         "image",
@@ -4345,6 +4416,23 @@
       "supportsReasoning": true
     },
     {
+      "id": "~moonshotai/kimi-latest:tee",
+      "name": "MoonshotAI: Kimi Latest (TEE)",
+      "created": 1777318428,
+      "contextLength": 1048576,
+      "inputPerM": 1.85,
+      "outputPerM": 9.5,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
       "id": "~google/gemini-flash-latest",
       "name": "Google: Gemini Flash Latest",
       "created": 1777318398,
@@ -4538,7 +4626,7 @@
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "created": 1777000679,
       "contextLength": 1048576,
-      "inputPerM": 0.888188,
+      "inputPerM": 0.8812279999999999,
       "outputPerM": 1.5082,
       "inputModalities": [
         "text"
@@ -4717,8 +4805,8 @@
       "name": "Google: Gemma 4 26B A4B  (TEE)",
       "created": 1775227989,
       "contextLength": 262144,
-      "inputPerM": 0.04,
-      "outputPerM": 0.14600000000000002,
+      "inputPerM": 0.032,
+      "outputPerM": 0.117,
       "inputModalities": [
         "image",
         "text",
@@ -5066,8 +5154,8 @@
       "name": "Qwen: Qwen3.5-9B",
       "created": 1773152396,
       "contextLength": 262144,
-      "inputPerM": 0.072,
-      "outputPerM": 0.10700000000000001,
+      "inputPerM": 0.08499999999999999,
+      "outputPerM": 0.125,
       "inputModalities": [
         "text",
         "image",
@@ -7252,8 +7340,8 @@
       "name": "DeepSeek: DeepSeek V3",
       "created": 1735241320,
       "contextLength": 163840,
-      "inputPerM": 0.32,
-      "outputPerM": 0.8899999999999999,
+      "inputPerM": 0.2574,
+      "outputPerM": 1.0287,
       "inputModalities": [
         "text"
       ],
