@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T05:45:23.499Z",
+  "fetchedAt": "2026-12-21T15:30:43.946Z",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -224,7 +224,7 @@
       "created": 1797250980,
       "contextLength": 1048576,
       "inputPerM": 0.045,
-      "outputPerM": 0.191,
+      "outputPerM": 0.196,
       "inputModalities": [
         "text",
         "image"
@@ -540,8 +540,25 @@
       "name": "MoonshotAI: Kimi Pro Latest",
       "created": 1796047803,
       "contextLength": 1048576,
-      "inputPerM": 0.207,
-      "outputPerM": 8.1,
+      "inputPerM": 0.2298,
+      "outputPerM": 8.991000000000001,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "~moonshotai/kimi-pro-latest:tee",
+      "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+      "created": 1796047803,
+      "contextLength": 1048576,
+      "inputPerM": 4,
+      "outputPerM": 20,
       "inputModalities": [
         "text",
         "image",
@@ -1427,8 +1444,8 @@
       "name": "MoonshotAI: Kimi K3.1 Pro",
       "created": 1792778188,
       "contextLength": 1048576,
-      "inputPerM": 0.207,
-      "outputPerM": 8.1,
+      "inputPerM": 0.2298,
+      "outputPerM": 8.991000000000001,
       "inputModalities": [
         "text",
         "image",
@@ -1457,12 +1474,29 @@
       "supportsReasoning": true
     },
     {
+      "id": "moonshotai/kimi-k3.1-pro:tee",
+      "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+      "created": 1792778188,
+      "contextLength": 1048576,
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "created": 1792379569,
       "contextLength": 1048576,
-      "inputPerM": 0.15,
-      "outputPerM": 0.6,
+      "inputPerM": 0.075,
+      "outputPerM": 0.3,
       "inputModalities": [
         "text",
         "image",
@@ -2966,6 +3000,21 @@
       "supportsReasoning": true
     },
     {
+      "id": "~z-ai/glm-latest:tee",
+      "name": "Z.ai: GLM Latest (TEE)",
+      "created": 1787151053,
+      "contextLength": 1048576,
+      "inputPerM": 1.7999999999999998,
+      "outputPerM": 5.75,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
       "id": "tencent/hy-mt2-7b",
       "name": "Tencent: Hy-MT2-7B",
       "created": 1787148797,
@@ -2985,8 +3034,8 @@
       "name": "Z.ai: GLM 5.3",
       "created": 1787086655,
       "contextLength": 1048576,
-      "inputPerM": 0.0697,
-      "outputPerM": 1.4,
+      "inputPerM": 0.07740000000000001,
+      "outputPerM": 1.554,
       "inputModalities": [
         "text"
       ],
@@ -3017,6 +3066,21 @@
       "contextLength": 1048576,
       "inputPerM": 0,
       "outputPerM": 0,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "z-ai/glm-5.3:tee",
+      "name": "Z.ai: GLM 5.3 (TEE)",
+      "created": 1787086655,
+      "contextLength": 1048576,
+      "inputPerM": 1.7999999999999998,
+      "outputPerM": 5.75,
       "inputModalities": [
         "text"
       ],
@@ -4866,8 +4930,8 @@
       "name": "Google: Gemma 4 26B A4B ",
       "created": 1775227989,
       "contextLength": 262144,
-      "inputPerM": 0.056249999999999994,
-      "outputPerM": 0.16875,
+      "inputPerM": 0.075,
+      "outputPerM": 0.22499999999999998,
       "inputModalities": [
         "image",
         "text",
