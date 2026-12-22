@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-22T14:08:28.126Z",
+  "generatedAt": "2026-12-22T23:11:06.150Z",
   "snapshotDates": {
     "epoch": "2026-12-22",
     "arena": "2026-10-15",
     "openrouter": "2026-12-22"
   },
   "snapshotFetchedAt": {
-    "epoch": "2026-12-22T14:08:28.126Z",
+    "epoch": "2026-12-22T23:11:06.150Z",
     "arena": "2026-10-15T04:44:23.512Z",
-    "openrouter": "2026-12-22T14:08:27.998Z"
+    "openrouter": "2026-12-22T23:11:05.920Z"
   },
   "models": [
     {
@@ -1382,6 +1382,51 @@
       ]
     },
     {
+      "slug": "claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6",
+      "vendor": "Anthropic",
+      "country": "United States of America",
+      "releaseDate": "2026-12-21",
+      "accessibility": null,
+      "eci": null,
+      "contextLength": 1000000,
+      "inputPerM": 1,
+      "outputPerM": 5,
+      "modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "supportsReasoning": true,
+      "benchmarks": [
+        {
+          "id": "otis_mock_aime",
+          "raw": 1,
+          "stderr": 0
+        },
+        {
+          "id": "arc_agi_2",
+          "raw": 0.9208333333333333,
+          "stderr": null
+        },
+        {
+          "id": "simpleqa_verified",
+          "raw": 0.724,
+          "stderr": 0.014142984975740588
+        },
+        {
+          "id": "ale_bench",
+          "raw": 2598.9,
+          "stderr": null
+        }
+      ],
+      "arena": [],
+      "sources": [
+        "epoch",
+        "openrouter"
+      ]
+    },
+    {
       "slug": "deepseek-chat",
       "name": "DeepSeek V3",
       "vendor": "DeepSeek",
@@ -1705,8 +1750,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 1048576,
-      "inputPerM": 0.888188,
-      "outputPerM": 1.5082,
+      "inputPerM": 0.67107,
+      "outputPerM": 1.5604,
       "modalities": [
         "text"
       ],
@@ -2823,7 +2868,7 @@
       "eci": null,
       "contextLength": 131072,
       "inputPerM": 0.08,
-      "outputPerM": 0.16,
+      "outputPerM": 0.44999999999999996,
       "modalities": [
         "text",
         "image"
@@ -3090,8 +3135,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 204800,
-      "inputPerM": 0.966,
-      "outputPerM": 3.036,
+      "inputPerM": 1.25,
+      "outputPerM": 4,
       "modalities": [
         "text"
       ],
@@ -7593,7 +7638,7 @@
       "source": "epoch+openrouter",
       "raw": "claude-opus-5-6",
       "slug": "claude-opus-5-6",
-      "reason": "too few results to rank (2 benchmarks, no Arena votes)"
+      "reason": "too few results to rank (3 benchmarks, no Arena votes)"
     },
     {
       "source": "epoch",
@@ -7654,12 +7699,6 @@
       "raw": "claude-sonnet-4-6-16k",
       "slug": "claude-sonnet-4-6-16k",
       "reason": "no public API pricing found on OpenRouter"
-    },
-    {
-      "source": "epoch+openrouter",
-      "raw": "claude-sonnet-5-6",
-      "slug": "claude-sonnet-5-6",
-      "reason": "too few results to rank (2 benchmarks, no Arena votes)"
     },
     {
       "source": "epoch",
@@ -9849,9 +9888,9 @@
   "stats": {
     "epochModels": 396,
     "arenaModels": 65,
-    "openrouterModels": 353,
+    "openrouterModels": 350,
     "joined": 526,
-    "eligible": 114,
+    "eligible": 115,
     "arenaMatchRate": 0.9384615384615385,
     "arenaTopMatchRate": 1
   }
