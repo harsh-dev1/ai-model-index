@@ -1,14 +1,144 @@
 {
-  "fetchedAt": "2026-10-23T21:26:43.390Z",
+  "fetchedAt": "2026-12-23T06:05:56.208Z",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
-      "id": "moonshotai/kimi-k3.1-pro",
-      "name": "MoonshotAI: Kimi K3.1 Pro",
-      "created": 1792778188,
-      "contextLength": 1048576,
+      "id": "openai/gpt-6.2-cyber",
+      "name": "OpenAI: GPT-6.2 Cyber",
+      "created": 1797888342,
+      "contextLength": 1050000,
+      "inputPerM": 40,
+      "outputPerM": 200,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "anthropic/claude-opus-5.6",
+      "name": "Anthropic: Claude Opus 5.6",
+      "created": 1797877359,
+      "contextLength": 1000000,
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "anthropic/claude-opus-5.6:batch",
+      "name": "Anthropic: Claude Opus 5.6 (batch)",
+      "created": 1797877359,
+      "contextLength": 1000000,
       "inputPerM": 2,
       "outputPerM": 10,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6",
+      "name": "Anthropic: Claude Sonnet 5.6",
+      "created": 1797877358,
+      "contextLength": 1000000,
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6:batch",
+      "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+      "created": 1797877358,
+      "contextLength": 1000000,
+      "inputPerM": 1,
+      "outputPerM": 5,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "subquadratic/subq-savant-1.5",
+      "name": "Subquadratic: SubQ Savant 1.5",
+      "created": 1797869677,
+      "contextLength": 4194304,
+      "inputPerM": 0.049999999999999996,
+      "outputPerM": 0.25,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "prime-intellect/intellect-4",
+      "name": "Prime Intellect: INTELLECT-4",
+      "created": 1797646072,
+      "contextLength": 1048576,
+      "inputPerM": 0.09999999999999999,
+      "outputPerM": 0.39999999999999997,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "name": "Prime Intellect: INTELLECT-4 (free)",
+      "created": 1797646072,
+      "contextLength": 1048576,
+      "inputPerM": 0,
+      "outputPerM": 0,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "meta/muse-glimmer-1.5",
+      "name": "Meta: Muse Glimmer 1.5",
+      "created": 1797630757,
+      "contextLength": 1048576,
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
       "inputModalities": [
         "text",
         "image",
@@ -20,14 +150,1458 @@
       "supportsReasoning": true
     },
     {
-      "id": "recursive/flint-v1.0:free",
-      "name": "Recursive: Flint (free)",
-      "created": 1792622765,
+      "id": "~google/gemini-helium-latest",
+      "name": "Google: Gemini Helium Latest",
+      "created": 1797612338,
+      "contextLength": 1048576,
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "inputModalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "google/gemini-helium",
+      "name": "Google: Gemini Helium",
+      "created": 1797612338,
+      "contextLength": 1048576,
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "inputModalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "google/gemini-helium:batch",
+      "name": "Google: Gemini Helium (batch)",
+      "created": 1797612338,
+      "contextLength": 1048576,
+      "inputPerM": 0.75,
+      "outputPerM": 3.75,
+      "inputModalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "mistralai/mistral-5-flash",
+      "name": "Mistral: Mistral 5 Flash",
+      "created": 1797522689,
+      "contextLength": 1048576,
+      "inputPerM": 0.08399999999999999,
+      "outputPerM": 0.24,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "mistralai/mistral-5-nano",
+      "name": "Mistral: Mistral 5 Nano",
+      "created": 1797522689,
+      "contextLength": 1048576,
+      "inputPerM": 0.041999999999999996,
+      "outputPerM": 0.12,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "nex-agi/nex-ic",
+      "name": "Nex AGI: Nex-IC",
+      "created": 1797504610,
+      "contextLength": 262144,
+      "inputPerM": 0.6,
+      "outputPerM": 2.4,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "google/lyria-4",
+      "name": "Google: Lyria 4",
+      "created": 1797376078,
+      "contextLength": 1048576,
+      "inputPerM": 0,
+      "outputPerM": 0,
+      "inputModalities": [
+        "text",
+        "audio"
+      ],
+      "outputModalities": [
+        "text",
+        "audio"
+      ],
+      "supportsReasoning": false
+    },
+    {
+      "id": "juice/juice-1",
+      "name": "MagicPath: Juice 1",
+      "created": 1797368414,
+      "contextLength": 32000,
+      "inputPerM": 3.1999999999999997,
+      "outputPerM": 17.6,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": false
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "created": 1797250980,
+      "contextLength": 1048576,
+      "inputPerM": 0.019000000000000003,
+      "outputPerM": 0.13,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "created": 1797250980,
+      "contextLength": 1048576,
+      "inputPerM": 0.034,
+      "outputPerM": 0.131,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+      "created": 1797250980,
+      "contextLength": 1048576,
+      "inputPerM": 0.55,
+      "outputPerM": 1.4,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "openai/gpt-6.3-astra",
+      "name": "OpenAI: GPT-6.3 Astra",
+      "created": 1796996550,
+      "contextLength": 1050000,
+      "inputPerM": 8,
+      "outputPerM": 40,
+      "inputModalities": [
+        "file",
+        "image",
+        "text",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "openai/gpt-6.3-astra:batch",
+      "name": "OpenAI: GPT-6.3 Astra (batch)",
+      "created": 1796996550,
+      "contextLength": 1050000,
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "inputModalities": [
+        "file",
+        "image",
+        "text",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "google/gemini-nano-banana-3",
+      "name": "Google: Nano Banana 3",
+      "created": 1796749366,
+      "contextLength": 131072,
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "inputModalities": [
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "image",
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "google/gemini-nano-banana-3:batch",
+      "name": "Google: Nano Banana 3 (batch)",
+      "created": 1796749366,
+      "contextLength": 131072,
+      "inputPerM": 0.75,
+      "outputPerM": 3.75,
+      "inputModalities": [
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "image",
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "meta/muse-ember-1.1",
+      "name": "Meta: Muse Ember 1.1",
+      "created": 1796741635,
+      "contextLength": 1048576,
+      "inputPerM": 0.07,
+      "outputPerM": 0.35,
+      "inputModalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen: Qwen4 35B A3B",
+      "created": 1796350868,
+      "contextLength": 1048576,
+      "inputPerM": 0.02,
+      "outputPerM": 0.15,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b:batch",
+      "name": "Qwen: Qwen4 35B A3B (batch)",
+      "created": 1796350868,
+      "contextLength": 1048576,
+      "inputPerM": 0.03,
+      "outputPerM": 0.18,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b:tee",
+      "name": "Qwen: Qwen4 35B A3B (TEE)",
+      "created": 1796350868,
+      "contextLength": 1048576,
+      "inputPerM": 0.029,
+      "outputPerM": 0.175,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "minimax/minimax-m4",
+      "name": "MiniMax: MiniMax M4",
+      "created": 1796311489,
+      "contextLength": 1048576,
+      "inputPerM": 0.7999999999999999,
+      "outputPerM": 3.1,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "~recursive/flint-latest:free",
+      "name": "Recursive: Flint Latest (free)",
+      "created": 1796252847,
       "contextLength": 262144,
       "inputPerM": 0,
       "outputPerM": 0,
       "inputModalities": [
         "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "recursive/flint-v1.1:free",
+      "name": "Recursive: Flint 1.1 (free)",
+      "created": 1796248465,
+      "contextLength": 262144,
+      "inputPerM": 0,
+      "outputPerM": 0,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "z-ai/glm-5.4",
+      "name": "Z.ai: GLM 5.4",
+      "created": 1796186836,
+      "contextLength": 1048576,
+      "inputPerM": 1.4,
+      "outputPerM": 4.4,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "amazon/ergo-1.0",
+      "name": "Amazon Ergo",
+      "created": 1796147413,
+      "contextLength": 1048576,
+      "inputPerM": 1,
+      "outputPerM": 3,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "amazon/ergo-1.0:batch",
+      "name": "Amazon Ergo (batch)",
+      "created": 1796147413,
+      "contextLength": 1048576,
+      "inputPerM": 0.448,
+      "outputPerM": 1.357,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "amazon/ergo-1.0:tee",
+      "name": "Amazon Ergo (TEE)",
+      "created": 1796147413,
+      "contextLength": 1048576,
+      "inputPerM": 0.85,
+      "outputPerM": 2.65,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "scaledown/toolcall:free",
+      "name": "ScaleDown: Toolcall (free)",
+      "created": 1796133865,
+      "contextLength": 1000000,
+      "inputPerM": 0,
+      "outputPerM": 0,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": false
+    },
+    {
+      "id": "~google/gemini-carbon-latest",
+      "name": "Google: Gemini Carbon Latest",
+      "created": 1796076156,
+      "contextLength": 1048576,
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "inputModalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "~google/gemini-neon-latest",
+      "name": "Google: Gemini Neon Latest",
+      "created": 1796075579,
+      "contextLength": 1048576,
+      "inputPerM": 3,
+      "outputPerM": 15,
+      "inputModalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "~moonshotai/kimi-pro-latest",
+      "name": "MoonshotAI: Kimi Pro Latest",
+      "created": 1796047803,
+      "contextLength": 1048576,
+      "inputPerM": 1.4100000000000001,
+      "outputPerM": 7.087,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "~moonshotai/kimi-pro-latest:tee",
+      "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+      "created": 1796047803,
+      "contextLength": 1048576,
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "stepfun/step-5",
+      "name": "StepFun: Step 5",
+      "created": 1796019325,
+      "contextLength": 1048576,
+      "inputPerM": 1,
+      "outputPerM": 2.7,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "inclusionai/lingsante-3.1-air-vl",
+      "name": "inclusionAI: LingSante 3.1 Air VL",
+      "created": 1795705284,
+      "contextLength": 131072,
+      "inputPerM": 0.12,
+      "outputPerM": 0.36,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "inclusionai/ling-3.2-air",
+      "name": "inclusionAI: Ling 3.2 Air",
+      "created": 1795589560,
+      "contextLength": 262144,
+      "inputPerM": 0.5,
+      "outputPerM": 1,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "upstage/solar-mini-4-5",
+      "name": "Upstage: Solar Mini 4.5",
+      "created": 1795562304,
+      "contextLength": 524288,
+      "inputPerM": 0.03,
+      "outputPerM": 0.12,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "upstage/solar-pro-4-contributor",
+      "name": "Upstage: Solar Pro 4 Contributor",
+      "created": 1795562304,
+      "contextLength": 524288,
+      "inputPerM": 0.09,
+      "outputPerM": 0.36,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-flash-mopd",
+      "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+      "created": 1795456634,
+      "contextLength": 1048576,
+      "inputPerM": 0.5,
+      "outputPerM": 1,
+      "inputModalities": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "thinkingmachines/inkling-2-mini",
+      "name": "Thinking Machines: Inkling 2 Mini",
+      "created": 1795227585,
+      "contextLength": 1048576,
+      "inputPerM": 0.06,
+      "outputPerM": 0.24,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "thinkingmachines/inkling-2-mini:tee",
+      "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+      "created": 1795227585,
+      "contextLength": 262144,
+      "inputPerM": 0.06,
+      "outputPerM": 0.24,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "radixark/daisyrose-27b",
+      "name": "RadixArk: DaisyRose 27B",
+      "created": 1795222188,
+      "contextLength": 262144,
+      "inputPerM": 0.19999999999999998,
+      "outputPerM": 2.5,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "mistralai/pixtral-large-2502",
+      "name": "Mistral: Pixtral Large 2502",
+      "created": 1795135865,
+      "contextLength": 128000,
+      "inputPerM": 2,
+      "outputPerM": 6,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": false
+    },
+    {
+      "id": "google/gemini-4-neon",
+      "name": "Google: Gemini 4 Neon",
+      "created": 1795006977,
+      "contextLength": 1048576,
+      "inputPerM": 3,
+      "outputPerM": 15,
+      "inputModalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "google/gemini-4-neon:batch",
+      "name": "Google: Gemini 4 Neon (batch)",
+      "created": 1795006977,
+      "contextLength": 1048576,
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "inputModalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "openai/gpt-6.2-astra-pro",
+      "name": "OpenAI: GPT-6.2 Astra Pro",
+      "created": 1794938432,
+      "contextLength": 1050000,
+      "inputPerM": 8,
+      "outputPerM": 40,
+      "inputModalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "openai/gpt-6.2-astra-pro:batch",
+      "name": "OpenAI: GPT-6.2 Astra Pro (batch)",
+      "created": 1794938432,
+      "contextLength": 1050000,
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "inputModalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "openai/gpt-6.2-astra",
+      "name": "OpenAI: GPT-6.2 Astra",
+      "created": 1794938423,
+      "contextLength": 1050000,
+      "inputPerM": 8,
+      "outputPerM": 40,
+      "inputModalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "openai/gpt-6.2-astra:batch",
+      "name": "OpenAI: GPT-6.2 Astra (batch)",
+      "created": 1794938423,
+      "contextLength": 1050000,
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "inputModalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "openai/gpt-6.2-sol-pro",
+      "name": "OpenAI: GPT-6.2 Sol Pro",
+      "created": 1794938409,
+      "contextLength": 1050000,
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "inputModalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "openai/gpt-6.2-sol-pro:batch",
+      "name": "OpenAI: GPT-6.2 Sol Pro (batch)",
+      "created": 1794938409,
+      "contextLength": 1050000,
+      "inputPerM": 1,
+      "outputPerM": 5,
+      "inputModalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "openai/gpt-6.2-sol",
+      "name": "OpenAI: GPT-6.2 Sol",
+      "created": 1794938371,
+      "contextLength": 1050000,
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "inputModalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "openai/gpt-6.2-sol:batch",
+      "name": "OpenAI: GPT-6.2 Sol (batch)",
+      "created": 1794938371,
+      "contextLength": 1050000,
+      "inputPerM": 1,
+      "outputPerM": 5,
+      "inputModalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "tencent/hy4-flash",
+      "name": "Tencent: Hy4 flash",
+      "created": 1794838706,
+      "contextLength": 1048576,
+      "inputPerM": 0.07,
+      "outputPerM": 0.28099999999999997,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "qwen/qwen4-max",
+      "name": "Qwen: Qwen4 Max",
+      "created": 1794795526,
+      "contextLength": 1000000,
+      "inputPerM": 1.4249999999999998,
+      "outputPerM": 4.2749999999999995,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "inclusionai/ling-3.2-flash",
+      "name": "inclusionAI: Ling 3.2 Flash",
+      "created": 1794591958,
+      "contextLength": 262144,
+      "inputPerM": 0.3,
+      "outputPerM": 0.8999999999999999,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "google/gemini-4-hydrogen",
+      "name": "Google: Gemini 4 Hydrogen",
+      "created": 1794506460,
+      "contextLength": 1048576,
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "inputModalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "google/gemini-4-hydrogen:batch",
+      "name": "Google: Gemini 4 Hydrogen (batch)",
+      "created": 1794506460,
+      "contextLength": 1048576,
+      "inputPerM": 0.75,
+      "outputPerM": 3.75,
+      "inputModalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "baidu/ernie-5.5-flash-preview",
+      "name": "Baidu: ERNIE-5.5-Flash-Preview",
+      "created": 1794333533,
+      "contextLength": 1024000,
+      "inputPerM": 0.28,
+      "outputPerM": 1.13,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "baidu/ernie-light-dt-1.0-intl",
+      "name": "Baidu: ERNIE-Light-DT-1.0",
+      "created": 1794331260,
+      "contextLength": 1024000,
+      "inputPerM": 1.13,
+      "outputPerM": 3.9400000000000004,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "google/gemini-4-carbon",
+      "name": "Google: Gemini 4 Carbon",
+      "created": 1794326871,
+      "contextLength": 1048576,
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "inputModalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "google/gemini-4-carbon:batch",
+      "name": "Google: Gemini 4 Carbon (batch)",
+      "created": 1794326871,
+      "contextLength": 1048576,
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "inputModalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "thinkingmachines/inkling-2-small",
+      "name": "Thinking Machines: Inkling 2 Small",
+      "created": 1794261847,
+      "contextLength": 1048576,
+      "inputPerM": 0.15,
+      "outputPerM": 0.5,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "thinkingmachines/inkling-2-small:tee",
+      "name": "Thinking Machines: Inkling 2 Small (TEE)",
+      "created": 1794261847,
+      "contextLength": 524288,
+      "inputPerM": 0.3,
+      "outputPerM": 1,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "anthropic/claude-fable-5.2",
+      "name": "Anthropic: Claude Fable 5.2",
+      "created": 1794253781,
+      "contextLength": 1000000,
+      "inputPerM": 8,
+      "outputPerM": 40,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "anthropic/claude-fable-5.2:batch",
+      "name": "Anthropic: Claude Fable 5.2 (batch)",
+      "created": 1794253781,
+      "contextLength": 1000000,
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "meta/muse-ember",
+      "name": "Meta: Muse Ember",
+      "created": 1794247648,
+      "contextLength": 1048576,
+      "inputPerM": 0.09999999999999999,
+      "outputPerM": 0.5,
+      "inputModalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "anthropic/claude-mythos-5.2",
+      "name": "Anthropic: Claude Mythos 5.2",
+      "created": 1794189415,
+      "contextLength": 1000000,
+      "inputPerM": 8,
+      "outputPerM": 40,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "liquid/lfm-3-1.7b",
+      "name": "LiquidAI: LFM3-1.7B",
+      "created": 1794009477,
+      "contextLength": 262144,
+      "inputPerM": 0.08,
+      "outputPerM": 0.19999999999999998,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "liquid/lfm-3-1.7b:free",
+      "name": "LiquidAI: LFM3-1.7B (free)",
+      "created": 1794009477,
+      "contextLength": 262144,
+      "inputPerM": 0,
+      "outputPerM": 0,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "google/gemini-omni-1.2-flash",
+      "name": "Google: Gemini Omni 1.2 Flash",
+      "created": 1793898961,
+      "contextLength": 131072,
+      "inputPerM": 1.5,
+      "outputPerM": 9,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text",
+        "video"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "kt/midm-k-3.0-pro",
+      "name": "KT: Mi:dm K 3.0 Pro",
+      "created": 1793897701,
+      "contextLength": 261795,
+      "inputPerM": 0.19999999999999998,
+      "outputPerM": 0.7999999999999999,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "google/gemini-omni-1.1-flash",
+      "name": "Google: Gemini Omni 1.1 Flash",
+      "created": 1793825668,
+      "contextLength": 131072,
+      "inputPerM": 1.5,
+      "outputPerM": 9,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text",
+        "video"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "ricursiveai/ripple-65b-preview",
+      "name": "Ricursive: Ripple 65B Preview",
+      "created": 1793818990,
+      "contextLength": 131072,
+      "inputPerM": 0.19999999999999998,
+      "outputPerM": 0.6,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "tencent/hy4",
+      "name": "Tencent: Hy4",
+      "created": 1793766031,
+      "contextLength": 1048576,
+      "inputPerM": 0.417,
+      "outputPerM": 1.2505,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "motif-technologies/motif-3",
+      "name": "Motif Technologies: Motif 3",
+      "created": 1793655334,
+      "contextLength": 262144,
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "z-ai/glm-5.3-flashx-legal",
+      "name": "Z.ai: GLM 5.3 FlashX Legal",
+      "created": 1793626154,
+      "contextLength": 1048576,
+      "inputPerM": 0.37,
+      "outputPerM": 1.25,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "openai/gpt-5.6-cyber",
+      "name": "OpenAI: GPT-5.6 Cyber",
+      "created": 1793287256,
+      "contextLength": 400000,
+      "inputPerM": 12.5,
+      "outputPerM": 75,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "anthropic/claude-mythos-5",
+      "name": "Anthropic: Claude Mythos 5",
+      "created": 1793287254,
+      "contextLength": 1000000,
+      "inputPerM": 10,
+      "outputPerM": 50,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "anthropic/claude-mythos-5.1",
+      "name": "Anthropic: Claude Mythos 5.1",
+      "created": 1793287252,
+      "contextLength": 1000000,
+      "inputPerM": 10,
+      "outputPerM": 50,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "particle-ai/particle-1",
+      "name": "Particle AI: Particle-1",
+      "created": 1793207893,
+      "contextLength": 1048576,
+      "inputPerM": 0.07,
+      "outputPerM": 0.5,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "created": 1793207893,
+      "contextLength": 1048576,
+      "inputPerM": 0,
+      "outputPerM": 0,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "openai/gpt-6.1-terra-pro",
+      "name": "OpenAI: GPT-6.1 Terra Pro",
+      "created": 1793038556,
+      "contextLength": 1050000,
+      "inputPerM": 1,
+      "outputPerM": 5,
+      "inputModalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "openai/gpt-6.1-terra-pro:batch",
+      "name": "OpenAI: GPT-6.1 Terra Pro (batch)",
+      "created": 1793038556,
+      "contextLength": 1050000,
+      "inputPerM": 0.5,
+      "outputPerM": 2.5,
+      "inputModalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "openai/gpt-6.1-terra",
+      "name": "OpenAI: GPT-6.1 Terra",
+      "created": 1793038409,
+      "contextLength": 1050000,
+      "inputPerM": 1,
+      "outputPerM": 5,
+      "inputModalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "openai/gpt-6.1-terra:batch",
+      "name": "OpenAI: GPT-6.1 Terra (batch)",
+      "created": 1793038409,
+      "contextLength": 1050000,
+      "inputPerM": 0.5,
+      "outputPerM": 2.5,
+      "inputModalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "name": "MoonshotAI: Kimi K3.1 Pro",
+      "created": 1792778188,
+      "contextLength": 1048576,
+      "inputPerM": 1.4100000000000001,
+      "outputPerM": 7.087,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro:batch",
+      "name": "MoonshotAI: Kimi K3.1 Pro (batch)",
+      "created": 1792778188,
+      "contextLength": 1048576,
+      "inputPerM": 0.372,
+      "outputPerM": 5.582999999999999,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro:tee",
+      "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+      "created": 1792778188,
+      "contextLength": 1048576,
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
       ],
       "outputModalities": [
         "text"
@@ -56,8 +1630,40 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "created": 1792225624,
       "contextLength": 1048576,
-      "inputPerM": 0.15,
-      "outputPerM": 0.6,
+      "inputPerM": 0.098,
+      "outputPerM": 0.29400000000000004,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017:batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)",
+      "created": 1792225624,
+      "contextLength": 1048576,
+      "inputPerM": 0.035,
+      "outputPerM": 0.149,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+      "created": 1792225624,
+      "contextLength": 1048576,
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
       "inputModalities": [
         "text",
         "image"
@@ -85,27 +1691,12 @@
       "supportsReasoning": true
     },
     {
-      "id": "xingchen-agi/xing4.0-29b-a4b:free",
-      "name": "XingChen: Xing4.0 29B A4B (free)",
-      "created": 1792177496,
-      "contextLength": 262144,
-      "inputPerM": 0,
-      "outputPerM": 0,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "reflection/beam-1.0-501b-a23b",
       "name": "Reflection: Beam 1.0 501B A23B",
       "created": 1792160499,
       "contextLength": 1048576,
-      "inputPerM": 0.25,
-      "outputPerM": 1,
+      "inputPerM": 0.125,
+      "outputPerM": 0.39999999999999997,
       "inputModalities": [
         "text"
       ],
@@ -115,43 +1706,12 @@
       "supportsReasoning": true
     },
     {
-      "id": "inception/mercury-3",
-      "name": "Inception: Mercury 3",
-      "created": 1792158337,
-      "contextLength": 1000000,
-      "inputPerM": 0.09999999999999999,
-      "outputPerM": 0.35,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "moondream/moondream3-preview",
-      "name": "Moondream: Moondream 3 Preview",
-      "created": 1792102385,
-      "contextLength": 32000,
-      "inputPerM": 0.3,
-      "outputPerM": 2.5,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "moondream/moondream3.1-9b-a2b",
-      "name": "Moondream: Moondream 3.1",
-      "created": 1792102373,
-      "contextLength": 32000,
-      "inputPerM": 0.3,
-      "outputPerM": 2.5,
+      "id": "prism-ml/ternary-bonsai-2-9b",
+      "name": "PrismML: Ternary Bonsai 2 9B",
+      "created": 1792130995,
+      "contextLength": 262144,
+      "inputPerM": 0.08,
+      "outputPerM": 0.13,
       "inputModalities": [
         "text",
         "image"
@@ -186,7 +1746,7 @@
       "created": 1792076662,
       "contextLength": 1048576,
       "inputPerM": 0.15,
-      "outputPerM": 0.5,
+      "outputPerM": 0.47,
       "inputModalities": [
         "text",
         "image",
@@ -215,44 +1775,12 @@
       "supportsReasoning": true
     },
     {
-      "id": "unbiased/pareto-26.10",
-      "name": "Pareto 26.10",
-      "created": 1792073620,
-      "contextLength": 1048576,
-      "inputPerM": 0.7999999999999999,
-      "outputPerM": 3.1999999999999997,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
       "id": "~unbiased/pareto-latest",
       "name": "Pareto Latest",
       "created": 1791933050,
-      "contextLength": 1048576,
-      "inputPerM": 0.7999999999999999,
-      "outputPerM": 3.1999999999999997,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
-      "id": "unbiased/pareto-26.9",
-      "name": "Pareto 26.9",
-      "created": 1791930537,
       "contextLength": 262144,
-      "inputPerM": 2.5,
-      "outputPerM": 7.5,
+      "inputPerM": -1000000,
+      "outputPerM": -1000000,
       "inputModalities": [
         "text",
         "image"
@@ -282,8 +1810,8 @@
       "name": "Google: Gemini 4 Argon",
       "created": 1791907477,
       "contextLength": 1048576,
-      "inputPerM": 2,
-      "outputPerM": 10,
+      "inputPerM": 4,
+      "outputPerM": 20,
       "inputModalities": [
         "audio",
         "file",
@@ -301,8 +1829,8 @@
       "name": "Google: Gemini 4 Argon (batch)",
       "created": 1791907477,
       "contextLength": 1048576,
-      "inputPerM": 1,
-      "outputPerM": 5,
+      "inputPerM": 2,
+      "outputPerM": 10,
       "inputModalities": [
         "audio",
         "file",
@@ -369,23 +1897,6 @@
       "supportsReasoning": true
     },
     {
-      "id": "stepfun/step-5-preview",
-      "name": "StepFun: Step 5 Preview",
-      "created": 1791462849,
-      "contextLength": 1048576,
-      "inputPerM": 1,
-      "outputPerM": 2.7,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "anthropic/claude-haiku-5.5",
       "name": "Anthropic: Claude Haiku 5.5",
       "created": 1791397883,
@@ -437,12 +1948,29 @@
       "supportsReasoning": true
     },
     {
+      "id": "google/gemini-nano-banana-2.1:batch",
+      "name": "Google: Nano Banana 2.1 (batch)",
+      "created": 1791300825,
+      "contextLength": 65536,
+      "inputPerM": 0.75,
+      "outputPerM": 3.75,
+      "inputModalities": [
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "image",
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
       "id": "mistralai/mistral-large-4-0",
       "name": "Mistral: Mistral Large 4",
       "created": 1791294122,
       "contextLength": 1048576,
-      "inputPerM": 1.3599999999999999,
-      "outputPerM": 4.18,
+      "inputPerM": 0.7,
+      "outputPerM": 2.0999999999999996,
       "inputModalities": [
         "text",
         "image"
@@ -456,7 +1984,7 @@
       "id": "inclusionai/ling-3.1-flash",
       "name": "inclusionAI: Ling 3.1 Flash",
       "created": 1790950024,
-      "contextLength": 262144,
+      "contextLength": 1048576,
       "inputPerM": 0.075,
       "outputPerM": 0.22499999999999998,
       "inputModalities": [
@@ -570,25 +2098,6 @@
       "supportsReasoning": true
     },
     {
-      "id": "typesafe/jev-router",
-      "name": "TypeSafe: Jev Router",
-      "created": 1790363560,
-      "contextLength": 1000000,
-      "inputPerM": -1000000,
-      "outputPerM": -1000000,
-      "inputModalities": [
-        "audio",
-        "file",
-        "image",
-        "text",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "perceptron/perceptron-mk1.5",
       "name": "Perceptron: Perceptron Mk1.5",
       "created": 1790352661,
@@ -627,8 +2136,8 @@
       "name": "Z.ai: GLM 5.3 Prime",
       "created": 1790199651,
       "contextLength": 1000000,
-      "inputPerM": 2.8,
-      "outputPerM": 8.8,
+      "inputPerM": 1.68,
+      "outputPerM": 5.28,
       "inputModalities": [
         "text"
       ],
@@ -676,21 +2185,6 @@
       "contextLength": 262144,
       "inputPerM": 3,
       "outputPerM": 6,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "upstage/solar-mini4",
-      "name": "Upstage: Solar Mini 4",
-      "created": 1790160358,
-      "contextLength": 524288,
-      "inputPerM": 0.049999999999999996,
-      "outputPerM": 0.19999999999999998,
       "inputModalities": [
         "text"
       ],
@@ -886,21 +2380,6 @@
       "supportsReasoning": true
     },
     {
-      "id": "nvidia/switchyard",
-      "name": "NVIDIA: Switchyard",
-      "created": 1790025947,
-      "contextLength": 1000000,
-      "inputPerM": -1000000,
-      "outputPerM": -1000000,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
       "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
       "name": "Xiaomi: MiMo-V2.6-Pro-UltraSpeed",
       "created": 1790021267,
@@ -922,7 +2401,7 @@
       "id": "xiaomi/mimo-v2.6-flash",
       "name": "Xiaomi: MiMo-V2.6-Flash",
       "created": 1790021264,
-      "contextLength": 1050000,
+      "contextLength": 1048576,
       "inputPerM": 0.14,
       "outputPerM": 0.28,
       "inputModalities": [
@@ -940,7 +2419,7 @@
       "id": "xiaomi/mimo-v2.6-pro",
       "name": "Xiaomi: MiMo-V2.6-Pro",
       "created": 1790021259,
-      "contextLength": 1050000,
+      "contextLength": 1048576,
       "inputPerM": 0.435,
       "outputPerM": 0.87,
       "inputModalities": [
@@ -956,11 +2435,28 @@
     },
     {
       "id": "x-ai/grok-4.7",
-      "name": "SpaceXAI: Grok 4.7",
+      "name": "SpaceXSI: Grok 4.7",
       "created": 1790007541,
       "contextLength": 500000,
       "inputPerM": 2,
       "outputPerM": 6,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "x-ai/grok-4.7:batch",
+      "name": "SpaceXSI: Grok 4.7 (batch)",
+      "created": 1790007541,
+      "contextLength": 500000,
+      "inputPerM": 1.5999999999999999,
+      "outputPerM": 4.8,
       "inputModalities": [
         "text",
         "image",
@@ -1027,8 +2523,8 @@
       "name": "DeepSeek: DeepSeek Pro Latest",
       "created": 1789399174,
       "contextLength": 1048576,
-      "inputPerM": 0.1188,
-      "outputPerM": 8,
+      "inputPerM": 1.32,
+      "outputPerM": 3.9600000000000004,
       "inputModalities": [
         "text"
       ],
@@ -1042,8 +2538,24 @@
       "name": "DeepSeek: DeepSeek Flash Latest",
       "created": 1789399150,
       "contextLength": 1048576,
-      "inputPerM": 0.07,
-      "outputPerM": 0.5,
+      "inputPerM": 0.019000000000000003,
+      "outputPerM": 0.13,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "~deepseek/deepseek-flash-latest:tee",
+      "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+      "created": 1789399150,
+      "contextLength": 1048576,
+      "inputPerM": 0.55,
+      "outputPerM": 1.4,
       "inputModalities": [
         "text",
         "image"
@@ -1088,12 +2600,13 @@
       "name": "OpenAI: GPT Astra Latest",
       "created": 1789130932,
       "contextLength": 1050000,
-      "inputPerM": 10,
-      "outputPerM": 50,
+      "inputPerM": 8,
+      "outputPerM": 40,
       "inputModalities": [
         "file",
         "image",
-        "text"
+        "text",
+        "audio"
       ],
       "outputModalities": [
         "text"
@@ -1122,8 +2635,8 @@
       "name": "OpenAI: GPT Terra Latest",
       "created": 1789130925,
       "contextLength": 1050000,
-      "inputPerM": 2,
-      "outputPerM": 12,
+      "inputPerM": 1,
+      "outputPerM": 5,
       "inputModalities": [
         "file",
         "image",
@@ -1186,29 +2699,12 @@
       "supportsReasoning": true
     },
     {
-      "id": "inclusionai/ling-3.0-flash-vl",
-      "name": "inclusionAI: Ling 3.0 Flash VL",
-      "created": 1789056114,
-      "contextLength": 131072,
-      "inputPerM": 0.06,
-      "outputPerM": 0.18,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "deepseek/deepseek-v4.1-flash",
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "created": 1789021285,
       "contextLength": 1048576,
-      "inputPerM": 0.3,
-      "outputPerM": 1.2,
+      "inputPerM": 0.13,
+      "outputPerM": 0.59,
       "inputModalities": [
         "text",
         "image"
@@ -1225,53 +2721,6 @@
       "contextLength": 1048576,
       "inputPerM": 0.049999999999999996,
       "outputPerM": 0.15,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "inception/mercury-2.5",
-      "name": "Inception: Mercury 2.5",
-      "created": 1788892137,
-      "contextLength": 260000,
-      "inputPerM": 0.04,
-      "outputPerM": 0.15,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "nex-agi/nex-n2.5-mini",
-      "name": "Nex AGI: Nex-N2.5-Mini",
-      "created": 1788890061,
-      "contextLength": 262144,
-      "inputPerM": 0.024999999999999998,
-      "outputPerM": 0.09999999999999999,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "nex-agi/nex-n2.5-pro",
-      "name": "Nex AGI: Nex-N2.5-Pro",
-      "created": 1788890050,
-      "contextLength": 262144,
-      "inputPerM": 0.075,
-      "outputPerM": 0.25,
       "inputModalities": [
         "text",
         "image"
@@ -1367,17 +2816,16 @@
       "supportsReasoning": true
     },
     {
-      "id": "meta/muse-spark-1.3-contributor",
-      "name": "Meta: Muse Spark 1.3 Contributor",
-      "created": 1788381519,
-      "contextLength": 1048576,
-      "inputPerM": 0.09999999999999999,
-      "outputPerM": 0.19999999999999998,
+      "id": "qwen/qwen3.8-max-0902:batch",
+      "name": "Qwen: Qwen3.8 Max (0902) (batch)",
+      "created": 1788469704,
+      "contextLength": 262144,
+      "inputPerM": 1.15,
+      "outputPerM": 3.45,
       "inputModalities": [
         "text",
         "image",
-        "video",
-        "file"
+        "video"
       ],
       "outputModalities": [
         "text"
@@ -1480,22 +2928,7 @@
       "created": 1788206780,
       "contextLength": 131072,
       "inputPerM": 0.06,
-      "outputPerM": 0.25,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "tencent/hy4-preview",
-      "name": "Tencent: Hy4 preview",
-      "created": 1787897375,
-      "contextLength": 1048576,
-      "inputPerM": 0.7505999999999999,
-      "outputPerM": 2.2509,
+      "outputPerM": 0.15,
       "inputModalities": [
         "text"
       ],
@@ -1509,8 +2942,25 @@
       "name": "Z.ai: GLM Flash Latest",
       "created": 1787817633,
       "contextLength": 1048576,
-      "inputPerM": 0.0285,
-      "outputPerM": 0.0923,
+      "inputPerM": 0.075,
+      "outputPerM": 0.25,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "~z-ai/glm-flash-latest:tee",
+      "name": "Z.ai: GLM Flash Latest (TEE)",
+      "created": 1787817633,
+      "contextLength": 1048576,
+      "inputPerM": 0.08,
+      "outputPerM": 0.5,
       "inputModalities": [
         "text",
         "image",
@@ -1543,8 +2993,8 @@
       "name": "Z.ai: GLM 5.3 Flash",
       "created": 1787752741,
       "contextLength": 1048576,
-      "inputPerM": 0.15,
-      "outputPerM": 0.5,
+      "inputPerM": 0.075,
+      "outputPerM": 0.25,
       "inputModalities": [
         "text",
         "image",
@@ -1560,8 +3010,8 @@
       "name": "Z.ai: GLM 5.3 Flash (batch)",
       "created": 1787752741,
       "contextLength": 1048576,
-      "inputPerM": 0.049999999999999996,
-      "outputPerM": 0.18,
+      "inputPerM": 0.023,
+      "outputPerM": 0.068,
       "inputModalities": [
         "text",
         "image",
@@ -1573,17 +3023,16 @@
       "supportsReasoning": true
     },
     {
-      "id": "meta/muse-spark-1.2-contributor",
-      "name": "Meta: Muse Spark 1.2 Contributor",
-      "created": 1787336476,
+      "id": "z-ai/glm-5.3-flash:tee",
+      "name": "Z.ai: GLM 5.3 Flash (TEE)",
+      "created": 1787752741,
       "contextLength": 1048576,
-      "inputPerM": 0.09999999999999999,
-      "outputPerM": 0.19999999999999998,
+      "inputPerM": 0.08,
+      "outputPerM": 0.5,
       "inputModalities": [
         "text",
         "image",
-        "video",
-        "file"
+        "video"
       ],
       "outputModalities": [
         "text"
@@ -1641,8 +3090,40 @@
       "name": "Z.ai: GLM Latest",
       "created": 1787151053,
       "contextLength": 1048576,
-      "inputPerM": 0.079,
-      "outputPerM": 1.4,
+      "inputPerM": 1.4,
+      "outputPerM": 4.4,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "~z-ai/glm-latest:free",
+      "name": "Z.ai: GLM Latest (free)",
+      "created": 1787151053,
+      "contextLength": 1048576,
+      "inputPerM": 0,
+      "outputPerM": 0,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "~z-ai/glm-latest:tee",
+      "name": "Z.ai: GLM Latest (TEE)",
+      "created": 1787151053,
+      "contextLength": 1048576,
+      "inputPerM": 1.7999999999999998,
+      "outputPerM": 5.75,
       "inputModalities": [
         "text"
       ],
@@ -1671,8 +3152,8 @@
       "name": "Z.ai: GLM 5.3",
       "created": 1787086655,
       "contextLength": 1048576,
-      "inputPerM": 0.079,
-      "outputPerM": 1.4,
+      "inputPerM": 0.07740000000000001,
+      "outputPerM": 1.554,
       "inputModalities": [
         "text"
       ],
@@ -1686,8 +3167,38 @@
       "name": "Z.ai: GLM 5.3 (batch)",
       "created": 1787086655,
       "contextLength": 1048576,
-      "inputPerM": 0.44999999999999996,
-      "outputPerM": 2,
+      "inputPerM": 0.28,
+      "outputPerM": 1.249,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "z-ai/glm-5.3:free",
+      "name": "Z.ai: GLM 5.3 (free)",
+      "created": 1787086655,
+      "contextLength": 1048576,
+      "inputPerM": 0,
+      "outputPerM": 0,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "z-ai/glm-5.3:tee",
+      "name": "Z.ai: GLM 5.3 (TEE)",
+      "created": 1787086655,
+      "contextLength": 1048576,
+      "inputPerM": 1.7999999999999998,
+      "outputPerM": 5.75,
       "inputModalities": [
         "text"
       ],
@@ -1700,9 +3211,9 @@
       "id": "qwen/qwen3.8-27b",
       "name": "Qwen: Qwen3.8 27B",
       "created": 1786722910,
-      "contextLength": 1000000,
-      "inputPerM": 0.19999999999999998,
-      "outputPerM": 2.5,
+      "contextLength": 1024000,
+      "inputPerM": 0.06,
+      "outputPerM": 1.96,
       "inputModalities": [
         "text",
         "image",
@@ -1714,15 +3225,33 @@
       "supportsReasoning": true
     },
     {
-      "id": "dots-studio/dots-3-note-preview:free",
-      "name": "Dots Studio: Dots3-Note Preview (free)",
-      "created": 1786680361,
-      "contextLength": 512000,
-      "inputPerM": 0,
-      "outputPerM": 0,
+      "id": "qwen/qwen3.8-27b:batch",
+      "name": "Qwen: Qwen3.8 27B (batch)",
+      "created": 1786722910,
+      "contextLength": 262144,
+      "inputPerM": 0.16,
+      "outputPerM": 2,
       "inputModalities": [
         "text",
-        "image"
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "qwen/qwen3.8-27b:tee",
+      "name": "Qwen: Qwen3.8 27B (TEE)",
+      "created": 1786722910,
+      "contextLength": 262144,
+      "inputPerM": 0.04,
+      "outputPerM": 1.25,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
       ],
       "outputModalities": [
         "text"
@@ -1788,7 +3317,7 @@
       "id": "qwen/qwen3.8-2.4t-a95b",
       "name": "Qwen: Qwen3.8 2.4T A95B",
       "created": 1786551702,
-      "contextLength": 1048576,
+      "contextLength": 1000000,
       "inputPerM": 2,
       "outputPerM": 6,
       "inputModalities": [
@@ -1800,29 +3329,12 @@
       "supportsReasoning": true
     },
     {
-      "id": "bytedance-seed/seed-2.0-code",
-      "name": "ByteDance Seed: Seed-2.0-Code",
-      "created": 1786550701,
-      "contextLength": 262144,
-      "inputPerM": 0.5,
-      "outputPerM": 3,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "deepseek/deepseek-v4-pro-0813",
       "name": "DeepSeek: DeepSeek V4 Pro 0813",
       "created": 1786549364,
       "contextLength": 1048576,
-      "inputPerM": 0.66,
-      "outputPerM": 1.9800000000000002,
+      "inputPerM": 1.32,
+      "outputPerM": 3.9600000000000004,
       "inputModalities": [
         "text"
       ],
@@ -1833,7 +3345,7 @@
     },
     {
       "id": "x-ai/grok-4.6",
-      "name": "SpaceXAI: Grok 4.6",
+      "name": "SpaceXSI: Grok 4.6",
       "created": 1786548957,
       "contextLength": 500000,
       "inputPerM": 2,
@@ -1849,14 +3361,16 @@
       "supportsReasoning": true
     },
     {
-      "id": "liquid/lfm-2.5-2.6b:free",
-      "name": "LiquidAI: LFM2.5-2.6B (free)",
-      "created": 1786470519,
-      "contextLength": 65536,
-      "inputPerM": 0,
-      "outputPerM": 0,
+      "id": "x-ai/grok-4.6:batch",
+      "name": "SpaceXSI: Grok 4.6 (batch)",
+      "created": 1786548957,
+      "contextLength": 500000,
+      "inputPerM": 1.5999999999999999,
+      "outputPerM": 4.8,
       "inputModalities": [
-        "text"
+        "text",
+        "image",
+        "file"
       ],
       "outputModalities": [
         "text"
@@ -1868,8 +3382,8 @@
       "name": "NVIDIA: Nemotron 3.5 Lightning",
       "created": 1786452751,
       "contextLength": 262144,
-      "inputPerM": 0.07,
-      "outputPerM": 0.19999999999999998,
+      "inputPerM": 0.024999999999999998,
+      "outputPerM": 0.09999999999999999,
       "inputModalities": [
         "text"
       ],
@@ -1898,8 +3412,8 @@
       "name": "Sakana: Sakana Namazu",
       "created": 1786410129,
       "contextLength": 262144,
-      "inputPerM": 0.95,
-      "outputPerM": 4,
+      "inputPerM": 1.9,
+      "outputPerM": 6,
       "inputModalities": [
         "text",
         "image",
@@ -1942,6 +3456,22 @@
       "supportsReasoning": true
     },
     {
+      "id": "meta/muse-glimmer-30b:batch",
+      "name": "Meta: Muse Glimmer 30B (batch)",
+      "created": 1786302394,
+      "contextLength": 131072,
+      "inputPerM": 0.24,
+      "outputPerM": 0.96,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
       "id": "meta/muse-spark-1.2",
       "name": "Meta: Muse Spark 1.2",
       "created": 1785959287,
@@ -1964,8 +3494,8 @@
       "name": "DeepSeek: DeepSeek V4 Flash Latest",
       "created": 1785606009,
       "contextLength": 1048576,
-      "inputPerM": 0.0422,
-      "outputPerM": 0.1729,
+      "inputPerM": 0.06,
+      "outputPerM": 0.18,
       "inputModalities": [
         "text"
       ],
@@ -1979,8 +3509,23 @@
       "name": "DeepSeek: DeepSeek V4 Flash 0731",
       "created": 1785478908,
       "contextLength": 1048576,
-      "inputPerM": 0.04444,
-      "outputPerM": 0.13332,
+      "inputPerM": 0.06,
+      "outputPerM": 0.18,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "deepseek/deepseek-v4-flash-0731:batch",
+      "name": "DeepSeek: DeepSeek V4 Flash 0731 (batch)",
+      "created": 1785478908,
+      "contextLength": 1048576,
+      "inputPerM": 0.048,
+      "outputPerM": 0.144,
       "inputModalities": [
         "text"
       ],
@@ -2007,12 +3552,12 @@
       "supportsReasoning": true
     },
     {
-      "id": "thinkingmachines/inkling-small:free",
-      "name": "Thinking Machines: Inkling Small (free)",
+      "id": "thinkingmachines/inkling-small:batch",
+      "name": "Thinking Machines: Inkling Small (batch)",
       "created": 1785443117,
-      "contextLength": 1048576,
-      "inputPerM": 0,
-      "outputPerM": 0,
+      "contextLength": 524288,
+      "inputPerM": 0.36,
+      "outputPerM": 0.96,
       "inputModalities": [
         "text",
         "image",
@@ -2068,51 +3613,6 @@
         "text",
         "image",
         "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "inclusionai/ling-3.0-flash",
-      "name": "inclusionAI: Ling 3.0 Flash",
-      "created": 1784818580,
-      "contextLength": 262144,
-      "inputPerM": 0.020999999999999998,
-      "outputPerM": 0.063,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "poolside/laguna-s-2.1",
-      "name": "Poolside: Laguna S 2.1",
-      "created": 1784652683,
-      "contextLength": 1048576,
-      "inputPerM": 0.09,
-      "outputPerM": 0.18,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "poolside/laguna-s-2.1:free",
-      "name": "Poolside: Laguna S 2.1 (free)",
-      "created": 1784652683,
-      "contextLength": 262144,
-      "inputPerM": 0,
-      "outputPerM": 0,
-      "inputModalities": [
-        "text"
       ],
       "outputModalities": [
         "text"
@@ -2196,44 +3696,12 @@
       "supportsReasoning": true
     },
     {
-      "id": "meituan/longcat-2.0",
-      "name": "Meituan: LongCat 2.0",
-      "created": 1784554658,
-      "contextLength": 1048756,
-      "inputPerM": 0.3,
-      "outputPerM": 1.2,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "thinkingmachines/inkling",
       "name": "Thinking Machines: Inkling",
       "created": 1784325956,
-      "contextLength": 524288,
-      "inputPerM": 1,
-      "outputPerM": 4.05,
-      "inputModalities": [
-        "text",
-        "image",
-        "audio"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "thinkingmachines/inkling:free",
-      "name": "Thinking Machines: Inkling (free)",
-      "created": 1784325956,
       "contextLength": 1048576,
-      "inputPerM": 0,
-      "outputPerM": 0,
+      "inputPerM": 1.2,
+      "outputPerM": 5,
       "inputModalities": [
         "text",
         "image",
@@ -2241,26 +3709,6 @@
       ],
       "outputModalities": [
         "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "openrouter/auto-beta",
-      "name": "Auto Router (Beta)",
-      "created": 1784311165,
-      "contextLength": 2000000,
-      "inputPerM": -1000000,
-      "outputPerM": -1000000,
-      "inputModalities": [
-        "text",
-        "image",
-        "audio",
-        "file",
-        "video"
-      ],
-      "outputModalities": [
-        "text",
-        "image"
       ],
       "supportsReasoning": true
     },
@@ -2269,8 +3717,8 @@
       "name": "MoonshotAI: Kimi K3",
       "created": 1784215858,
       "contextLength": 1048576,
-      "inputPerM": 0.23900000000000002,
-      "outputPerM": 10.8,
+      "inputPerM": 0.192,
+      "outputPerM": 15.9,
       "inputModalities": [
         "text",
         "image",
@@ -2288,6 +3736,23 @@
       "contextLength": 1048576,
       "inputPerM": 2.2800000000000002,
       "outputPerM": 11.399999999999999,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "moonshotai/kimi-k3:tee",
+      "name": "MoonshotAI: Kimi K3 (TEE)",
+      "created": 1784215858,
+      "contextLength": 1048576,
+      "inputPerM": 1.85,
+      "outputPerM": 9.5,
       "inputModalities": [
         "text",
         "image",
@@ -2457,8 +3922,8 @@
       "name": "OpenAI: GPT-5.6 Sol Pro",
       "created": 1783590854,
       "contextLength": 1050000,
-      "inputPerM": 4,
-      "outputPerM": 20,
+      "inputPerM": 5,
+      "outputPerM": 30,
       "inputModalities": [
         "file",
         "image",
@@ -2474,8 +3939,8 @@
       "name": "OpenAI: GPT-5.6 Sol Pro (batch)",
       "created": 1783590854,
       "contextLength": 1050000,
-      "inputPerM": 2,
-      "outputPerM": 10,
+      "inputPerM": 2.5,
+      "outputPerM": 15,
       "inputModalities": [
         "file",
         "image",
@@ -2491,8 +3956,8 @@
       "name": "OpenAI: GPT-5.6 Sol",
       "created": 1783590850,
       "contextLength": 1050000,
-      "inputPerM": 4,
-      "outputPerM": 20,
+      "inputPerM": 5.5,
+      "outputPerM": 33,
       "inputModalities": [
         "file",
         "image",
@@ -2508,8 +3973,8 @@
       "name": "OpenAI: GPT-5.6 Sol (batch)",
       "created": 1783590850,
       "contextLength": 1050000,
-      "inputPerM": 2,
-      "outputPerM": 10,
+      "inputPerM": 2.5,
+      "outputPerM": 15,
       "inputModalities": [
         "file",
         "image",
@@ -2522,7 +3987,7 @@
     },
     {
       "id": "x-ai/grok-4.5",
-      "name": "SpaceXAI: Grok 4.5",
+      "name": "SpaceXSI: Grok 4.5",
       "created": 1783523154,
       "contextLength": 500000,
       "inputPerM": 2,
@@ -2585,51 +4050,6 @@
       "supportsReasoning": true
     },
     {
-      "id": "tencent/hy3",
-      "name": "Tencent: Hy3",
-      "created": 1783344048,
-      "contextLength": 262144,
-      "inputPerM": 0.0825,
-      "outputPerM": 0.33,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "poolside/laguna-xs-2.1",
-      "name": "Poolside: Laguna XS 2.1",
-      "created": 1783002429,
-      "contextLength": 262144,
-      "inputPerM": 0.06,
-      "outputPerM": 0.12,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "poolside/laguna-xs-2.1:free",
-      "name": "Poolside: Laguna XS 2.1 (free)",
-      "created": 1783002429,
-      "contextLength": 262144,
-      "inputPerM": 0,
-      "outputPerM": 0,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "anthropic/claude-sonnet-5",
       "name": "Anthropic: Claude Sonnet 5",
       "created": 1782843083,
@@ -2670,6 +4090,23 @@
       "contextLength": 65536,
       "inputPerM": 0.25,
       "outputPerM": 1.5,
+      "inputModalities": [
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "image",
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "google/gemini-3.1-flash-lite-image:batch",
+      "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)",
+      "created": 1782837225,
+      "contextLength": 65536,
+      "inputPerM": 0.125,
+      "outputPerM": 0.75,
       "inputModalities": [
         "image",
         "text"
@@ -2731,27 +4168,12 @@
       "supportsReasoning": true
     },
     {
-      "id": "cohere/north-mini-code:free",
-      "name": "Cohere: North Mini Code (free)",
-      "created": 1781723748,
-      "contextLength": 256000,
-      "inputPerM": 0,
-      "outputPerM": 0,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "z-ai/glm-5.2",
       "name": "Z.ai: GLM 5.2",
       "created": 1781631930,
       "contextLength": 1048576,
-      "inputPerM": 0.0341,
-      "outputPerM": 7,
+      "inputPerM": 0.62,
+      "outputPerM": 2.42,
       "inputModalities": [
         "text"
       ],
@@ -2759,29 +4181,14 @@
         "text"
       ],
       "supportsReasoning": true
-    },
-    {
-      "id": "openrouter/fusion",
-      "name": "OpenRouter: Fusion",
-      "created": 1781371647,
-      "contextLength": 1000000,
-      "inputPerM": -1000000,
-      "outputPerM": -1000000,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
     },
     {
       "id": "moonshotai/kimi-k2.7-code",
       "name": "MoonshotAI: Kimi K2.7 Code",
       "created": 1781266361,
       "contextLength": 262144,
-      "inputPerM": 0.6712,
-      "outputPerM": 3.35,
+      "inputPerM": 0.63,
+      "outputPerM": 3.5,
       "inputModalities": [
         "text",
         "image"
@@ -2796,8 +4203,8 @@
       "name": "Anthropic: Claude Fable Latest",
       "created": 1781029944,
       "contextLength": 1000000,
-      "inputPerM": 10,
-      "outputPerM": 50,
+      "inputPerM": 8,
+      "outputPerM": 40,
       "inputModalities": [
         "text",
         "image",
@@ -2843,44 +4250,12 @@
       "supportsReasoning": true
     },
     {
-      "id": "nvidia/nemotron-3.5-content-safety",
-      "name": "NVIDIA: Nemotron 3.5 Content Safety",
-      "created": 1780581864,
-      "contextLength": 131072,
-      "inputPerM": 0.19999999999999998,
-      "outputPerM": 0.19999999999999998,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "nvidia/nemotron-3.5-content-safety:free",
-      "name": "NVIDIA: Nemotron 3.5 Content Safety (free)",
-      "created": 1780581864,
-      "contextLength": 128000,
-      "inputPerM": 0,
-      "outputPerM": 0,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "nvidia/nemotron-3-ultra-550b-a55b",
       "name": "NVIDIA: Nemotron 3 Ultra",
       "created": 1780551208,
       "contextLength": 262144,
-      "inputPerM": 0.6,
-      "outputPerM": 2.4,
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
       "inputModalities": [
         "text"
       ],
@@ -2954,10 +4329,27 @@
       "supportsReasoning": true
     },
     {
+      "id": "minimax/minimax-m3:batch",
+      "name": "MiniMax: MiniMax M3 (batch)",
+      "created": 1780245374,
+      "contextLength": 524288,
+      "inputPerM": 0.224,
+      "outputPerM": 0.88,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
       "id": "stepfun/step-3.7-flash",
       "name": "StepFun: Step 3.7 Flash",
       "created": 1779985069,
-      "contextLength": 262144,
+      "contextLength": 256000,
       "inputPerM": 0.19999999999999998,
       "outputPerM": 1.15,
       "inputModalities": [
@@ -3013,23 +4405,6 @@
       "outputPerM": 4.425,
       "inputModalities": [
         "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "x-ai/grok-build-0.1",
-      "name": "SpaceXAI: Grok Build 0.1",
-      "created": 1779298123,
-      "contextLength": 256000,
-      "inputPerM": 1,
-      "outputPerM": 2,
-      "inputModalities": [
-        "text",
-        "image",
-        "file"
       ],
       "outputModalities": [
         "text"
@@ -3148,7 +4523,7 @@
     },
     {
       "id": "x-ai/grok-4.3",
-      "name": "SpaceXAI: Grok 4.3",
+      "name": "SpaceXSI: Grok 4.3",
       "created": 1777591821,
       "contextLength": 1000000,
       "inputPerM": 1.25,
@@ -3165,7 +4540,7 @@
     },
     {
       "id": "x-ai/grok-4.3:batch",
-      "name": "SpaceXAI: Grok 4.3 (batch)",
+      "name": "SpaceXSI: Grok 4.3 (batch)",
       "created": 1777591821,
       "contextLength": 1000000,
       "inputPerM": 1,
@@ -3271,8 +4646,8 @@
       "name": "Google: Gemini Pro Latest",
       "created": 1777318451,
       "contextLength": 1048576,
-      "inputPerM": 2,
-      "outputPerM": 10,
+      "inputPerM": 4,
+      "outputPerM": 20,
       "inputModalities": [
         "audio",
         "file",
@@ -3290,8 +4665,25 @@
       "name": "MoonshotAI: Kimi Latest",
       "created": 1777318428,
       "contextLength": 1048576,
-      "inputPerM": 0.238,
-      "outputPerM": 24,
+      "inputPerM": 0.192,
+      "outputPerM": 15.9,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "~moonshotai/kimi-latest:tee",
+      "name": "MoonshotAI: Kimi Latest (TEE)",
+      "created": 1777318428,
+      "contextLength": 1048576,
+      "inputPerM": 1.85,
+      "outputPerM": 9.5,
       "inputModalities": [
         "text",
         "image",
@@ -3307,14 +4699,14 @@
       "name": "Google: Gemini Flash Latest",
       "created": 1777318398,
       "contextLength": 1048576,
-      "inputPerM": 0.75,
-      "outputPerM": 3.75,
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
       "inputModalities": [
-        "text",
-        "image",
-        "video",
+        "audio",
         "file",
-        "audio"
+        "image",
+        "text",
+        "video"
       ],
       "outputModalities": [
         "text"
@@ -3377,8 +4769,8 @@
       "name": "Qwen: Qwen3.6 35B A3B",
       "created": 1777260255,
       "contextLength": 262144,
-      "inputPerM": 0.09999999999999999,
-      "outputPerM": 0.95,
+      "inputPerM": 0.12,
+      "outputPerM": 0.8999999999999999,
       "inputModalities": [
         "text",
         "image",
@@ -3394,8 +4786,25 @@
       "name": "Qwen: Qwen3.6 27B",
       "created": 1777255064,
       "contextLength": 262144,
-      "inputPerM": 0.25,
-      "outputPerM": 2,
+      "inputPerM": 0.44999999999999996,
+      "outputPerM": 3.1999999999999997,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "qwen/qwen3.6-27b:tee",
+      "name": "Qwen: Qwen3.6 27B (TEE)",
+      "created": 1777255064,
+      "contextLength": 262144,
+      "inputPerM": 0.31,
+      "outputPerM": 3.04,
       "inputModalities": [
         "text",
         "image",
@@ -3479,8 +4888,8 @@
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "created": 1777000679,
       "contextLength": 1048576,
-      "inputPerM": 0.733236,
-      "outputPerM": 1.466472,
+      "inputPerM": 0.888188,
+      "outputPerM": 1.5082,
       "inputModalities": [
         "text"
       ],
@@ -3494,58 +4903,10 @@
       "name": "DeepSeek: DeepSeek V4 Flash 0423",
       "created": 1777000666,
       "contextLength": 1048576,
-      "inputPerM": 0.091,
-      "outputPerM": 0.182,
+      "inputPerM": 0.09,
+      "outputPerM": 0.18,
       "inputModalities": [
         "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "tencent/hy3-preview",
-      "name": "Tencent: Hy3 preview",
-      "created": 1776878150,
-      "contextLength": 262144,
-      "inputPerM": 0.18,
-      "outputPerM": 0.6,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "xiaomi/mimo-v2.5-pro",
-      "name": "Xiaomi: MiMo-V2.5-Pro",
-      "created": 1776874273,
-      "contextLength": 1050000,
-      "inputPerM": 0.3045,
-      "outputPerM": 0.609,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "xiaomi/mimo-v2.5",
-      "name": "Xiaomi: MiMo-V2.5",
-      "created": 1776874269,
-      "contextLength": 1050000,
-      "inputPerM": 0.119,
-      "outputPerM": 0.238,
-      "inputModalities": [
-        "text",
-        "audio",
-        "image",
-        "video"
       ],
       "outputModalities": [
         "text"
@@ -3581,21 +4942,6 @@
         "text",
         "image",
         "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "openrouter/pareto-code",
-      "name": "Pareto Code Router",
-      "created": 1776747900,
-      "contextLength": 2000000,
-      "inputPerM": -1000000,
-      "outputPerM": -1000000,
-      "inputModalities": [
-        "text"
       ],
       "outputModalities": [
         "text"
@@ -3657,8 +5003,23 @@
       "name": "Z.ai: GLM 5.1",
       "created": 1775578025,
       "contextLength": 204800,
-      "inputPerM": 1.4,
-      "outputPerM": 4.4,
+      "inputPerM": 0.966,
+      "outputPerM": 3.036,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "z-ai/glm-5.1:tee",
+      "name": "Z.ai: GLM 5.1 (TEE)",
+      "created": 1775578025,
+      "contextLength": 202752,
+      "inputPerM": 1.25,
+      "outputPerM": 4,
       "inputModalities": [
         "text"
       ],
@@ -3672,7 +5033,7 @@
       "name": "Google: Gemma 4 26B A4B ",
       "created": 1775227989,
       "contextLength": 262144,
-      "inputPerM": 0.0675,
+      "inputPerM": 0.075,
       "outputPerM": 0.22499999999999998,
       "inputModalities": [
         "image",
@@ -3691,6 +5052,23 @@
       "contextLength": 262144,
       "inputPerM": 0,
       "outputPerM": 0,
+      "inputModalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it:tee",
+      "name": "Google: Gemma 4 26B A4B  (TEE)",
+      "created": 1775227989,
+      "contextLength": 262144,
+      "inputPerM": 0.032,
+      "outputPerM": 0.117,
       "inputModalities": [
         "image",
         "text",
@@ -3736,6 +5114,23 @@
       "supportsReasoning": true
     },
     {
+      "id": "google/gemma-4-31b-it:tee",
+      "name": "Google: Gemma 4 31B (TEE)",
+      "created": 1775148486,
+      "contextLength": 262144,
+      "inputPerM": 0.096,
+      "outputPerM": 0.296,
+      "inputModalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
       "id": "qwen/qwen3.6-plus",
       "name": "Qwen: Qwen3.6 Plus",
       "created": 1775133557,
@@ -3770,23 +5165,8 @@
       "supportsReasoning": true
     },
     {
-      "id": "arcee-ai/trinity-large-thinking",
-      "name": "Arcee AI: Trinity Large Thinking",
-      "created": 1775058318,
-      "contextLength": 262144,
-      "inputPerM": 0.25,
-      "outputPerM": 0.7999999999999999,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "x-ai/grok-4.20-multi-agent",
-      "name": "SpaceXAI: Grok 4.20 Multi-Agent",
+      "name": "SpaceXSI: Grok 4.20 Multi-Agent",
       "created": 1774979158,
       "contextLength": 2000000,
       "inputPerM": 1.25,
@@ -3803,7 +5183,7 @@
     },
     {
       "id": "x-ai/grok-4.20",
-      "name": "SpaceXAI: Grok 4.20",
+      "name": "SpaceXSI: Grok 4.20",
       "created": 1774979019,
       "contextLength": 2000000,
       "inputPerM": 1.25,
@@ -3873,9 +5253,9 @@
       "id": "minimax/minimax-m2.7",
       "name": "MiniMax: MiniMax M2.7",
       "created": 1773836697,
-      "contextLength": 204800,
-      "inputPerM": 0.3,
-      "outputPerM": 1.2,
+      "contextLength": 196608,
+      "inputPerM": 0.6,
+      "outputPerM": 1.7999999999999998,
       "inputModalities": [
         "text"
       ],
@@ -3985,42 +5365,12 @@
       "supportsReasoning": true
     },
     {
-      "id": "z-ai/glm-5-turbo",
-      "name": "Z.ai: GLM 5 Turbo",
-      "created": 1773583573,
-      "contextLength": 202752,
-      "inputPerM": 1.2,
-      "outputPerM": 4,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "nvidia/nemotron-3-super-120b-a12b",
       "name": "NVIDIA: Nemotron 3 Super",
       "created": 1773245239,
       "contextLength": 262144,
-      "inputPerM": 0.3,
-      "outputPerM": 2.4,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "nvidia/nemotron-3-super-120b-a12b:free",
-      "name": "NVIDIA: Nemotron 3 Super (free)",
-      "created": 1773245239,
-      "contextLength": 262144,
-      "inputPerM": 0,
-      "outputPerM": 0,
+      "inputPerM": 0.075,
+      "outputPerM": 0.39999999999999997,
       "inputModalities": [
         "text"
       ],
@@ -4051,8 +5401,8 @@
       "name": "Qwen: Qwen3.5-9B",
       "created": 1773152396,
       "contextLength": 262144,
-      "inputPerM": 0.16999999999999998,
-      "outputPerM": 0.25,
+      "inputPerM": 0.08499999999999999,
+      "outputPerM": 0.125,
       "inputModalities": [
         "text",
         "image",
@@ -4132,21 +5482,6 @@
       "supportsReasoning": true
     },
     {
-      "id": "inception/mercury-2",
-      "name": "Inception: Mercury 2",
-      "created": 1772636275,
-      "contextLength": 128000,
-      "inputPerM": 0.25,
-      "outputPerM": 0.75,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "google/gemini-3.1-flash-lite-preview",
       "name": "Google: Gemini 3.1 Flash Lite Preview",
       "created": 1772512673,
@@ -4204,7 +5539,7 @@
       "name": "Qwen: Qwen3.5-35B-A3B",
       "created": 1772053822,
       "contextLength": 262144,
-      "inputPerM": 0.14,
+      "inputPerM": 0.15,
       "outputPerM": 1,
       "inputModalities": [
         "text",
@@ -4221,8 +5556,25 @@
       "name": "Qwen: Qwen3.5-27B",
       "created": 1772053810,
       "contextLength": 262144,
-      "inputPerM": 0.27,
-      "outputPerM": 2.16,
+      "inputPerM": 0.26,
+      "outputPerM": 2.6,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "qwen/qwen3.5-27b:tee",
+      "name": "Qwen: Qwen3.5-27B (TEE)",
+      "created": 1772053810,
+      "contextLength": 262144,
+      "inputPerM": 0.22499999999999998,
+      "outputPerM": 1.88,
       "inputModalities": [
         "text",
         "image",
@@ -4238,8 +5590,8 @@
       "name": "Qwen: Qwen3.5-122B-A10B",
       "created": 1772053789,
       "contextLength": 262144,
-      "inputPerM": 0.39999999999999997,
-      "outputPerM": 3.1999999999999997,
+      "inputPerM": 0.26,
+      "outputPerM": 2.08,
       "inputModalities": [
         "text",
         "image",
@@ -4412,8 +5764,8 @@
       "name": "Qwen: Qwen3.5 397B A17B",
       "created": 1771223018,
       "contextLength": 262144,
-      "inputPerM": 0.5,
-      "outputPerM": 3.5999999999999996,
+      "inputPerM": 0.44999999999999996,
+      "outputPerM": 3,
       "inputModalities": [
         "text",
         "image",
@@ -4428,9 +5780,9 @@
       "id": "minimax/minimax-m2.5",
       "name": "MiniMax: MiniMax M2.5",
       "created": 1770908502,
-      "contextLength": 204800,
-      "inputPerM": 0.27,
-      "outputPerM": 0.95,
+      "contextLength": 65536,
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
       "inputModalities": [
         "text"
       ],
@@ -4444,8 +5796,8 @@
       "name": "Z.ai: GLM 5",
       "created": 1770829182,
       "contextLength": 204800,
-      "inputPerM": 1,
-      "outputPerM": 3.1999999999999997,
+      "inputPerM": 0.6,
+      "outputPerM": 1.92,
       "inputModalities": [
         "text"
       ],
@@ -4504,43 +5856,12 @@
       "supportsReasoning": false
     },
     {
-      "id": "openrouter/free",
-      "name": "Free Models Router",
-      "created": 1769917427,
-      "contextLength": 200000,
-      "inputPerM": 0,
-      "outputPerM": 0,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "stepfun/step-3.5-flash",
-      "name": "StepFun: Step 3.5 Flash",
-      "created": 1769728337,
-      "contextLength": 262144,
-      "inputPerM": 0.09999999999999999,
-      "outputPerM": 0.3,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "moonshotai/kimi-k2.5",
       "name": "MoonshotAI: Kimi K2.5",
       "created": 1769487076,
       "contextLength": 262144,
-      "inputPerM": 0.5,
-      "outputPerM": 2.5,
+      "inputPerM": 0.6,
+      "outputPerM": 3,
       "inputModalities": [
         "text",
         "image"
@@ -4549,36 +5870,6 @@
         "text"
       ],
       "supportsReasoning": true
-    },
-    {
-      "id": "upstage/solar-pro-3",
-      "name": "Upstage: Solar Pro 3",
-      "created": 1769481200,
-      "contextLength": 131072,
-      "inputPerM": 0.15,
-      "outputPerM": 0.6,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "minimax/minimax-m2-her",
-      "name": "MiniMax: MiniMax M2-her",
-      "created": 1769177239,
-      "contextLength": 65536,
-      "inputPerM": 0.3,
-      "outputPerM": 1.2,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
     },
     {
       "id": "writer/palmyra-x5",
@@ -4633,7 +5924,7 @@
       "id": "z-ai/glm-4.7-flash",
       "name": "Z.ai: GLM 4.7 Flash",
       "created": 1768833913,
-      "contextLength": 200000,
+      "contextLength": 131072,
       "inputPerM": 0.060500000000000005,
       "outputPerM": 0.39999999999999997,
       "inputModalities": [
@@ -4661,61 +5952,12 @@
       "supportsReasoning": true
     },
     {
-      "id": "bytedance-seed/seed-1.6-flash",
-      "name": "ByteDance Seed: Seed 1.6 Flash",
-      "created": 1766505011,
-      "contextLength": 262144,
-      "inputPerM": 0.075,
-      "outputPerM": 0.3,
-      "inputModalities": [
-        "image",
-        "text",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "bytedance-seed/seed-1.6",
-      "name": "ByteDance Seed: Seed 1.6",
-      "created": 1766504997,
-      "contextLength": 262144,
-      "inputPerM": 0.25,
-      "outputPerM": 2,
-      "inputModalities": [
-        "image",
-        "text",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "minimax/minimax-m2.1",
-      "name": "MiniMax: MiniMax M2.1",
-      "created": 1766454997,
-      "contextLength": 204800,
-      "inputPerM": 0.3,
-      "outputPerM": 1.2,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "z-ai/glm-4.7",
       "name": "Z.ai: GLM 4.7",
       "created": 1766378014,
-      "contextLength": 204800,
-      "inputPerM": 0.54,
-      "outputPerM": 1.9800000000000002,
+      "contextLength": 202752,
+      "inputPerM": 0.39999999999999997,
+      "outputPerM": 1.75,
       "inputModalities": [
         "text"
       ],
@@ -4756,21 +5998,6 @@
         "file",
         "audio",
         "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "nvidia/nemotron-3-nano-30b-a3b",
-      "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
-      "created": 1765731275,
-      "contextLength": 262144,
-      "inputPerM": 0.06,
-      "outputPerM": 0.24,
-      "inputModalities": [
-        "text"
       ],
       "outputModalities": [
         "text"
@@ -4863,22 +6090,6 @@
       "supportsReasoning": true
     },
     {
-      "id": "mistralai/devstral-2512",
-      "name": "Mistral: Devstral 2 2512",
-      "created": 1765285419,
-      "contextLength": 262144,
-      "inputPerM": 0.39999999999999997,
-      "outputPerM": 2,
-      "inputModalities": [
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
       "id": "relace/relace-search",
       "name": "Relace: Relace Search",
       "created": 1765213560,
@@ -4911,21 +6122,6 @@
       "supportsReasoning": true
     },
     {
-      "id": "openrouter/bodybuilder",
-      "name": "Body Builder (beta)",
-      "created": 1764903653,
-      "contextLength": 128000,
-      "inputPerM": -1000000,
-      "outputPerM": -1000000,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
       "id": "openai/gpt-5.1-codex-max",
       "name": "OpenAI: GPT-5.1-Codex-Max",
       "created": 1764878934,
@@ -4946,8 +6142,8 @@
       "name": "Amazon: Nova 2 Lite",
       "created": 1764696672,
       "contextLength": 1000000,
-      "inputPerM": 0.3,
-      "outputPerM": 2.5,
+      "inputPerM": 0.33,
+      "outputPerM": 2.75,
       "inputModalities": [
         "text",
         "image",
@@ -5062,8 +6258,8 @@
       "name": "DeepSeek: DeepSeek V3.2",
       "created": 1764594642,
       "contextLength": 163840,
-      "inputPerM": 0.28,
-      "outputPerM": 0.42,
+      "inputPerM": 0.26,
+      "outputPerM": 0.38,
       "inputModalities": [
         "text"
       ],
@@ -5190,37 +6386,6 @@
       "supportsReasoning": true
     },
     {
-      "id": "moonshotai/kimi-k2-thinking",
-      "name": "MoonshotAI: Kimi K2 Thinking",
-      "created": 1762440622,
-      "contextLength": 262144,
-      "inputPerM": 0.6,
-      "outputPerM": 2.5,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "amazon/nova-premier-v1",
-      "name": "Amazon: Nova Premier 1.0",
-      "created": 1761950332,
-      "contextLength": 1000000,
-      "inputPerM": 2.5,
-      "outputPerM": 12.5,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
       "id": "perplexity/sonar-pro-search",
       "name": "Perplexity: Sonar Pro Search",
       "created": 1761854366,
@@ -5258,60 +6423,12 @@
       "name": "OpenAI: gpt-oss-safeguard-20b",
       "created": 1761752836,
       "contextLength": 131072,
-      "inputPerM": 0.075,
-      "outputPerM": 0.3,
+      "inputPerM": 0.16999999999999998,
+      "outputPerM": 0.36,
       "inputModalities": [
         "text"
       ],
       "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "minimax/minimax-m2",
-      "name": "MiniMax: MiniMax M2",
-      "created": 1761252093,
-      "contextLength": 204800,
-      "inputPerM": 0.255,
-      "outputPerM": 1.02,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "ibm-granite/granite-4.0-h-micro",
-      "name": "IBM: Granite 4.0 Micro",
-      "created": 1760927695,
-      "contextLength": 131000,
-      "inputPerM": 0.017,
-      "outputPerM": 0.112,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
-      "id": "openai/gpt-5-image-mini",
-      "name": "OpenAI: GPT-5 Image Mini",
-      "created": 1760624583,
-      "contextLength": 400000,
-      "inputPerM": 2.5,
-      "outputPerM": 2,
-      "inputModalities": [
-        "file",
-        "image",
-        "text"
-      ],
-      "outputModalities": [
-        "image",
         "text"
       ],
       "supportsReasoning": true
@@ -5367,24 +6484,6 @@
       "supportsReasoning": false
     },
     {
-      "id": "openai/gpt-5-image",
-      "name": "OpenAI: GPT-5 Image",
-      "created": 1760447986,
-      "contextLength": 400000,
-      "inputPerM": 10,
-      "outputPerM": 10,
-      "inputModalities": [
-        "image",
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "image",
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "google/gemini-2.5-flash-image",
       "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
       "created": 1759870431,
@@ -5400,22 +6499,6 @@
         "text"
       ],
       "supportsReasoning": false
-    },
-    {
-      "id": "qwen/qwen3-vl-30b-a3b-thinking",
-      "name": "Qwen: Qwen3 VL 30B A3B Thinking",
-      "created": 1759794479,
-      "contextLength": 262144,
-      "inputPerM": 0.29,
-      "outputPerM": 1,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
     },
     {
       "id": "qwen/qwen3-vl-30b-a3b-instruct",
@@ -5434,46 +6517,12 @@
       "supportsReasoning": false
     },
     {
-      "id": "openai/gpt-5-pro",
-      "name": "OpenAI: GPT-5 Pro",
-      "created": 1759776663,
-      "contextLength": 400000,
-      "inputPerM": 15,
-      "outputPerM": 120,
-      "inputModalities": [
-        "image",
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "openai/gpt-5-pro:batch",
-      "name": "OpenAI: GPT-5 Pro (batch)",
-      "created": 1759776663,
-      "contextLength": 400000,
-      "inputPerM": 7.5,
-      "outputPerM": 60,
-      "inputModalities": [
-        "image",
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "z-ai/glm-4.6",
       "name": "Z.ai: GLM 4.6",
       "created": 1759235576,
-      "contextLength": 204800,
-      "inputPerM": 0.55,
-      "outputPerM": 2.2,
+      "contextLength": 202752,
+      "inputPerM": 0.5,
+      "outputPerM": 2,
       "inputModalities": [
         "text"
       ],
@@ -5489,23 +6538,6 @@
       "contextLength": 1000000,
       "inputPerM": 3,
       "outputPerM": 15,
-      "inputModalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "anthropic/claude-sonnet-4.5:batch",
-      "name": "Anthropic: Claude Sonnet 4.5 (batch)",
-      "created": 1759161676,
-      "contextLength": 1000000,
-      "inputPerM": 1.5,
-      "outputPerM": 7.5,
       "inputModalities": [
         "text",
         "image",
@@ -5608,21 +6640,6 @@
       "supportsReasoning": false
     },
     {
-      "id": "qwen/qwen3-next-80b-a3b-thinking",
-      "name": "Qwen: Qwen3 Next 80B A3B Thinking",
-      "created": 1757612284,
-      "contextLength": 262144,
-      "inputPerM": 0.15,
-      "outputPerM": 1.2,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "qwen/qwen3-next-80b-a3b-instruct",
       "name": "Qwen: Qwen3 Next 80B A3B Instruct",
       "created": 1757612213,
@@ -5636,36 +6653,6 @@
         "text"
       ],
       "supportsReasoning": false
-    },
-    {
-      "id": "moonshotai/kimi-k2-0905",
-      "name": "MoonshotAI: Kimi K2 0905",
-      "created": 1757021147,
-      "contextLength": 262144,
-      "inputPerM": 0.6,
-      "outputPerM": 2.5,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
-      "id": "nousresearch/hermes-4-405b",
-      "name": "Nous: Hermes 4 405B",
-      "created": 1756235463,
-      "contextLength": 131072,
-      "inputPerM": 1,
-      "outputPerM": 3,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
     },
     {
       "id": "deepseek/deepseek-chat-v3.1",
@@ -5683,79 +6670,12 @@
       "supportsReasoning": true
     },
     {
-      "id": "mistralai/mistral-medium-3.1",
-      "name": "Mistral: Mistral Medium 3.1",
-      "created": 1755095639,
-      "contextLength": 131072,
-      "inputPerM": 0.39999999999999997,
-      "outputPerM": 2,
-      "inputModalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
-      "id": "mistralai/mistral-medium-3.1:batch",
-      "name": "Mistral: Mistral Medium 3.1 (batch)",
-      "created": 1755095639,
-      "contextLength": 131072,
-      "inputPerM": 0.19999999999999998,
-      "outputPerM": 1,
-      "inputModalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
-      "id": "z-ai/glm-4.5v",
-      "name": "Z.ai: GLM 4.5V",
-      "created": 1754922288,
-      "contextLength": 65536,
-      "inputPerM": 0.6,
-      "outputPerM": 1.7999999999999998,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "openai/gpt-5",
       "name": "OpenAI: GPT-5",
       "created": 1754587413,
       "contextLength": 400000,
       "inputPerM": 1.25,
       "outputPerM": 10,
-      "inputModalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "openai/gpt-5:batch",
-      "name": "OpenAI: GPT-5 (batch)",
-      "created": 1754587413,
-      "contextLength": 400000,
-      "inputPerM": 0.625,
-      "outputPerM": 5,
       "inputModalities": [
         "text",
         "image",
@@ -5784,23 +6704,6 @@
       "supportsReasoning": true
     },
     {
-      "id": "openai/gpt-5-mini:batch",
-      "name": "OpenAI: GPT-5 Mini (batch)",
-      "created": 1754587407,
-      "contextLength": 400000,
-      "inputPerM": 0.125,
-      "outputPerM": 1,
-      "inputModalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "openai/gpt-5-nano",
       "name": "OpenAI: GPT-5 Nano",
       "created": 1754587402,
@@ -5818,29 +6721,12 @@
       "supportsReasoning": true
     },
     {
-      "id": "openai/gpt-5-nano:batch",
-      "name": "OpenAI: GPT-5 Nano (batch)",
-      "created": 1754587402,
-      "contextLength": 400000,
-      "inputPerM": 0.024999999999999998,
-      "outputPerM": 0.19999999999999998,
-      "inputModalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "openai/gpt-oss-120b",
       "name": "OpenAI: gpt-oss-120b",
       "created": 1754414231,
       "contextLength": 131072,
-      "inputPerM": 0.15,
-      "outputPerM": 0.6,
+      "inputPerM": 0.09,
+      "outputPerM": 0.36,
       "inputModalities": [
         "text"
       ],
@@ -5869,8 +6755,8 @@
       "name": "OpenAI: gpt-oss-20b",
       "created": 1754414229,
       "contextLength": 131072,
-      "inputPerM": 0.018,
-      "outputPerM": 0.09,
+      "inputPerM": 0.03,
+      "outputPerM": 0.13,
       "inputModalities": [
         "text"
       ],
@@ -5965,8 +6851,8 @@
       "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
       "created": 1753972379,
       "contextLength": 262144,
-      "inputPerM": 0.07,
-      "outputPerM": 0.28,
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
       "inputModalities": [
         "text"
       ],
@@ -5980,7 +6866,7 @@
       "name": "Qwen: Qwen3 30B A3B Instruct 2507",
       "created": 1753806965,
       "contextLength": 262144,
-      "inputPerM": 0.09,
+      "inputPerM": 0.09999999999999999,
       "outputPerM": 0.3,
       "inputModalities": [
         "text"
@@ -5991,42 +6877,12 @@
       "supportsReasoning": false
     },
     {
-      "id": "z-ai/glm-4.5",
-      "name": "Z.ai: GLM 4.5",
-      "created": 1753471347,
-      "contextLength": 131072,
-      "inputPerM": 0.6,
-      "outputPerM": 2.2,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "z-ai/glm-4.5-air",
       "name": "Z.ai: GLM 4.5 Air",
       "created": 1753471258,
       "contextLength": 131072,
-      "inputPerM": 0.13,
-      "outputPerM": 0.85,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "qwen/qwen3-235b-a22b-thinking-2507",
-      "name": "Qwen: Qwen3 235B A22B Thinking 2507",
-      "created": 1753449557,
-      "contextLength": 128000,
-      "inputPerM": 0.44999999999999996,
-      "outputPerM": 3.5,
+      "inputPerM": 0.19999999999999998,
+      "outputPerM": 1.1,
       "inputModalities": [
         "text"
       ],
@@ -6090,23 +6946,8 @@
       "name": "Qwen: Qwen3 235B A22B Instruct 2507",
       "created": 1753119555,
       "contextLength": 262144,
-      "inputPerM": 0.09,
-      "outputPerM": 0.55,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
-      "id": "moonshotai/kimi-k2",
-      "name": "MoonshotAI: Kimi K2 0711",
-      "created": 1752263252,
-      "contextLength": 131072,
-      "inputPerM": 0.5700000000000001,
-      "outputPerM": 2.3,
+      "inputPerM": 0.14,
+      "outputPerM": 0.7999999999999999,
       "inputModalities": [
         "text"
       ],
@@ -6120,8 +6961,8 @@
       "name": "Venice: Uncensored",
       "created": 1752094966,
       "contextLength": 128000,
-      "inputPerM": 0.19999999999999998,
-      "outputPerM": 0.8999999999999999,
+      "inputPerM": 0.09999999999999999,
+      "outputPerM": 0.44999999999999996,
       "inputModalities": [
         "text"
       ],
@@ -6131,12 +6972,12 @@
       "supportsReasoning": false
     },
     {
-      "id": "tencent/hunyuan-a13b-instruct",
-      "name": "Tencent: Hunyuan A13B Instruct",
-      "created": 1751987664,
+      "id": "tngtech/deepseek-r1t2-chimera",
+      "name": "TNG: DeepSeek R1T2 Chimera",
+      "created": 1751986985,
       "contextLength": 131072,
-      "inputPerM": 0.14,
-      "outputPerM": 0.5700000000000001,
+      "inputPerM": 1,
+      "outputPerM": 2.625,
       "inputModalities": [
         "text"
       ],
@@ -6152,6 +6993,21 @@
       "contextLength": 262144,
       "inputPerM": 0.8999999999999999,
       "outputPerM": 1.9,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": false
+    },
+    {
+      "id": "morph/morph-v3-large:batch",
+      "name": "Morph: Morph V3 Large (batch)",
+      "created": 1751910858,
+      "contextLength": 262144,
+      "inputPerM": 0.44999999999999996,
+      "outputPerM": 0.95,
       "inputModalities": [
         "text"
       ],
@@ -6179,7 +7035,7 @@
       "id": "mistralai/mistral-small-3.2-24b-instruct",
       "name": "Mistral: Mistral Small 3.2 24B",
       "created": 1750443016,
-      "contextLength": 256000,
+      "contextLength": 131072,
       "inputPerM": 0.075,
       "outputPerM": 0.19999999999999998,
       "inputModalities": [
@@ -6190,76 +7046,6 @@
         "text"
       ],
       "supportsReasoning": false
-    },
-    {
-      "id": "minimax/minimax-m1",
-      "name": "MiniMax: MiniMax M1",
-      "created": 1750200414,
-      "contextLength": 1000000,
-      "inputPerM": 0.55,
-      "outputPerM": 2.2,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "google/gemini-2.5-flash",
-      "name": "Google: Gemini 2.5 Flash",
-      "created": 1750172488,
-      "contextLength": 1048576,
-      "inputPerM": 0.3,
-      "outputPerM": 2.5,
-      "inputModalities": [
-        "file",
-        "image",
-        "text",
-        "audio",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "google/gemini-2.5-pro",
-      "name": "Google: Gemini 2.5 Pro",
-      "created": 1750169544,
-      "contextLength": 1048576,
-      "inputPerM": 1.25,
-      "outputPerM": 10,
-      "inputModalities": [
-        "text",
-        "image",
-        "file",
-        "audio",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "openai/o3-pro",
-      "name": "OpenAI: o3 Pro",
-      "created": 1749598352,
-      "contextLength": 200000,
-      "inputPerM": 20,
-      "outputPerM": 80,
-      "inputModalities": [
-        "text",
-        "file",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
     },
     {
       "id": "google/gemini-2.5-pro-preview",
@@ -6293,23 +7079,6 @@
         "text"
       ],
       "supportsReasoning": true
-    },
-    {
-      "id": "mistralai/mistral-medium-3",
-      "name": "Mistral: Mistral Medium 3",
-      "created": 1746627341,
-      "contextLength": 131072,
-      "inputPerM": 0.39999999999999997,
-      "outputPerM": 2,
-      "inputModalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
     },
     {
       "id": "meta-llama/llama-guard-4-12b",
@@ -6366,91 +7135,6 @@
       "outputPerM": 0.28,
       "inputModalities": [
         "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "openai/o4-mini-high",
-      "name": "OpenAI: o4 Mini High",
-      "created": 1744824212,
-      "contextLength": 200000,
-      "inputPerM": 1.1,
-      "outputPerM": 4.4,
-      "inputModalities": [
-        "image",
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "openai/o3",
-      "name": "OpenAI: o3",
-      "created": 1744823457,
-      "contextLength": 200000,
-      "inputPerM": 2,
-      "outputPerM": 8,
-      "inputModalities": [
-        "image",
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "openai/o3:batch",
-      "name": "OpenAI: o3 (batch)",
-      "created": 1744823457,
-      "contextLength": 200000,
-      "inputPerM": 1,
-      "outputPerM": 4,
-      "inputModalities": [
-        "image",
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "openai/o4-mini",
-      "name": "OpenAI: o4 Mini",
-      "created": 1744820942,
-      "contextLength": 200000,
-      "inputPerM": 1.1,
-      "outputPerM": 4.4,
-      "inputModalities": [
-        "image",
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "openai/o4-mini:batch",
-      "name": "OpenAI: o4 Mini (batch)",
-      "created": 1744820942,
-      "contextLength": 200000,
-      "inputPerM": 0.55,
-      "outputPerM": 2.2,
-      "inputModalities": [
-        "image",
-        "text",
-        "file"
       ],
       "outputModalities": [
         "text"
@@ -6543,29 +7227,12 @@
       "supportsReasoning": false
     },
     {
-      "id": "openai/gpt-4.1-nano:batch",
-      "name": "OpenAI: GPT-4.1 Nano (batch)",
-      "created": 1744651369,
-      "contextLength": 1047576,
-      "inputPerM": 0.049999999999999996,
-      "outputPerM": 0.19999999999999998,
-      "inputModalities": [
-        "image",
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
       "id": "meta-llama/llama-4-maverick",
       "name": "Meta: Llama 4 Maverick",
       "created": 1743881822,
       "contextLength": 524288,
-      "inputPerM": 0.1875,
-      "outputPerM": 0.6525,
+      "inputPerM": 0.35,
+      "outputPerM": 1,
       "inputModalities": [
         "text",
         "image"
@@ -6596,8 +7263,8 @@
       "name": "DeepSeek: DeepSeek V3 0324",
       "created": 1742824755,
       "contextLength": 163840,
-      "inputPerM": 0.29,
-      "outputPerM": 1.1400000000000001,
+      "inputPerM": 0.25,
+      "outputPerM": 1,
       "inputModalities": [
         "text"
       ],
@@ -6605,23 +7272,6 @@
         "text"
       ],
       "supportsReasoning": false
-    },
-    {
-      "id": "openai/o1-pro",
-      "name": "OpenAI: o1-pro",
-      "created": 1742423211,
-      "contextLength": 200000,
-      "inputPerM": 150,
-      "outputPerM": 600,
-      "inputModalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
     },
     {
       "id": "mistralai/mistral-small-3.1-24b-instruct",
@@ -6707,7 +7357,7 @@
       "created": 1741756359,
       "contextLength": 131072,
       "inputPerM": 0.08,
-      "outputPerM": 0.35,
+      "outputPerM": 0.16,
       "inputModalities": [
         "text",
         "image"
@@ -6780,38 +7430,6 @@
       "supportsReasoning": true
     },
     {
-      "id": "mistralai/mistral-saba",
-      "name": "Mistral: Saba",
-      "created": 1739803239,
-      "contextLength": 32768,
-      "inputPerM": 0.19999999999999998,
-      "outputPerM": 0.6,
-      "inputModalities": [
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
-      "id": "openai/o3-mini-high",
-      "name": "OpenAI: o3 Mini High",
-      "created": 1739372611,
-      "contextLength": 200000,
-      "inputPerM": 1.1,
-      "outputPerM": 4.4,
-      "inputModalities": [
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "aion-labs/aion-rp-llama-3.1-8b",
       "name": "AionLabs: Aion-RP 1.0 (8B)",
       "created": 1738696718,
@@ -6858,38 +7476,6 @@
       "supportsReasoning": false
     },
     {
-      "id": "openai/o3-mini",
-      "name": "OpenAI: o3 Mini",
-      "created": 1738351721,
-      "contextLength": 200000,
-      "inputPerM": 1.1,
-      "outputPerM": 4.4,
-      "inputModalities": [
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "openai/o3-mini:batch",
-      "name": "OpenAI: o3 Mini (batch)",
-      "created": 1738351721,
-      "contextLength": 200000,
-      "inputPerM": 0.55,
-      "outputPerM": 2.2,
-      "inputModalities": [
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "mistralai/mistral-small-24b-instruct-2501",
       "name": "Mistral: Mistral Small 3",
       "created": 1738255409,
@@ -6911,22 +7497,6 @@
       "contextLength": 127072,
       "inputPerM": 1,
       "outputPerM": 1,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
-      "id": "minimax/minimax-01",
-      "name": "MiniMax: MiniMax-01",
-      "created": 1736915462,
-      "contextLength": 1000192,
-      "inputPerM": 0.19999999999999998,
-      "outputPerM": 1.1,
       "inputModalities": [
         "text",
         "image"
@@ -6967,23 +7537,6 @@
       "supportsReasoning": false
     },
     {
-      "id": "openai/o1",
-      "name": "OpenAI: o1",
-      "created": 1734459999,
-      "contextLength": 200000,
-      "inputPerM": 15,
-      "outputPerM": 60,
-      "inputModalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "cohere/command-r7b-12-2024",
       "name": "Cohere: Command R7B (12-2024)",
       "created": 1734158152,
@@ -7003,8 +7556,8 @@
       "name": "Meta: Llama 3.3 70B Instruct",
       "created": 1733506137,
       "contextLength": 131072,
-      "inputPerM": 0.09999999999999999,
-      "outputPerM": 0.32,
+      "inputPerM": 0.59,
+      "outputPerM": 0.7899999999999999,
       "inputModalities": [
         "text"
       ],
@@ -7078,22 +7631,6 @@
       "supportsReasoning": false
     },
     {
-      "id": "mistralai/mistral-large-2407",
-      "name": "Mistral Large 2407",
-      "created": 1731978415,
-      "contextLength": 131072,
-      "inputPerM": 2,
-      "outputPerM": 6,
-      "inputModalities": [
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
       "id": "qwen/qwen-2.5-coder-32b-instruct",
       "name": "Qwen2.5 Coder 32B Instruct",
       "created": 1731368400,
@@ -7124,57 +7661,12 @@
       "supportsReasoning": false
     },
     {
-      "id": "anthracite-org/magnum-v4-72b",
-      "name": "Magnum v4 72B",
-      "created": 1729555200,
-      "contextLength": 32768,
-      "inputPerM": 2.5,
-      "outputPerM": 5,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
-      "id": "qwen/qwen-2.5-7b-instruct",
-      "name": "Qwen: Qwen2.5 7B Instruct",
-      "created": 1729036800,
-      "contextLength": 32768,
-      "inputPerM": 0.09999999999999999,
-      "outputPerM": 0.19999999999999998,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
-      "id": "meta-llama/llama-3.2-1b-instruct",
-      "name": "Meta: Llama 3.2 1B Instruct",
-      "created": 1727222400,
-      "contextLength": 60000,
-      "inputPerM": 0.027,
-      "outputPerM": 0.201,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
       "id": "meta-llama/llama-3.2-3b-instruct",
       "name": "Meta: Llama 3.2 3B Instruct",
       "created": 1727222400,
       "contextLength": 131072,
-      "inputPerM": 0.0509,
-      "outputPerM": 0.335,
+      "inputPerM": 0.049999999999999996,
+      "outputPerM": 0.33,
       "inputModalities": [
         "text"
       ],
@@ -7229,51 +7721,6 @@
       "supportsReasoning": false
     },
     {
-      "id": "sao10k/l3.1-euryale-70b",
-      "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
-      "created": 1724803200,
-      "contextLength": 131072,
-      "inputPerM": 0.85,
-      "outputPerM": 0.85,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
-      "id": "nousresearch/hermes-3-llama-3.1-70b",
-      "name": "Nous: Hermes 3 70B Instruct",
-      "created": 1723939200,
-      "contextLength": 131072,
-      "inputPerM": 0.7,
-      "outputPerM": 0.7,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
-      "id": "nousresearch/hermes-3-llama-3.1-405b",
-      "name": "Nous: Hermes 3 405B Instruct",
-      "created": 1723766400,
-      "contextLength": 131072,
-      "inputPerM": 1,
-      "outputPerM": 1,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
       "id": "sao10k/l3-lunaris-8b",
       "name": "Sao10K: Llama 3 8B Lunaris",
       "created": 1723507200,
@@ -7310,8 +7757,8 @@
       "name": "Meta: Llama 3.1 70B Instruct",
       "created": 1721692800,
       "contextLength": 131072,
-      "inputPerM": 0.39999999999999997,
-      "outputPerM": 0.39999999999999997,
+      "inputPerM": 0.72,
+      "outputPerM": 0.72,
       "inputModalities": [
         "text"
       ],
@@ -7468,76 +7915,12 @@
       "supportsReasoning": false
     },
     {
-      "id": "mistralai/mixtral-8x22b-instruct",
-      "name": "Mistral: Mixtral 8x22B Instruct",
-      "created": 1713312000,
-      "contextLength": 65536,
-      "inputPerM": 2,
-      "outputPerM": 6,
-      "inputModalities": [
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
-      "id": "openai/gpt-4-turbo",
-      "name": "OpenAI: GPT-4 Turbo",
-      "created": 1712620800,
-      "contextLength": 128000,
-      "inputPerM": 10,
-      "outputPerM": 30,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
-      "id": "openai/gpt-4-turbo:batch",
-      "name": "OpenAI: GPT-4 Turbo (batch)",
-      "created": 1712620800,
-      "contextLength": 128000,
-      "inputPerM": 5,
-      "outputPerM": 15,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
-      "id": "mistralai/mistral-large",
-      "name": "Mistral Large",
-      "created": 1708905600,
-      "contextLength": 128000,
-      "inputPerM": 2,
-      "outputPerM": 6,
-      "inputModalities": [
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
-      "id": "openai/gpt-3.5-turbo-0613",
-      "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-      "created": 1706140800,
-      "contextLength": 4095,
-      "inputPerM": 1,
-      "outputPerM": 2,
+      "id": "gryphe/mythomax-l2-13b",
+      "name": "MythoMax 13B",
+      "created": 1688256000,
+      "contextLength": 4096,
+      "inputPerM": 0.08,
+      "outputPerM": 0.11,
       "inputModalities": [
         "text"
       ],
@@ -7549,7 +7932,7 @@
     {
       "id": "openrouter/auto",
       "name": "Auto Router",
-      "created": 1699401600,
+      "created": 1793885889,
       "contextLength": 2000000,
       "inputPerM": -1000000,
       "outputPerM": -1000000,
@@ -7567,12 +7950,51 @@
       "supportsReasoning": true
     },
     {
-      "id": "openai/gpt-3.5-turbo-instruct",
-      "name": "OpenAI: GPT-3.5 Turbo Instruct",
-      "created": 1695859200,
-      "contextLength": 4095,
-      "inputPerM": 1.5,
-      "outputPerM": 2,
+      "id": "openrouter/auto-code",
+      "name": "Auto Code",
+      "created": 1793884321,
+      "contextLength": 2000000,
+      "inputPerM": -1000000,
+      "outputPerM": -1000000,
+      "inputModalities": [
+        "text",
+        "image",
+        "audio",
+        "file",
+        "video"
+      ],
+      "outputModalities": [
+        "text",
+        "image"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "typesafe/jev-router",
+      "name": "TypeSafe: Jev Router",
+      "created": 1790363560,
+      "contextLength": 1000000,
+      "inputPerM": -1000000,
+      "outputPerM": -1000000,
+      "inputModalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "nvidia/switchyard",
+      "name": "NVIDIA: Switchyard",
+      "created": 1790025947,
+      "contextLength": 1000000,
+      "inputPerM": -1000000,
+      "outputPerM": -1000000,
       "inputModalities": [
         "text"
       ],
@@ -7582,12 +8004,32 @@
       "supportsReasoning": false
     },
     {
-      "id": "openai/gpt-3.5-turbo-16k",
-      "name": "OpenAI: GPT-3.5 Turbo 16k",
-      "created": 1693180800,
-      "contextLength": 16385,
-      "inputPerM": 3,
-      "outputPerM": 4,
+      "id": "openrouter/auto-beta",
+      "name": "Auto Router (Beta)",
+      "created": 1784311165,
+      "contextLength": 2000000,
+      "inputPerM": -1000000,
+      "outputPerM": -1000000,
+      "inputModalities": [
+        "text",
+        "image",
+        "audio",
+        "file",
+        "video"
+      ],
+      "outputModalities": [
+        "text",
+        "image"
+      ],
+      "supportsReasoning": true
+    },
+    {
+      "id": "openrouter/fusion",
+      "name": "OpenRouter: Fusion",
+      "created": 1781371647,
+      "contextLength": 1000000,
+      "inputPerM": -1000000,
+      "outputPerM": -1000000,
       "inputModalities": [
         "text"
       ],
@@ -7597,87 +8039,43 @@
       "supportsReasoning": false
     },
     {
-      "id": "mancer/weaver",
-      "name": "Mancer: Weaver (alpha)",
-      "created": 1690934400,
-      "contextLength": 8000,
-      "inputPerM": 0.39999999999999997,
-      "outputPerM": 0.75,
+      "id": "openrouter/pareto-code",
+      "name": "Pareto Code Router",
+      "created": 1776747900,
+      "contextLength": 2000000,
+      "inputPerM": -1000000,
+      "outputPerM": -1000000,
       "inputModalities": [
         "text"
       ],
       "outputModalities": [
         "text"
       ],
-      "supportsReasoning": false
+      "supportsReasoning": true
     },
     {
-      "id": "undi95/remm-slerp-l2-13b",
-      "name": "ReMM SLERP 13B",
-      "created": 1689984000,
-      "contextLength": 6144,
-      "inputPerM": 0.35,
-      "outputPerM": 0.65,
+      "id": "openrouter/free",
+      "name": "Free Models Router",
+      "created": 1769917427,
+      "contextLength": 200000,
+      "inputPerM": 0,
+      "outputPerM": 0,
       "inputModalities": [
-        "text"
+        "text",
+        "image"
       ],
       "outputModalities": [
         "text"
       ],
-      "supportsReasoning": false
+      "supportsReasoning": true
     },
     {
-      "id": "gryphe/mythomax-l2-13b",
-      "name": "MythoMax 13B",
-      "created": 1688256000,
-      "contextLength": 8192,
-      "inputPerM": 0.08,
-      "outputPerM": 0.11,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
-      "id": "openai/gpt-3.5-turbo",
-      "name": "OpenAI: GPT-3.5 Turbo",
-      "created": 1685232000,
-      "contextLength": 16385,
-      "inputPerM": 0.5,
-      "outputPerM": 1.5,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
-      "id": "openai/gpt-3.5-turbo:batch",
-      "name": "OpenAI: GPT-3.5 Turbo (batch)",
-      "created": 1685232000,
-      "contextLength": 16385,
-      "inputPerM": 0.25,
-      "outputPerM": 0.75,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
-      "id": "openai/gpt-4",
-      "name": "OpenAI: GPT-4",
-      "created": 1685232000,
-      "contextLength": 8191,
-      "inputPerM": 30,
-      "outputPerM": 60,
+      "id": "openrouter/bodybuilder",
+      "name": "Body Builder (beta)",
+      "created": 1764903653,
+      "contextLength": 128000,
+      "inputPerM": -1000000,
+      "outputPerM": -1000000,
       "inputModalities": [
         "text"
       ],
