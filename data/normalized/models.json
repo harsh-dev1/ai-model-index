@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-23T06:05:56.208Z",
+  "generatedAt": "2026-12-23T23:01:01.585Z",
   "snapshotDates": {
     "epoch": "2026-12-23",
     "arena": "2026-10-15",
     "openrouter": "2026-12-23"
   },
   "snapshotFetchedAt": {
-    "epoch": "2026-12-23T06:05:56.179Z",
+    "epoch": "2026-12-23T23:01:01.585Z",
     "arena": "2026-10-15T04:44:23.512Z",
-    "openrouter": "2026-12-23T06:05:56.208Z"
+    "openrouter": "2026-12-23T23:01:01.411Z"
   },
   "models": [
     {
@@ -443,8 +443,8 @@
         },
         {
           "id": "terminalbench",
-          "raw": 0.38,
-          "stderr": 0.026
+          "raw": 0.379775280899,
+          "stderr": 0.026242804005000002
         },
         {
           "id": "metr_time_horizon",
@@ -600,6 +600,11 @@
           "id": "hle",
           "raw": 0.3444,
           "stderr": 0.018600000000000002
+        },
+        {
+          "id": "arc_agi_2",
+          "raw": 0.6917,
+          "stderr": null
         },
         {
           "id": "simpleqa_verified",
@@ -1427,44 +1432,6 @@
       ]
     },
     {
-      "slug": "deepseek-chat",
-      "name": "DeepSeek V3",
-      "vendor": "DeepSeek",
-      "country": "China",
-      "releaseDate": "2025-12-01",
-      "accessibility": null,
-      "eci": null,
-      "contextLength": 163840,
-      "inputPerM": 0.2574,
-      "outputPerM": 1.0287,
-      "modalities": [
-        "text"
-      ],
-      "supportsReasoning": false,
-      "benchmarks": [
-        {
-          "id": "gpqa_diamond",
-          "raw": 0.7121212121212122,
-          "stderr": 0.03225883512300997
-        },
-        {
-          "id": "otis_mock_aime",
-          "raw": 0.4888888888888889,
-          "stderr": 0.0753592220347252
-        },
-        {
-          "id": "aider_polyglot",
-          "raw": 70.2,
-          "stderr": null
-        }
-      ],
-      "arena": [],
-      "sources": [
-        "epoch",
-        "openrouter"
-      ]
-    },
-    {
       "slug": "deepseek-r1-0528",
       "name": "R1 0528",
       "vendor": "DeepSeek",
@@ -1750,8 +1717,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 1048576,
-      "inputPerM": 0.888188,
-      "outputPerM": 1.5082,
+      "inputPerM": 0.65417,
+      "outputPerM": 1.5722,
       "modalities": [
         "text"
       ],
@@ -1808,8 +1775,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 1048576,
-      "inputPerM": 1.32,
-      "outputPerM": 3.9600000000000004,
+      "inputPerM": 0.66,
+      "outputPerM": 1.9800000000000002,
       "modalities": [
         "text"
       ],
@@ -3135,8 +3102,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 204800,
-      "inputPerM": 0.966,
-      "outputPerM": 3.036,
+      "inputPerM": 1.25,
+      "outputPerM": 4,
       "modalities": [
         "text"
       ],
@@ -5344,8 +5311,8 @@
         },
         {
           "id": "terminalbench",
-          "raw": 0.187,
-          "stderr": 0.027
+          "raw": 0.18689138576800002,
+          "stderr": 0.026599726612
         },
         {
           "id": "metr_time_horizon",
@@ -5397,8 +5364,8 @@
         },
         {
           "id": "terminalbench",
-          "raw": 0.034,
-          "stderr": 0.014
+          "raw": 0.033707865169,
+          "stderr": 0.013575563422000001
         }
       ],
       "arena": [],
@@ -7624,12 +7591,6 @@
     },
     {
       "source": "epoch",
-      "raw": "claude-opus-4-6-120k",
-      "slug": "claude-opus-4-6-120k",
-      "reason": "no public API pricing found on OpenRouter"
-    },
-    {
-      "source": "epoch",
       "raw": "claude-opus-5-5-fallback",
       "slug": "claude-opus-5-5-fallback",
       "reason": "no public API pricing found on OpenRouter"
@@ -7747,6 +7708,12 @@
       "raw": "dbrx-instruct",
       "slug": "dbrx-instruct",
       "reason": "no public API pricing found on OpenRouter"
+    },
+    {
+      "source": "epoch+openrouter",
+      "raw": "deepseek-chat",
+      "slug": "deepseek-chat",
+      "reason": "too few results to rank (2 benchmarks, no Arena votes)"
     },
     {
       "source": "epoch",
@@ -9886,11 +9853,11 @@
     }
   ],
   "stats": {
-    "epochModels": 396,
+    "epochModels": 395,
     "arenaModels": 65,
     "openrouterModels": 350,
-    "joined": 526,
-    "eligible": 115,
+    "joined": 525,
+    "eligible": 114,
     "arenaMatchRate": 0.9384615384615385,
     "arenaTopMatchRate": 1
   }
