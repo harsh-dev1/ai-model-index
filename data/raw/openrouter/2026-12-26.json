@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T13:12:50.808Z",
+  "fetchedAt": "2026-12-26T21:54:32.812Z",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -623,8 +623,8 @@
       "name": "Amazon Ergo (batch)",
       "created": 1796147413,
       "contextLength": 1048576,
-      "inputPerM": 0.48500000000000004,
-      "outputPerM": 1.466,
+      "inputPerM": 0.5,
+      "outputPerM": 1.286,
       "inputModalities": [
         "text"
       ],
@@ -723,8 +723,8 @@
       "name": "MoonshotAI: Kimi Pro Latest (TEE)",
       "created": 1796047803,
       "contextLength": 1048576,
-      "inputPerM": 4,
-      "outputPerM": 20,
+      "inputPerM": 2,
+      "outputPerM": 10,
       "inputModalities": [
         "text",
         "image",
@@ -1660,8 +1660,8 @@
       "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
       "created": 1792778188,
       "contextLength": 1048576,
-      "inputPerM": 4,
-      "outputPerM": 20,
+      "inputPerM": 2,
+      "outputPerM": 10,
       "inputModalities": [
         "text",
         "image",
@@ -1677,8 +1677,8 @@
       "name": "MiniMax: MiniMax M3.1 Flash",
       "created": 1792379569,
       "contextLength": 1048576,
-      "inputPerM": 0.15,
-      "outputPerM": 0.6,
+      "inputPerM": 0.075,
+      "outputPerM": 0.3,
       "inputModalities": [
         "text",
         "image",
@@ -1694,8 +1694,8 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "created": 1792225624,
       "contextLength": 1048576,
-      "inputPerM": 0.045,
-      "outputPerM": 0.25,
+      "inputPerM": 0.04,
+      "outputPerM": 0.3,
       "inputModalities": [
         "text",
         "image"
@@ -1726,8 +1726,8 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
       "created": 1792225624,
       "contextLength": 1048576,
-      "inputPerM": 0.21,
-      "outputPerM": 1.1,
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
       "inputModalities": [
         "text",
         "image"
@@ -3794,23 +3794,6 @@
       "supportsReasoning": true
     },
     {
-      "id": "moonshotai/kimi-k3:tee",
-      "name": "MoonshotAI: Kimi K3 (TEE)",
-      "created": 1784215858,
-      "contextLength": 1048576,
-      "inputPerM": 2.3,
-      "outputPerM": 12,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
       "id": "meta/muse-spark-1.1",
       "name": "Meta: Muse Spark 1.1",
       "created": 1784215741,
@@ -4714,23 +4697,6 @@
       "contextLength": 1048576,
       "inputPerM": 0.192,
       "outputPerM": 15.9,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": true
-    },
-    {
-      "id": "~moonshotai/kimi-latest:tee",
-      "name": "MoonshotAI: Kimi Latest (TEE)",
-      "created": 1777318428,
-      "contextLength": 1048576,
-      "inputPerM": 2.3,
-      "outputPerM": 12,
       "inputModalities": [
         "text",
         "image",
@@ -5903,6 +5869,21 @@
       "supportsReasoning": false
     },
     {
+      "id": "qwen/qwen3-coder-next:tee",
+      "name": "Qwen: Qwen3 Coder Next (TEE)",
+      "created": 1770164101,
+      "contextLength": 262144,
+      "inputPerM": 0.11,
+      "outputPerM": 0.7999999999999999,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": false
+    },
+    {
       "id": "moonshotai/kimi-k2.5",
       "name": "MoonshotAI: Kimi K2.5",
       "created": 1769487076,
@@ -6564,6 +6545,22 @@
       "supportsReasoning": false
     },
     {
+      "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+      "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+      "created": 1759794476,
+      "contextLength": 262144,
+      "inputPerM": 0.16999999999999998,
+      "outputPerM": 0.65,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": false
+    },
+    {
       "id": "z-ai/glm-4.6",
       "name": "Z.ai: GLM 4.6",
       "created": 1759235576,
@@ -6915,6 +6912,21 @@
       "contextLength": 262144,
       "inputPerM": 0.09,
       "outputPerM": 0.3,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": false
+    },
+    {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+      "created": 1753806965,
+      "contextLength": 262144,
+      "inputPerM": 0.09999999999999999,
+      "outputPerM": 0.32,
       "inputModalities": [
         "text"
       ],
@@ -7835,6 +7847,21 @@
       "created": 1721347200,
       "contextLength": 131072,
       "inputPerM": 0.029,
+      "outputPerM": 0.03,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": false
+    },
+    {
+      "id": "mistralai/mistral-nemo:tee",
+      "name": "Mistral: Mistral Nemo (TEE)",
+      "created": 1721347200,
+      "contextLength": 131072,
+      "inputPerM": 0.03,
       "outputPerM": 0.03,
       "inputModalities": [
         "text"
