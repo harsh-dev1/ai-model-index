@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-27T22:20:09.692Z",
+  "generatedAt": "2026-12-28T22:31:59.795Z",
   "snapshotDates": {
-    "epoch": "2026-12-27",
+    "epoch": "2026-12-28",
     "arena": "2026-10-15",
-    "openrouter": "2026-12-27"
+    "openrouter": "2026-12-28"
   },
   "snapshotFetchedAt": {
-    "epoch": "2026-12-27T22:20:09.670Z",
+    "epoch": "2026-12-28T22:31:59.795Z",
     "arena": "2026-10-15T04:44:23.512Z",
-    "openrouter": "2026-12-27T22:20:09.692Z"
+    "openrouter": "2026-12-28T22:31:59.647Z"
   },
   "models": [
     {
@@ -402,8 +402,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 200000,
-      "inputPerM": 7.5,
-      "outputPerM": 37.5,
+      "inputPerM": 15,
+      "outputPerM": 75,
       "modalities": [
         "image",
         "text",
@@ -1717,8 +1717,8 @@
       "accessibility": null,
       "eci": null,
       "contextLength": 1048576,
-      "inputPerM": 0.8899999999999999,
-      "outputPerM": 1.5069,
+      "inputPerM": 0.85866,
+      "outputPerM": 1.5217,
       "modalities": [
         "text"
       ],
@@ -1821,93 +1821,6 @@
       "arena": [],
       "sources": [
         "epoch",
-        "openrouter"
-      ]
-    },
-    {
-      "slug": "gemini-2-5-pro",
-      "name": "Gemini 2.5 Pro Preview 06-05",
-      "vendor": "Google",
-      "country": "United States of America",
-      "releaseDate": "2025-06-17",
-      "accessibility": null,
-      "eci": null,
-      "contextLength": 1048576,
-      "inputPerM": 1.25,
-      "outputPerM": 10,
-      "modalities": [
-        "file",
-        "image",
-        "text",
-        "audio"
-      ],
-      "supportsReasoning": true,
-      "benchmarks": [
-        {
-          "id": "gpqa_diamond",
-          "raw": 0.8529040404040404,
-          "stderr": 0.02117010842348584
-        },
-        {
-          "id": "frontiermath",
-          "raw": 0.1413793103448276,
-          "stderr": 0.020494847099131453
-        },
-        {
-          "id": "otis_mock_aime",
-          "raw": 0.8416666666666667,
-          "stderr": 0.048143196054711346
-        },
-        {
-          "id": "arc_agi_2",
-          "raw": 0.0486,
-          "stderr": null
-        },
-        {
-          "id": "swe_bench_verified",
-          "raw": 0.5755693581780539,
-          "stderr": 0.02251275673889269
-        },
-        {
-          "id": "scicode",
-          "raw": 0.4629629629629631,
-          "stderr": null
-        },
-        {
-          "id": "ale_bench",
-          "raw": 785.52,
-          "stderr": null
-        },
-        {
-          "id": "webdev_arena",
-          "raw": 1225.73,
-          "stderr": null
-        },
-        {
-          "id": "terminalbench",
-          "raw": 0.32640449438200003,
-          "stderr": 0.030215762425
-        }
-      ],
-      "arena": [
-        {
-          "board": "document",
-          "elo": 1421,
-          "ci": 6,
-          "votes": 25110,
-          "rank": 36
-        },
-        {
-          "board": "search",
-          "elo": 1142,
-          "ci": 5,
-          "votes": 83404,
-          "rank": 27
-        }
-      ],
-      "sources": [
-        "epoch",
-        "arena",
         "openrouter"
       ]
     },
@@ -7234,7 +7147,7 @@
       "eci": null,
       "contextLength": 1024000,
       "inputPerM": 0.04,
-      "outputPerM": 2.3,
+      "outputPerM": 1.25,
       "modalities": [
         "text",
         "image",
@@ -8079,6 +7992,12 @@
       "source": "epoch",
       "raw": "gemini-2-5-flash-preview-09-2025",
       "slug": "gemini-2-5-flash-preview-09-2025",
+      "reason": "no public API pricing found on OpenRouter"
+    },
+    {
+      "source": "epoch+arena",
+      "raw": "gemini-2.5-pro-grounding",
+      "slug": "gemini-2-5-pro",
       "reason": "no public API pricing found on OpenRouter"
     },
     {
@@ -9855,9 +9774,9 @@
   "stats": {
     "epochModels": 395,
     "arenaModels": 65,
-    "openrouterModels": 352,
+    "openrouterModels": 351,
     "joined": 525,
-    "eligible": 114,
+    "eligible": 113,
     "arenaMatchRate": 0.9384615384615385,
     "arenaTopMatchRate": 1
   }
