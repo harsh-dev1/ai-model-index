@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T06:30:30.155Z",
+  "fetchedAt": "2026-12-31T19:53:57.438Z",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -373,8 +373,8 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "created": 1797250980,
       "contextLength": 1048576,
-      "inputPerM": 0.3,
-      "outputPerM": 1.2,
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
       "inputModalities": [
         "text",
         "image"
@@ -510,8 +510,8 @@
       "name": "Qwen: Qwen4 35B A3B",
       "created": 1796350868,
       "contextLength": 1048576,
-      "inputPerM": 0.06,
-      "outputPerM": 0.36,
+      "inputPerM": 0.02,
+      "outputPerM": 0.15,
       "inputModalities": [
         "text",
         "image",
@@ -621,6 +621,23 @@
       "supportsReasoning": true
     },
     {
+      "id": "z-ai/glm-5.4:tee",
+      "name": "Z.ai: GLM 5.4 (TEE)",
+      "created": 1796186836,
+      "contextLength": 262144,
+      "inputPerM": 1.4,
+      "outputPerM": 4.4,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "supportsReasoning": true
+    },
+    {
       "id": "amazon/ergo-1.0",
       "name": "Amazon Ergo",
       "created": 1796147413,
@@ -640,8 +657,8 @@
       "name": "Amazon Ergo (batch)",
       "created": 1796147413,
       "contextLength": 1048576,
-      "inputPerM": 0.5,
-      "outputPerM": 1.498,
+      "inputPerM": 0.44,
+      "outputPerM": 1.317,
       "inputModalities": [
         "text"
       ],
@@ -1694,8 +1711,8 @@
       "name": "MiniMax: MiniMax M3.1 Flash",
       "created": 1792379569,
       "contextLength": 1048576,
-      "inputPerM": 0.15,
-      "outputPerM": 0.6,
+      "inputPerM": 0.075,
+      "outputPerM": 0.3,
       "inputModalities": [
         "text",
         "image",
@@ -1776,8 +1793,8 @@
       "name": "Reflection: Beam 1.0 501B A23B",
       "created": 1792160499,
       "contextLength": 1048576,
-      "inputPerM": 0.125,
-      "outputPerM": 0.39999999999999997,
+      "inputPerM": 0.26,
+      "outputPerM": 1,
       "inputModalities": [
         "text"
       ],
@@ -2619,8 +2636,8 @@
       "name": "DeepSeek: DeepSeek Flash Latest",
       "created": 1789399150,
       "contextLength": 1048576,
-      "inputPerM": 0.3,
-      "outputPerM": 1.2,
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
       "inputModalities": [
         "text",
         "image"
@@ -3202,11 +3219,13 @@
       "id": "~z-ai/glm-latest:tee",
       "name": "Z.ai: GLM Latest (TEE)",
       "created": 1787151053,
-      "contextLength": 1048576,
-      "inputPerM": 1.7999999999999998,
-      "outputPerM": 5.75,
+      "contextLength": 262144,
+      "inputPerM": 1.4,
+      "outputPerM": 4.4,
       "inputModalities": [
-        "text"
+        "text",
+        "image",
+        "video"
       ],
       "outputModalities": [
         "text"
@@ -5114,8 +5133,8 @@
       "name": "Google: Gemma 4 31B",
       "created": 1775148486,
       "contextLength": 262144,
-      "inputPerM": 0.07600000000000001,
-      "outputPerM": 0.127,
+      "inputPerM": 0.079,
+      "outputPerM": 0.13199999999999998,
       "inputModalities": [
         "image",
         "text",
@@ -6836,38 +6855,6 @@
       "supportsReasoning": true
     },
     {
-      "id": "mistralai/codestral-2508",
-      "name": "Mistral: Codestral 2508",
-      "created": 1754079630,
-      "contextLength": 256000,
-      "inputPerM": 0.3,
-      "outputPerM": 0.8999999999999999,
-      "inputModalities": [
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
-      "id": "mistralai/codestral-2508:batch",
-      "name": "Mistral: Codestral 2508 (batch)",
-      "created": 1754079630,
-      "contextLength": 256000,
-      "inputPerM": 0.15,
-      "outputPerM": 0.44999999999999996,
-      "inputModalities": [
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
       "id": "qwen/qwen3-coder-30b-a3b-instruct",
       "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
       "created": 1753972379,
@@ -7312,8 +7299,8 @@
       "name": "Google: Gemma 3 4B",
       "created": 1741905510,
       "contextLength": 131072,
-      "inputPerM": 0.04,
-      "outputPerM": 0.049999999999999996,
+      "inputPerM": 0.049999999999999996,
+      "outputPerM": 0.09999999999999999,
       "inputModalities": [
         "text",
         "image"
@@ -7518,21 +7505,6 @@
       "inputModalities": [
         "text",
         "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "supportsReasoning": false
-    },
-    {
-      "id": "microsoft/phi-4",
-      "name": "Microsoft: Phi 4",
-      "created": 1736489872,
-      "contextLength": 16384,
-      "inputPerM": 0.07,
-      "outputPerM": 0.14,
-      "inputModalities": [
-        "text"
       ],
       "outputModalities": [
         "text"
